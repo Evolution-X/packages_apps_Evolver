@@ -103,7 +103,7 @@
     <!-- Per-palette chroma override -->
     <string name="chroma_accent1_title">プライマリクロマ</string>
     <string name="chroma_accent2_title">セカンダリクロマ</string>
-    <string name="chroma_accent3_title">三次色腫</string>
+    <string name="chroma_accent3_title">ターシャリ彩度</string>
     <string name="chroma_neutral1_title">中性クロマ</string>
     <string name="chroma_neutral2_title">中性バリアントクロマ</string>
     <!-- Hue / tone category -->
@@ -113,9 +113,9 @@
     <string name="hue_shift_desc">シードの色合いを回転させます。シードの色を手動で変更せずに、調和のとれた隣り合う色合いを生成します。</string>
     <!-- Tone shifts -->
     <string name="tone_shift_light_title">明度バイアス（ライトモード）</string>
-    <string name="tone_shift_light_desc">コントラストに関係なく、すべてのライトモードカラーライター(+)または暗い(−)をシフトします。</string>
-    <string name="tone_shift_dark_title">明度バイアス（ライトモード）</string>
-    <string name="tone_shift_dark_desc">コントラストに関係なく、すべてのライトモードカラーライター(+)または暗い(−)をシフトします。</string>
+    <string name="tone_shift_light_desc">コントラスト設定に関係なく、ライトモードのすべての色を明るく (+) または暗く (−) 調整します。</string>
+    <string name="tone_shift_dark_title">明度バイアス（ダークモード）</string>
+    <string name="tone_shift_dark_desc">コントラスト設定に関係なく、ライトモードのすべての色を明るく (+) または暗く (−) 調整します。</string>
     <!-- Secondary seed -->
     <string name="secondary_seed_category">セカンダリシードの色</string>
     <string name="use_secondary_seed_title">セカンダリシードを有効</string>
@@ -165,7 +165,7 @@
     <string name="pulse_renderer_waveform">波形</string>
     <string name="pulse_renderer_dot_wave">ドット波</string>
     <string name="pulse_capture_mode_title">音声キャプチャモード</string>
-    <string name="pulse_capture_mode_fft">FFT (必要)</string>
+    <string name="pulse_capture_mode_fft">FFT (周波数)</string>
     <string name="pulse_capture_mode_amplitude">振幅（波形）</string>
     <string name="pulse_show_on_ambient_title">アンビエントで表示</string>
     <string name="pulse_show_on_ambient_summary">常に画面を ON にしている際やアンビエントモードでビジュアライザーを表示する。無効にするとロック画面のみ表示されます。</string>
@@ -211,7 +211,7 @@
     <string name="lockscreen_custom_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> が適用されました</string>
     <!-- Lockscreen Clock Size -->
     <string name="clock_size_title">サイズ</string>
-    <string name="clock_size_summary">ロック画面の時計の大きさを変更 します(50–150%)</string>
+    <string name="clock_size_summary">ロック画面の時計のサイズを変更します (50〜150%)</string>
     <string name="lockscreen_custom_clock_dynamic_size_title">ダイナミック時計サイズ</string>
     <string name="lockscreen_custom_clock_dynamic_size_summary">ロック画面に通知やメディアがない場合に時計を大きく表示します。非常に大きな時計スタイルはサイズを維持します</string>
     <!-- Lockscreen clock: album art color override -->
@@ -245,8 +245,8 @@
     <string name="lockscreen_widgets_style_title">ロック画面のウィジェットのスタイル</string>
     <string name="lockscreen_widgets_style1">Material ラウンド</string>
     <string name="lockscreen_widgets_style2">Material 四角</string>
-    <string name="lockscreen_widgets_style3">正方形の半透明化</string>
-    <string name="lockscreen_widgets_style4">正方形の半透明化</string>
+    <string name="lockscreen_widgets_style3">半透明 (正方形)</string>
+    <string name="lockscreen_widgets_style4">半透明 (角丸)</string>
     <string name="lockscreen_widgets_style5">正方形のぼかし</string>
     <string name="lockscreen_widgets_style6">角丸バー</string>
     <string name="lockscreen_widgets_transparency_title">半透明の透明度</string>
@@ -330,7 +330,7 @@
     <string name="lockscreen_smartspace_summary">利用可能な場合に Google スマートスペースを表示します</string>
     <string name="lockscreen_smartspace_custom_clock_info">カスタム時計スタイルが有効になっている間は利用できません</string>
     <!-- Lock screen/Depth wallpaper -->
-    <string name="depthwall_file_header_select_title">深度壁紙のを選択</string>
+    <string name="depthwall_file_header_select_title">深度壁紙を選択</string>
     <string name="depthwall_file_header_select_summary">ストレージから深度壁紙画像を選択します。</string>
     <string name="depthwall_wallpaper_enabled_title">深度エフェクト壁紙</string>
     <string name="depthwall_wallpaper_enabled_summary">iOS をインスパイアした奥行きのある壁紙を有効化します。被写体の画像が必要です。</string>
@@ -347,7 +347,7 @@
     <string name="depthwall_extract_now_summary">壁紙からすぐに被写体を抽出（ロック画面には壁紙を個別に設定）</string>
     <string name="depthwall_extracting_toast">壁紙から被写体を抽出しています…</string>
     <string name="depthwall_storage_permission_denied">壁紙から自動で被写体を抽出するには、ストレージのアクセス許可が必要です。</string>
-    <string name="depthwall_clear_subject_title">被写体画像を選択</string>
+    <string name="depthwall_clear_subject_title">被写体画像を消去</string>
     <string name="depthwall_clear_subject_summary">現在抽出されている、または手動で設定された被写体を削除します。</string>
     <string name="depthwall_clear_subject_confirm_message">現在の深度壁紙の被写体画像が削除されます。続行しますか？</string>
     <string name="depthwall_clear_subject_done_toast">被写体の画像を消去しました</string>
@@ -425,7 +425,7 @@
     <string name="battery_bar_blend_color_reverse_summary_on">満充電 → 空: 赤 → 緑 → 青 → 赤</string>
     <string name="battery_bar_use_gradient_color">グラデーションカラーを使用</string>
     <string name="battery_bar_gradient_color_summary">バッテリー残量に応じたグラデーションを使用する</string>
-    <string name="battery_bar_high_color">高レベルの色\"</string>
+    <string name="battery_bar_high_color">高残量時の色</string>
     <string name="battery_bar_low_color">低残量時の色</string>
     <string name="battery_bar_animate_color">充電アニメーションの色</string>
     <!-- Status bar/Clock & date -->
@@ -540,7 +540,7 @@
     <string name="status_bar_logo_color_custom">カスタム</string>
     <!-- Status bar/Network traffic -->
     <string name="status_bar_network_traffic_settings_title">ネットワークトラフィックモニター</string>
-    <string name="status_bar_network_traffic_settings_summary">電波の強さを表示またはカスタマイズ</string>
+    <string name="status_bar_network_traffic_settings_summary">通信速度の表示をカスタマイズします</string>
     <string name="network_traffic_mode_title">表示モード</string>
     <string name="network_traffic_mode_up">アップロードのみ</string>
     <string name="network_traffic_mode_down">ダウンロードのみ</string>
@@ -686,7 +686,7 @@
     <string name="cutout_progress_badge_size_title">バッジのテキストサイズ</string>
     <string name="cutout_progress_badge_offset_x_title">バッジの水平オフセット</string>
     <string name="cutout_progress_badge_offset_y_title">バッジの垂直オフセット</string>
-    <string name="cutout_progress_ring_color_mode_title">着信時のカラーモード</string>
+    <string name="cutout_progress_ring_color_mode_title">リングのカラーモード</string>
     <string name="cutout_progress_ring_color_mode_accent">アクセント</string>
     <string name="cutout_progress_ring_color_mode_rainbow">Rainbow</string>
     <string name="cutout_progress_ring_color_mode_custom">カスタム</string>
@@ -717,9 +717,9 @@
     <string name="statusbar_extra_padding_category">追加の余白</string>
     <string name="statusbar_extra_padding_start_title">開始位置の余白</string>
     <string name="statusbar_extra_padding_top_title">上部の余白</string>
-    <string name="statusbar_extra_padding_end_title">下部の余白</string>
+    <string name="statusbar_extra_padding_end_title">終了位置の余白</string>
     <string name="qs_single_tone_title">シングルカラークイック設定</string>
-    <string name="qs_single_tone_summary">クイック設定の統一通知を非表示にする</string>
+    <string name="qs_single_tone_summary">通知の背景を非表示にして、クイック設定の見た目を統一します</string>
     <string name="qs_tile_alternate_color_title">クイック設定タイルの代替色</string>
     <string name="qs_tile_alternate_color_summary">クイック設定タイルに別の背景色を使用する</string>
     <string name="qs_brightness_slider_shape_title">明るさスライダーの形状</string>
@@ -746,13 +746,13 @@
     <string name="qs_nothing_color_style_classic">クラシック ダーク</string>
     <string name="quick_settings_layout_columns_rows_title">列数と行数</string>
     <string name="quick_settings_layout_columns_rows_summary">クイック設定の列と行を編集します</string>
-    <string name="quick_settings_layout_columns_rows_footer_text">クイック設定の行はクイック設定の行と同じかそれ以上である必要があります。円またはタイルのスタイルには列数が多いです。</string>
+    <string name="quick_settings_layout_columns_rows_footer_text">クイック設定の行数は、クイックプルダウン時の行数以上にする必要があります。円形などのタイルスタイルでは、より多くの列数を設定できます。</string>
     <string name="quick_settings_columns_portrait_title">列数 (縦向き)</string>
     <string name="quick_settings_columns_landscape_title">列数 (横向き)</string>
     <string name="quick_settings_rows_portrait_title">行数 (縦向き)</string>
     <string name="quick_settings_rows_landscape_title">行数 (横向き)</string>
     <string name="quick_settings_qqs_rows_portrait_title">クイックプルダウン時のクイック設定の行数 (縦向き)</string>
-    <string name="quick_settings_qqs_rows_landscape_title">クイック設定の行数 (横向き)</string>
+    <string name="quick_settings_qqs_rows_landscape_title">クイックプルダウン時の行数 (横向き)</string>
     <string name="quick_settings_tile_shape_title">タイルの形</string>
     <string name="quick_settings_tile_shape_dynamic">ダイナミック</string>
     <string name="quick_settings_tile_shape_circle">円</string>
@@ -778,7 +778,7 @@
     <string name="shape_rice_balls">おにぎり</string>
     <string name="shape_rounded_rect">角丸長方形</string>
     <string name="shape_squircle">スクワークル</string>
-    <string name="shape_tapered_rect">角丸長方形</string>
+    <string name="shape_tapered_rect">面取り長方形</string>
     <string name="shape_teardrop">涙形</string>
     <string name="shape_vessel">器</string>
     <string name="shape_rounded_hexagon">角丸六角形</string>
@@ -932,11 +932,11 @@
     <string name="edge_light_design_mirror_rain">鏡の雨</string>
     <string name="edge_light_design_corner_out">コーナーアウト</string>
     <string name="edge_light_design_fire_dance">ファイヤーダンス</string>
-    <string name="edge_light_design_side_ripples">サイドリップ</string>
+    <string name="edge_light_design_side_ripples">サイドリップル</string>
     <string name="edge_light_design_flat_ripples">平らな波</string>
     <string name="edge_light_design_flat_bars">フラットバー</string>
     <string name="edge_light_design_side_bars">サイドバー</string>
-    <string name="edge_light_design_flat_streaks">平らなストリーム</string>
+    <string name="edge_light_design_flat_streaks">フラットストリーク</string>
     <string name="edge_light_design_side_streaks">サイドストリーク</string>
     <string name="edge_light_design_side_flutter">サイドフラッター</string>
     <string name="edge_light_design_flat_flutter">フラットフラッター</string>
@@ -972,13 +972,13 @@
     <string name="power_menu_interface_category">インターフェース</string>
     <string name="power_menu_actions_title">電源メニューのオプション</string>
     <string name="power_menu_actions_summary">表示するアクションを選択してください</string>
-    <string name="power_menu_lock_screen_secure_title">セキュアなロック画面で隠す</string>
-    <string name="power_menu_lock_screen_secure_summary">端末がロックされている間に電源メニューを表示する</string>
+    <string name="power_menu_lock_screen_secure_title">保護されたロック画面に表示</string>
+    <string name="power_menu_lock_screen_secure_summary">デバイスのロック中に電源メニューを表示します</string>
     <string name="power_menu_actions_screenshot_title">スクリーンショット</string>
     <string name="power_menu_actions_onthego_title">On-The-Go モード</string>
     <string name="power_menu_actions_airplane_title">機内モード</string>
     <string name="power_menu_actions_lockdown_title">画面ロック</string>
-    <string name="power_menu_actions_lockdown_unavailable">ロック画面がセキュリティで保護されていないため、画面ロックは利用できません</string>
+    <string name="power_menu_actions_lockdown_unavailable">ロック画面が保護されていないため、ロックダウンは利用できません</string>
     <string name="power_menu_actions_users_title">ユーザー</string>
     <string name="power_menu_actions_emergency_title">緊急通報</string>
     <string name="power_menu_actions_devicecontrols_title">端末の制御</string>
@@ -1066,7 +1066,7 @@
     <string name="custom_spoof_profile_manufacturer">メーカー</string>
     <string name="custom_spoof_profile_device">デバイス</string>
     <string name="custom_spoof_profile_model">モデル</string>
-    <string name="custom_spoof_profile_fingerprint">指紋認証（任意）</string>
+    <string name="custom_spoof_profile_fingerprint">フィンガープリント (任意)</string>
     <string name="custom_spoof_profile_product">製品 (オプション)</string>
     <string name="pp_target_count">%1$d 個のアプリを偽装中</string>
     <string name="pp_spoof_as">偽装先</string>
@@ -1103,7 +1103,7 @@
     <string name="pif_spoof_vending_sdk_summary">Play ストアに対して SDK 32 を提示し、Android 13 より前のレガシー判定パスを強制します。実際の SDK バージョンより高い値が設定されることはありません。Play ストアの動作に影響が出る可能性があるため、テスト時以外はオフにしてください</string>
     <string name="pif_vending_finger_custom_summary">カスタムフィンガープリント: %1$s</string>
     <string name="pif_spoof_build_title">ビルドフィールドを偽装する</string>
-    <string name="pif_spoof_build_summary">DroidGuard にフィンガープリントのビルドフィールド（モデル、デバイス、フィンガープリン卜など）を報告します</string>
+    <string name="pif_spoof_build_summary">DroidGuard にフィンガープリントのビルドフィールド（モデル、デバイス、フィンガープリントなど）を報告します</string>
     <string name="pif_spoof_props_title">システムプロパティを偽装する</string>
     <string name="pif_spoof_props_summary">DroidGuard にフィンガープリントのビルド ID、セキュリティパッチ、API レベル、および製品アイデンティティを報告します</string>
     <string name="pif_spoof_provider_title">キーストアプロバイダを偽装する</string>
@@ -1118,7 +1118,7 @@
     <string name="pif_active_model">アクティブ: %1$s</string>
     <string name="pif_canary_fingerprint">Canary フィンガープリント</string>
     <string name="pif_patch_age">パッチ %1$s \u00b7 %2$d日前</string>
-    <string name="pif_days_left">%1$d日後</string>
+    <string name="pif_days_left">残り%1$d 日</string>
     <string name="pif_expired">期限切れ</string>
     <string name="pif_vending_finger_custom_clear_hint">タップしてオフにする</string>
     <string name="tricky_store_title">TrickyStore</string>
@@ -1151,7 +1151,7 @@
     <string name="ts_kb_rkp_certs">過去 30 日間に約 %1$d 件の証明書が発行されました</string>
     <string name="ts_kb_rkp_issue">一部読み取り不可: %1$s</string>
     <string name="ts_kb_cert_attest_key">%1$s ・認証キー (%2$s)</string>
-    <string name="ts_kb_cert_intermediate">%1$s 中級（%2$s）</string>
+    <string name="ts_kb_cert_intermediate">%1$s 中間（%2$s）</string>
     <string name="ts_kb_cert_root">%1$s · Root (%2$s)</string>
     <string name="ts_kb_cert_note">シリアル %1$s· %2$s 〜 %3$s まで有効</string>
     <string name="ts_keybox_extract_failed">そのファイルからキーボックスを読み込めませんでした: %s</string>
@@ -1200,21 +1200,21 @@
     <string name="ts_chain_invalid_title">無効な証明書チェーンです</string>
     <string name="ts_chain_invalid_message">キーボックス証明書チェーンが無効または検証できませんでした。 破損しているか改ざんされている可能性があります。公式のキーボックスに置き換えますか？</string>
     <string name="ts_expiring_soon_title">キーボックスはまもなく期限切れになります</string>
-    <string name="ts_expiring_soon_message">このキーボックスの証明書は %1$sに期限が切れます。現在は整合性を渡しますが、有効期限が切れると動作を停止します。今すぐ公式キーボックスに置き換えますか？</string>
+    <string name="ts_expiring_soon_message">このキーボックスの証明書は %1$sに期限が切れます。現在は整合性チェックを通過しますが、有効期限が切れると動作を停止します。今すぐ公式キーボックスに置き換えますか？</string>
     <string name="ts_expiry_unknown">有効期限が不明</string>
     <string name="ts_untrusted_root_title">キーボックスのルートが認識できません</string>
     <string name="ts_untrusted_root_message">このキーボックスには、Evolution Xによって認識されていない権限に根ざした証明書チェーンがあります。 それでも一部のデバイスでは強力な整合性を通過する可能性があります。インストールしたままにしておくか、公式のキーボックスに置き換えてください。</string>
     <string name="ts_untrusted_root_keep">維持</string>
     <string name="ts_untrusted_root_replace">置き換え</string>
     <!-- Revocation status -->
-    <string name="ts_revocation_expiring_soon">Keybox expiring soon — タップしてレビューする</string>
+    <string name="ts_revocation_expiring_soon">キーボックスの有効期限が迫っています — タップして確認</string>
     <string name="ts_revocation_chain_invalid">証明書チェーンが無効です — タップして置き換えます</string>
-    <string name="ts_revocation_untrusted_root">キーボックスチェーンに認識できないルートがあります — 整合性が渡される可能性があります</string>
+    <string name="ts_revocation_untrusted_root">キーボックスチェーンに認識できないルートがあります — 整合性チェックを通過できる可能性があります</string>
     <string name="ts_revocation_status">キーボックスの失効状況</string>
     <string name="ts_revocation_checking">失効ステータスを確認中…</string>
     <string name="ts_revocation_no_keybox">キーボックスがインストールされていません</string>
     <string name="ts_revocation_valid">Googleの失効リストにはありません</string>
-    <string name="ts_revocation_revoked">失効済み (%s</string>
+    <string name="ts_revocation_revoked">失効済み (%s)</string>
     <string name="ts_revocation_suspended">一時停止中 (%s</string>
     <string name="ts_revocation_error">確認失敗: %s</string>
     <string name="ts_revocation_last_checked">最終確認: %1$s</string>
