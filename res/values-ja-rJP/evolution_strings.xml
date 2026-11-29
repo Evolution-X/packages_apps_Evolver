@@ -119,7 +119,7 @@
     <!-- Secondary seed -->
     <string name="secondary_seed_category">セカンダリシードの色</string>
     <string name="use_secondary_seed_title">セカンダリシードを有効</string>
-    <string name="use_secondary_seed_desc">2トーンテーマのために別のシードカラーからセカンダリと第三色のパレットを駆動します。</string>
+    <string name="use_secondary_seed_desc">2 トーンのテーマを作成するため、別のシードカラーからセカンダリとターシャリのパレットを生成します</string>
     <string name="secondary_seed_color_title">セカンダリシードの色</string>
     <!-- Lock screen -->
     <string name="lock_screen_interface_category">インターフェース</string>
@@ -191,12 +191,12 @@
     <string name="lockscreen_custom_clock_color_mode_title">色のモード</string>
     <string name="lockscreen_custom_clock_aod_anim_title">AODアニメーション</string>
     <string name="lockscreen_custom_clock_aod_anim_summary">カスタム時計スタイルの AOD アニメーションを設定します</string>
-    <string name="lockscreen_custom_clock_wobble_on_charge_title">ウェーブチャージ効果</string>
-    <string name="lockscreen_custom_clock_wobble_on_charge_summary">充電器に接続したときに時計にぐらつき効果を表示します</string>
+    <string name="lockscreen_custom_clock_wobble_on_charge_title">充電時の揺れエフェクト</string>
+    <string name="lockscreen_custom_clock_wobble_on_charge_summary">充電器に接続したとき、時計が揺れるアニメーションを表示します</string>
     <string name="lockscreen_custom_clock_frame_margin_start_title">水平オフセット</string>
     <string name="lockscreen_custom_clock_frame_margin_start_summary">左/右の位置</string>
     <string name="lockscreen_custom_clock_gradient_enabled_title">グラデーションの文字</string>
-    <string name="lockscreen_custom_clock_gradient_enabled_summary">ソリッドカラーではなくクロックテキストに2色グラデーションを適用します。他のカラーモードを上書きします</string>
+    <string name="lockscreen_custom_clock_gradient_enabled_summary">単色ではなく、時計のテキストに 2 色のグラデーションを適用します (他のカラーモードより優先されます)</string>
     <string name="lockscreen_custom_clock_gradient_start_title">グラデーションの開始色</string>
     <string name="lockscreen_custom_clock_gradient_end_title">グラデーションの終了色</string>
     <string name="lockscreen_custom_clock_gradient_anchor_y_title">グラデーションの角度</string>
@@ -1215,19 +1215,19 @@
     <string name="ts_revocation_no_keybox">キーボックスがインストールされていません</string>
     <string name="ts_revocation_valid">Googleの失効リストにはありません</string>
     <string name="ts_revocation_revoked">失効済み (%s)</string>
-    <string name="ts_revocation_suspended">一時停止中 (%s</string>
+    <string name="ts_revocation_suspended">一時停止中 (%s)</string>
     <string name="ts_revocation_error">確認失敗: %s</string>
     <string name="ts_revocation_last_checked">最終確認: %1$s</string>
     <string name="ts_revocation_not_yet_checked">まだチェックされていません — 今すぐ確認するにはタップしてください</string>
     <!-- Toasts for new auto-replace triggers -->
     <string name="ts_chip_valid">有効</string>
-    <string name="ts_chip_expiring">有効期限切れ</string>
+    <string name="ts_chip_expiring">まもなく期限切れ</string>
     <string name="ts_chip_invalid">無効なチェーン</string>
     <string name="ts_chip_unknown_root">不明なルート</string>
     <string name="ts_chip_checking">確認中</string>
     <string name="ts_chip_unchecked">未チェック</string>
-    <string name="ts_fetch_keybox_revoked_refetch">キーボックスが失効しています。新しいものを取得中…</string>
-    <string name="ts_fetch_keybox_suspended_refetch">キーボックスが失効しています。新しいものを取得中…</string>
+    <string name="ts_fetch_keybox_revoked_refetch">キーボックスが一時停止されています。新しいものを取得しています…</string>
+    <string name="ts_fetch_keybox_suspended_refetch">キーボックスが失効しています。新しいものを取得しています…</string>
     <!-- Wallpaper styles -->
     <string name="wallpaper_styles_title">壁紙のスタイル</string>
     <string name="wallpaper_settings_summary">壁紙のスタイルとエフェクトを設定する</string>
@@ -1239,7 +1239,7 @@
     <string name="wallpaper_dim_title">減光効果</string>
     <string name="wallpaper_dim_level_title">減光レベル</string>
     <string name="glass_blur">ガラスのぼかし</string>
-    <string name="frosted_blur">氷のぼかし</string>
+    <string name="frosted_blur">すりガラスのぼかし</string>
     <string name="wallpaper_dim_level_summary">壁紙の減光レベルを設定する</string>
     <string name="wallpaper_styles_footer">壁紙スタイルを機能させるには、ロック画面とホーム画面の壁紙を個別に設定してください。同じ画像を使用しても問題ありませんが、同時に両方に適用することは避けてください。ぼかしや減光スタイルで「両方」オプションを使用する場合は、この操作は不要です。</string>
     <string name="wallpaper_performance_warning">これらのエフェクトは多くのリソースを消費するため、低スペックの端末ではパフォーマンスに影響が及ぶ可能性があります。古い機種では、動作の遅延、バッテリーの急速な消耗、カクつきが生じることがあります。</string>
@@ -1355,7 +1355,7 @@
     <string name="font_filter_serif">セリフ</string>
     <string name="font_filter_display">ディスプレイ</string>
     <string name="font_filter_script">スクリプト</string>
-    <string name="font_filter_mono">モノラル</string>
+    <string name="font_filter_mono">等幅</string>
     <string name="font_filter_handwriting">手書き</string>
     <string name="font_online_title">Google Fonts</string>
     <string name="font_online_search">フォントを検索</string>
@@ -1363,13 +1363,13 @@
     <string name="font_online_error">フォント一覧を読み込めませんでした。接続を確認してください。</string>
     <string name="font_online_retry">再試行</string>
     <string name="font_online_empty">検索に一致するフォントがありません</string>
-    <string name="font_filter_saved">保存しました</string>
+    <string name="font_filter_saved">保存済み</string>
     <string name="font_online_sort_popular">人気</string>
     <string name="font_online_sort_az">名前順</string>
     <string name="font_online_save">オフラインで使用するために保存</string>
     <string name="font_online_unsave">保存済みから削除</string>
     <string name="font_online_save_failed">フォントを保存できませんでした</string>
-    <string name="font_online_saved_marker">保存しました</string>
+    <string name="font_online_saved_marker">保存済み</string>
     <string name="font_online_saved_empty">まだ保存されていません。フォントを選択し、オフラインで使用するために保存をタップすると、このデバイスでそのスタイルが維持されます。</string>
     <string name="font_online_progress">%1$d%%</string>
     <string name="font_online_style_italic">%1$s イタリック</string>
@@ -1380,7 +1380,7 @@
     <string name="font_install_message">別のフォントを選択するまで、システムやアプリのテキストにこのフォントが使用されます。このファイルのスタイルのみがインストールされるため、太字や斜体もこのフォントをもとに生成されます。フォントスタイルは「デフォルト」に戻り、システム全体に適用するには再起動が必要です。</string>
     <string name="font_error_updater_disabled">このデバイスではカスタムフォントを使用できません。カーネルと data パーティションで fs-verity がサポートされている必要があります。</string>
     <string name="font_error_invalid_file">このファイルはシステムで使用できるフォントではありません。%1$d MB 以下の .ttf または .otf ファイルのみ使用できます。</string>
-    <string name="font_error_invalid_name">このフォントには PostScript 名がないため、システムに登録できません。このフォントには PostScript 名がないため、システムに登録できません。</string>
+    <string name="font_error_invalid_name">このフォントには PostScript 名がないため、システムに登録できません。</string>
     <string name="font_error_downgrading">このフォントの新しいバージョンがすでにシステムに存在します。</string>
     <string name="font_error_verification">fs-verity でフォントファイルを保護できなかったため、インストールされませんでした。</string>
     <string name="font_error_storage">システムはフォントを保存できませんでした。空き容量があることを確認して再度お試し下さい。</string>
@@ -1392,8 +1392,8 @@
     <string name="font_apply_restart_later">適用して、後でシステムUIを再起動する</string>
     <string name="font_apply_reboot_now">適用して、今すぐ再起動する</string>
     <string name="font_apply_reboot_later">適用して、後で再起動する</string>
-    <string name="font_pending_systemui_title">システム UI を再起動して終了</string>
-    <string name="font_pending_reboot_title">再起動して終了</string>
+    <string name="font_pending_systemui_title">システム UI を再起動して完了</string>
+    <string name="font_pending_reboot_title">再起動して完了</string>
     <string name="font_pending_systemui_body">アプリは既に %1$sを使用しています。システムUIの再起動後にステータスバー、ロック画面、クイック設定を切り替えます。</string>
     <string name="font_pending_reboot_body">%1$s は再起動後どこでも使用されます。</string>
     <string name="font_pending_systemui_action">システムUIを再起動</string>
@@ -1423,7 +1423,7 @@
     <string name="emoji_apps_reset_short">アプリをリセット</string>
     <string name="emoji_apps_confirm">アプリデータ内に保存されているすべての絵文字フォントにカスタム絵文字フォントを上書きコピーし、FacebookとMessengerによる独自絵文字のダウンロードを停止します。また、対象アプリとGboardのキャッシュを消去し、Google Play開発者サービスのフォントプロバイダを無効にします。影響を受けるアプリは強制停止されます。これらのアプリがアップデートされた場合は、再度実行してください。</string>
     <string name="emoji_apps_reset_button">リセット</string>
-    <string name="emoji_apps_restore">サードパーティのアプリをリセット</string>
+    <string name="emoji_apps_restore">サードパーティのアプリを復元</string>
     <string name="emoji_apps_restore_short">アプリを復元</string>
     <string name="emoji_apps_restore_confirm">Gboard、Facebook、Messengerなどのアプリで、削除したはずのフォントに含まれる絵文字が依然として表示される場合、この操作を行うことで、アプリデータ内に保存されているすべての絵文字フォントが削除され、各アプリが改めてフォントを取得し直すようになります。具体的には、FacebookやMessengerが独自のフォントを再ダウンロードできるようになるほか、それらのアプリおよびGboardのキャッシュが消去され、Google Play開発者サービスのフォント提供機能が有効に戻ります。なお、対象となるアプリは強制停止されます。</string>
     <string name="emoji_apps_restore_button">復元</string>
@@ -1442,7 +1442,7 @@
     <string name="about_github_summary">GitHub でコードを見る</string>
     <string name="about_founders_title">創設者</string>
     <string name="about_team_members_title">チームメンバー</string>
-    <string name="about_remembering_title">記憶</string>
+    <string name="about_remembering_title">追悼</string>
     <string name="about_current_maintainers_title">現在のメンテナー</string>
     <string name="about_current_maintainers_loading_summary">OTAから現在のメンテナーを取得しています</string>
     <string name="about_current_maintainers_empty_title">有効なメンテナーが見つかりません</string>
@@ -1479,7 +1479,7 @@
     <!-- SystemUI restart dialog -->
     <string name="systemui_restart_title">システムUIを再起動</string>
     <string name="systemui_restart_message">変更を適用するには SystemUI の再起動が必要です。今すぐ再起動しますか？</string>
-    <string name="systemui_restart_not_now">今はやめろ</string>
+    <string name="systemui_restart_not_now">後で</string>
     <string name="systemui_restart_process">システムUIを再起動中…</string>
     <!-- Units -->
     <string name="unit_hz">Hz</string>
@@ -1566,7 +1566,7 @@
     <string name="charging_show_on_aod_summary">アンビエント表示モードでアニメーションを表示する</string>
     <!-- Emoji style -->
     <string name="emoji_style_title">絵文字のスタイル</string>
-    <string name="emoji_style_stock">標準 AOSPパネル</string>
+    <string name="emoji_style_stock">標準 (AOSP)</string>
     <string name="emoji_custom_label">カスタム：%1$s</string>
     <string name="emoji_download_size">ダウンロード・ %1$s</string>
     <string name="emoji_downloaded_size">ダウンロード済み · %1$s</string>
@@ -1618,7 +1618,7 @@
     <string name="dynamic_island_media_controls_title">再生のコントロール</string>
     <string name="dynamic_island_media_controls_summary">アイランド内に再生コントロールとアートワークを表示します</string>
     <string name="dynamic_island_screen_recording_title">画面録画</string>
-    <string name="dynamic_island_screen_recording_summary">アイランド内に録音のタイマーとコントロールを表示します</string>
+    <string name="dynamic_island_screen_recording_summary">アイランド内に録画のタイマーとコントロールを表示します</string>
     <string name="dynamic_island_alarms_title">アラーム</string>
     <string name="dynamic_island_alarms_summary">アイランド内に次のアラームやアクティブなアラーム通知を表示します</string>
     <string name="dynamic_island_charging_title">中程度</string>
@@ -1658,7 +1658,7 @@
     <!-- Shade style -->
     <string name="shade_color_style_title">通知シェードのスタイル</string>
     <string name="shade_color_style_summary">通知シェードとロック画面の通知表示の見た目を選択する</string>
-    <string name="shade_color_style_summary_coloros">ColorOSのクイック設定スタイル選択時は常に「すべて消去」を適用</string>
+    <string name="shade_color_style_summary_coloros">ColorOS のクイック設定スタイルを選択している場合、常にクリアスタイルが適用されます</string>
     <string name="shade_color_style_aosp">Android のストックカラー</string>
     <string name="shade_color_style_glass">壁紙が透けて見える、すりガラス風のクリアパネル</string>
     <string name="shade_color_style_tinted">アクセントカラーで色付けされたパネル（ぼかしの有無を選択可能）</string>
