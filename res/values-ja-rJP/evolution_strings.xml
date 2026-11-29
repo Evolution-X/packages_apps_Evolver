@@ -202,7 +202,7 @@
     <string name="lockscreen_custom_clock_gradient_anchor_y_title">グラデーションの角度</string>
     <string name="lockscreen_custom_clock_gradient_anchor_y_summary">グラデーションが垂直中央にある場所を制御します</string>
     <string name="lockscreen_custom_clock_gradient_radius_title">グラデーションの拡大</string>
-    <string name="lockscreen_custom_clock_gradient_radius_summary">アンカーポイントから勾配がどの程度広がっているかを制御します</string>
+    <string name="lockscreen_custom_clock_gradient_radius_summary">基準点からグラデーションが広がる範囲を調整します</string>
     <string name="lockscreen_custom_clock_color_category_title">色</string>
     <string name="lockscreen_custom_clock_gradient_category_title">グラデーション</string>
     <string name="lockscreen_custom_clock_layout_category_title">サイズと位置</string>
@@ -215,7 +215,7 @@
     <string name="lockscreen_custom_clock_dynamic_size_title">ダイナミック時計サイズ</string>
     <string name="lockscreen_custom_clock_dynamic_size_summary">ロック画面に通知やメディアがない場合に時計を大きく表示します。非常に大きな時計スタイルはサイズを維持します</string>
     <!-- Lockscreen clock: album art color override -->
-    <string name="clock_album_art_color_title">アルバムアートの色をフォロー</string>
+    <string name="clock_album_art_color_title">アルバムアートの色に合わせる</string>
     <string name="clock_album_art_color_summary">メディア再生時にアルバムアートパレットで時計の色を上書きします</string>
     <!-- Lockscreen widgets -->
     <string name="lockscreen_widgets_title">ウィジェット</string>
@@ -249,7 +249,7 @@
     <string name="lockscreen_widgets_style4">半透明 (角丸)</string>
     <string name="lockscreen_widgets_style5">正方形のぼかし</string>
     <string name="lockscreen_widgets_style6">角丸バー</string>
-    <string name="lockscreen_widgets_transparency_title">半透明の透明度</string>
+    <string name="lockscreen_widgets_transparency_title">半透明ウィジェットの不透明度</string>
     <string name="lockscreen_widgets_transparency_summary">半透明スタイルのウィジェットの不透明度を設定します</string>
     <!-- Lockscreen Weather -->
     <string name="custom_clock_weather_title">ロック画面の天気</string>
@@ -577,7 +577,7 @@
     <string name="dynamic_bar_event_audio_recording">音声の録音</string>
     <string name="dynamic_bar_event_audio_recording_summary">ボイスレコーダーとオーディオキャプチャ</string>
     <string name="dynamic_bar_event_call">通話中</string>
-    <string name="dynamic_bar_event_call_summary">着信および通話中の通話</string>
+    <string name="dynamic_bar_event_call_summary">着信および進行中の通話</string>
     <string name="dynamic_bar_event_media">メディアの再生</string>
     <string name="dynamic_bar_event_media_summary">再生中の音楽とオーディオコントロール</string>
     <string name="dynamic_bar_event_notification">通知</string>
@@ -595,7 +595,7 @@
     <string name="dynamic_bar_event_bluetooth">Bluetooth</string>
     <string name="dynamic_bar_event_bluetooth_summary">デバイスの接続状態</string>
     <string name="dynamic_bar_event_hotspot">ホットスポット</string>
-    <string name="dynamic_bar_event_hotspot_summary">モバイルホットスポットアクティブ表示</string>
+    <string name="dynamic_bar_event_hotspot_summary">アクセスポイントの稼働状況を表示します</string>
     <string name="dynamic_bar_event_ringer">着信モード</string>
     <string name="dynamic_bar_event_ringer_summary">サイレント、バイブレーション、着信音モードの変更</string>
     <string name="dynamic_bar_event_vpn">VPN</string>
@@ -911,7 +911,7 @@
     <string name="edge_light_trigger_unlock_only_title">ロック解除時のみのエッジライト点灯</string>
     <string name="edge_light_trigger_unlock_only_description">有効にすると、エッジライトはデバイスのロックが解除されている場合にのみ点灯し、通知の際には点灯しません</string>
     <string name="edge_light_display_mode_lockscreen">ロック画面のみ</string>
-    <string name="edge_light_display_mode_unlocked">アンロックされたデバイスのみ</string>
+    <string name="edge_light_display_mode_unlocked">ロック解除時のみ</string>
     <string name="edge_light_display_mode_both">両方</string>
     <string name="edge_light_color_mode_title">カラーモード</string>
     <string name="edge_light_pulse_count_title">点滅する回数</string>
@@ -928,7 +928,7 @@
     <string name="edge_light_animation_effect_sparkle">スパークル</string>
     <string name="edge_light_animation_effect_chase">チェイス</string>
     <string name="edge_light_animation_effect_comet">コメット</string>
-    <string name="edge_light_design_chase_around">周りを追跡する</string>
+    <string name="edge_light_design_chase_around">外周チェイス</string>
     <string name="edge_light_design_mirror_rain">鏡の雨</string>
     <string name="edge_light_design_corner_out">コーナーアウト</string>
     <string name="edge_light_design_fire_dance">ファイヤーダンス</string>
@@ -965,7 +965,7 @@
     <string name="edge_light_direction_normal">標準</string>
     <string name="edge_light_direction_reversed">反転</string>
     <string name="edge_light_spread_title">グロースプレッド</string>
-    <string name="edge_light_spread_summary">エッジからどのくらい内側の光が伸びているのか</string>
+    <string name="edge_light_spread_summary">画面の端から内側に光が広がる範囲を調整します</string>
     <string name="edge_light_intensity_title">グローの強度</string>
     <string name="edge_light_intensity_summary">グローエフェクトのピークの明るさ</string>
     <!-- Power menu -->
@@ -1086,14 +1086,14 @@
     <string name="pif_delete_title">%s を削除しますか？</string>
     <string name="pif_delete_message">この設定ファイルは完全に削除されます。</string>
     <string name="pif_wipe_playstore_title">Playストアのデータを消去しますか？</string>
-    <string name="pif_wipe_playstore_message">このフィンガープリントを適用することは、新鮮なPlay Storeセッションで最適です。 Play Storeアプリのデータを消去しますか？これでサインアウトし、ローカルキャッシュとダウンロードキューを消去します。</string>
+    <string name="pif_wipe_playstore_message">このフィンガープリントは、Play ストアのデータを初期化した状態で適用するのが最適です。Play ストアのデータを消去しますか？実行するとサインアウトされ、ローカルキャッシュとダウンロードキューが削除されます。</string>
     <string name="pif_wipe_confirm">データを消去</string>
     <string name="spoof_choice_select">選択</string>
     <string name="pif_deleted">%s を削除しました</string>
     <string name="pif_failed">失敗: %s</string>
     <string name="pif_select_device">デバイスを選択</string>
     <string name="pif_recommended_suffix">おすすめ</string>
-    <string name="pif_device_suggested">%1$s ・提案</string>
+    <string name="pif_device_suggested">%1$s · おすすめ</string>
     <string name="pif_footer_body">Canary フィンガープリントは1日に最大1回チェックされ、有効期限が切れる約2週間以内になると自動的に置き換えられます。Canary の設定はリリース日から約6週間で期限切れになります。有効期限はアクティブな設定の概要に表示されます。\n\n【手動で設定する場合】\n1.「Pixel Canary フィンガープリントを取得」をタップしてデバイスを選択します。\n2.デバイスが見つからない場合は、信頼できる情報元から動作する PIF 設定をインポートします。（※設定ファイルは同梱されていません）\n3.Play Integrity のステータスを再確認します。\n\n新しい設定をインポートする前に、必ず既存のアクティブな設定を削除してください。期限切れの PIF 設定を読み込むと、有効なキーボックスがあっても TrickyStore の Strong integrity（強力な整合性）の検証に失敗します。\n\n【高度な偽装設定】\n・Play ストアのフィンガープリントを偽装: 特に指示がない限り無効にしておきます。Play ストアへの FINGERPRINT の偽装はほとんど必要とされず、不具合を引き起こす可能性があります。\n・Play ストアに SDK を偽装: Play ストアに対して SDK 32 を提示し、Android 13 より前のレガシー判定パスを強制します。Play ストアの動作に影響が出る可能性があるため、テスト時以外はオフにしてください。\n・ビルドフィールドとシステムプロパティを偽装: オンにしておきます。これらは DroidGuard に偽装したフィンガープリント情報を報告します。\n・Keystore プロバイダを偽装: キーボックスを使用している場合はオフにしてください。キーボックスのアテステーション（認証）をバイパスしてしまうためです。\n・ROM 署名を偽装: 実験的な機能です。</string>
     <string name="pif_invalid_fingerprint">フィンガープリントの形式が無効です</string>
     <string name="pif_no_devices_found">デバイスが見つかりません</string>
@@ -1109,7 +1109,7 @@
     <string name="pif_spoof_provider_title">キーストアプロバイダを偽装する</string>
     <string name="pif_spoof_provider_summary">DroidGuardの証明書チェーン要求を失敗させます。これはキーボックスの認証をバイパスするため、キーボックスが使用されているときはオフにしておいてください</string>
     <string name="pif_spoof_signature_title">ROM署名を偽装する</string>
-    <string name="pif_spoof_signature_summary">実験中です。DroidGuardのtest-keyのROM禁止を回避します</string>
+    <string name="pif_spoof_signature_summary">試験的機能です。DroidGuard による test-keys 署名 ROM のブロックを回避します</string>
     <string name="pif_reset_advanced_title">高度な偽装をリセット</string>
     <string name="pif_reset_advanced_message">すべての高度な偽装オプションをデフォルトにリセットしますか？現在のフィンガープリントは保持されます。</string>
     <string name="pif_vending_finger_disabled">無効 (デフォルト)</string>
@@ -1173,7 +1173,7 @@
     <string name="ts_target_list_invalid">ターゲットリストが拒否されました: %s</string>
     <string name="ts_failed">失敗: %s</string>
     <string name="ts_footer_body">キーボックスは自動的に取得され、有効な状態が維持されます。失効状況は24時間ごとにチェックされ、現在のキーボックスが失効または停止された場合は、公式ソースから新しいキーボックスが取得されます。\n\n【手動で設定する場合】\n1.「最新のキーボックスを取得」をタップして自動ダウンロードするか、信頼できる情報元から独自のキーボックスをインポートしてください。\n2. 「ターゲットアプリの管理」を開き、整合性チェックが必要なアプリを選択します。\n3. 端末の TEE が正常に機能している場合はターゲットモードを「Leaf」に設定し、そうでない場合は「自動」のままにしてください。\n4. 再度 Play Integrity のステータスを確認します。\n\n注: 有効な最新キーボックスが利用できない場合、自動取得は24時間停止された後に再試行されます。新しいキーボックスをインポートする前に、必ず既存のキーボックスを削除してください。</string>
-    <string name="ts_patch_stale_warning">%1$s (古い、12ヶ月以上)</string>
+    <string name="ts_patch_stale_warning">%1$s (12 か月以上前の古いパッチ)</string>
     <string name="ts_security_patch">セキュリティパッチの日付</string>
     <string name="ts_no_patch">未設定 (デバイスの既定を使用)</string>
     <string name="ts_mode_auto">自動</string>
@@ -1272,7 +1272,7 @@
     <string name="lock_glymps_folder_dialog_title">ローカル壁紙フォルダ</string>
     <string name="lock_glymps_folder_missing_message">フォルダはまだ存在しません。\n\n場所: %1$s\n\n作成しますか？</string>
     <string name="lock_glymps_folder_create">フォルダを作成</string>
-    <string name="lock_glymps_folder_created">作成されたフォルダ: %1$s</string>
+    <string name="lock_glymps_folder_created">フォルダを作成しました: %1$s</string>
     <string name="lock_glymps_folder_create_failed">フォルダの作成に失敗しました</string>
     <string name="lock_glymps_folder_info_message">フォルダーの場所: %1$s\n\n見つかった壁紙: %2$d\n\n対応形式: JPG, PNG, WEBP\n\nこのフォルダーに壁紙画像を配置すると、それらがランダムに使用されます。</string>
     <string name="lock_glymps_custom_urls_dialog_title">カスタム壁紙URL</string>
@@ -1285,7 +1285,7 @@
     <string name="lock_glymps_cache_cleared">キャッシュをクリアしました。新しい壁紙がダウンロードされます。</string>
     <string name="lock_glymps_behavior_category">動作</string>
     <string name="lock_glymps_change_on_title">壁紙の変更タイミング</string>
-    <string name="lock_glymps_change_on_summary">壁紙を変更する時</string>
+    <string name="lock_glymps_change_on_summary">壁紙を変更するタイミングを設定します</string>
     <string name="lock_glymps_timer_interval_title">タイマーの間隔</string>
     <string name="lock_glymps_timer_interval_summary">壁紙を自動的に変更する頻度</string>
     <string name="lock_glymps_footer_title">情報</string>
@@ -1322,14 +1322,14 @@
     <string name="custom_gradient_angle_summary">グラデーションを反時計回りに回転させます。0°の場合、グラデーションは始点から終点へと流れます（スライダーの塗りつぶし方向と同じ向きです）</string>
     <!-- Liquid Glass -->
     <string name="liquid_glass_title">Liquid Glass</string>
-    <string name="liquid_glass_summary">ぼやけた表面を、縁が光るガラスとして描く</string>
+    <string name="liquid_glass_summary">ぼかし背景を、縁に光沢のあるガラス質感で描画します</string>
     <string name="liquid_glass_use_title">Liquid Glassを使用</string>
     <string name="liquid_glass_use_summary">Dynamic Islandのカードなど、システムのすりガラス状の表面を、ガラスの質感に変更</string>
     <string name="liquid_glass_style_title">スタイル</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
     <string name="liquid_glass_refraction_title">屈折</string>
-    <string name="liquid_glass_refraction_summary">グラスの縁が、そのすぐ向こうにあるものの中で、どれほど曲がっているか</string>
+    <string name="liquid_glass_refraction_summary">ガラスの縁で背景がどの程度屈折して見えるかを調整します</string>
     <string name="liquid_glass_shade_category">シェード</string>
     <string name="liquid_glass_dual_tone_title">デュアルトーンシェード</string>
     <string name="liquid_glass_dual_tone_summary">通知の背景にうっすらと色をつけ、クイック設定と区別しやすくする</string>
@@ -1337,7 +1337,7 @@
     <string name="liquid_glass_tab_bars_title">ガラスのタブバー</string>
     <string name="liquid_glass_tab_bars_summary">アプリのボトムバーを、iOS風のガラスのカプセルとして浮かせて表示する</string>
     <string name="liquid_glass_tab_bars_apps_title">アプリを選択</string>
-    <string name="liquid_glass_tab_bars_apps_summary">アプリに対してガラスをオフにするか、あるいはそのコンテンツがバーの下に表示されるようにする</string>
+    <string name="liquid_glass_tab_bars_apps_summary">アプリごとにガラス効果をオフにするか、バーの背後にコンテンツを表示するかを設定します</string>
     <string name="liquid_glass_tab_bar_mode_off">OFF</string>
     <string name="liquid_glass_tab_bar_mode_glass">ガラス</string>
     <string name="liquid_glass_tab_bar_mode_float">フローティング</string>
@@ -1374,7 +1374,7 @@
     <string name="font_online_progress">%1$d%%</string>
     <string name="font_online_style_italic">%1$s イタリック</string>
     <!-- Two letters, capital and small, that show the shape of a font; use ones from your script -->
-    <string name="font_sample_hint">独自のテキストを試してみてください</string>
+    <string name="font_sample_hint">テキストを入力してプレビュー</string>
     <string name="font_sample_clear">テキストを消去</string>
     <string name="font_default">既定</string>
     <string name="font_install_message">別のフォントを選択するまで、システムやアプリのテキストにこのフォントが使用されます。このファイルのスタイルのみがインストールされるため、太字や斜体もこのフォントをもとに生成されます。フォントスタイルは「デフォルト」に戻り、システム全体に適用するには再起動が必要です。</string>
