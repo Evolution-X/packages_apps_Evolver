@@ -30,12 +30,6 @@
         android:fragment="org.evolution.settings.fragments.lockscreen.WallpaperDepth"
         android:defaultValue="false" />
 
-    <org.evolution.settings.preferences.SecureSettingSwitchPreference
-        android:key="custom_clock_weather"
-        android:title="@string/custom_clock_weather_title"
-        android:summary="@string/custom_clock_weather_summary"
-        android:defaultValue="false" />
-
     <org.evolution.settings.preferences.SystemSettingSwitchPreference
         android:key="custom_aod_image_enabled"
         android:title="@string/lockscreen_custom_image_enabled_title"
