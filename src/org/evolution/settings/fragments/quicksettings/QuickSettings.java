@@ -51,6 +51,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
     private static final String KEY_MEDIA_WAVEFORM_SEEKBAR = "media_waveform_seekbar";
     private static final String KEY_QS_HEADER_CLOCK_STYLE = "qs_header_clock_style";
     private static final String KEY_QS_PANEL_STYLE_PAGE = "qs_panel_style_page";
+    private static final String KEY_SHADE_LAYOUT = "shade_layout";
 //    private static final String KEY_QS_SHOW_MEDIA_PLAYER = "qs_show_media_player";
 //    private static final String KEY_QS_TILE_ALTERNATE_COLOR = "qs_tile_alternate_color";
     private static final String KEY_QS_TILE_HAPTIC = "qs_tile_haptic";
@@ -65,6 +66,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
 
     private ListPreference mBrightnessSliderPosition;
     private Preference mQsPanelStylePage;
+    private Preference mShadeLayout;
     private ListPreference mShowBrightnessSlider;
     private ListPreference mVolumeSliderMode;
 //    private SecureSettingListPreference mQsShowMediaPlayer;
@@ -151,6 +153,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
 //        mQsTileAlternateColor.setOnPreferenceChangeListener(this);
 
         mQsPanelStylePage = findPreference(KEY_QS_PANEL_STYLE_PAGE);
+        mShadeLayout = findPreference(KEY_SHADE_LAYOUT);
         mQsHeaderClockStyle = findPreference(KEY_QS_HEADER_CLOCK_STYLE);
         mQsHeaderClockStyle.setOnPreferenceChangeListener(this);
     }
@@ -159,6 +162,10 @@ public class QuickSettings extends SettingsPreferenceFragment implements
     public void onResume() {
         super.onResume();
         updatePanelStyleSummary();
+        boolean split = Settings.System.getIntForUser(getContext().getContentResolver(),
+                Settings.System.QS_DUAL_SHADE, 0, UserHandle.USER_CURRENT) != 0;
+        mShadeLayout.setSummary(split ? R.string.shade_layout_split
+                : R.string.shade_layout_combined);
     }
 
     /** Shows the panel style that is picked on its own page. */
