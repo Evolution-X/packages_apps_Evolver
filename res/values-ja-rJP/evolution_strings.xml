@@ -60,8 +60,8 @@
     <string name="dialog_blur_summary">システムダイアログとトーストの背景をぼかす</string>
     <!-- Themes/Boot animation -->
     <string name="themes_boot_animation_title">起動アニメーション</string>
-    <string name="boot_animation_applied_error">ブートアニメーションの適用に失敗しました</string>
-    <string name="boot_animation_preview_title">ブートアニメーションのプレビュー</string>
+    <string name="boot_animation_applied_error">起動アニメーションの適用に失敗しました</string>
+    <string name="boot_animation_preview_title">起動アニメーションのプレビュー</string>
     <string name="boot_animation_no_preview">プレビューは利用できません</string>
     <string name="boot_animation_custom_pick">起動アニメーションの zip ファイルを選択してください</string>
     <string name="boot_animation_custom_replace">タップして別のzipを選択</string>
@@ -71,7 +71,7 @@
     <string name="boot_animation_delete_download">ダウンロードを削除</string>
     <string name="boot_animation_catalog_retry">再試行</string>
     <string name="boot_animation_catalog_error">オンラインの起動アニメーションを読み込めませんでした。接続を確認してください。</string>
-    <string name="boot_animation_error_download">起動アニメーションをダウンロードできませんでした。接続を確認して再度お試し下さい。</string>
+    <string name="boot_animation_error_download">起動アニメーションをダウンロードできませんでした。接続を確認して再度お試しください。</string>
     <string name="boot_animation_error_checksum">ダウンロードした起動アニメーションが、想定されていたファイルと一致しませんでした。後でもう一度試してください。</string>
     <!-- Themes/Monet Settings -->
     <string name="monet_settings_title">色のカスタマイズ</string>
@@ -118,7 +118,7 @@
     <string name="tone_shift_dark_desc">コントラスト設定に関係なく、ライトモードのすべての色を明るく (+) または暗く (−) 調整します。</string>
     <!-- Secondary seed -->
     <string name="secondary_seed_category">セカンダリシードの色</string>
-    <string name="use_secondary_seed_title">セカンダリシードを有効</string>
+    <string name="use_secondary_seed_title">セカンダリシードを使用</string>
     <string name="use_secondary_seed_desc">2 トーンのテーマを作成するため、別のシードカラーからセカンダリとターシャリのパレットを生成します</string>
     <string name="secondary_seed_color_title">セカンダリシードの色</string>
     <!-- Lock screen -->
@@ -178,7 +178,7 @@
     <string name="ls_clock_title">ロック画面の時計</string>
     <string name="ls_clock_summary">時計のスタイルとウィジェットを設定</string>
     <string name="clock_styles_disclaimer_title">続行する前に</string>
-    <string name="clock_styles_disclaimer_message">時計の文字やウィジェットをご利用いただくために、以下の設定を行ってください：\n\n• ロック画面の「スマートスペース」を無効にする\n• ロック画面の天気を無効にする\n• 大きな時計のスタイルを無効にする\n\nこれらの設定は、ロック画面の設定から変更できます。</string>
+    <string name="clock_styles_disclaimer_message">時計の文字やウィジェットをご利用いただくために、以下の設定を行ってください：\n\n• ロック画面の「スナップショット」を無効にする\n• ロック画面の天気を無効にする\n• 大きな時計のスタイルを無効にする\n\nこれらの設定は、ロック画面の設定から変更できます。</string>
     <!-- Lock screen/Custom clock -->
     <string name="lockscreen_custom_clock_style_title">カスタム時計スタイル</string>
     <string name="lockscreen_custom_clock_style_summary">ロック画面の時計のスタイルを設定します</string>
@@ -219,7 +219,7 @@
     <string name="clock_album_art_color_summary">メディア再生時にアルバムアートパレットで時計の色を上書きします</string>
     <!-- Lockscreen widgets -->
     <string name="lockscreen_widgets_title">ウィジェット</string>
-    <string name="lockscreen_widgets_enabled_title">ロック画面のウィジェットを有効化</string>
+    <string name="lockscreen_widgets_enabled_title">ロック画面のウィジェットを使用する</string>
     <string name="lockscreen_widgets_enabled_summary">ロック画面にウィジェットを追加します</string>
     <string name="lockscreen_display_widgets_title">デバイス情報ウィジェット</string>
     <string name="lockscreen_widgets_color_mode_title">ウィジェットのカラーモード</string>
@@ -326,14 +326,14 @@
     <string name="keyguard_scrim_transparent_title">透明なロック画面のスクリム</string>
     <string name="keyguard_scrim_transparent_summary">ロック画面の壁紙の減光レイヤーを隠す</string>
     <!-- Lock screen/Smartspace -->
-    <string name="lockscreen_smartspace_title">スマートスペース</string>
-    <string name="lockscreen_smartspace_summary">利用可能な場合に Google スマートスペースを表示します</string>
+    <string name="lockscreen_smartspace_title">スナップショット</string>
+    <string name="lockscreen_smartspace_summary">利用可能な場合に Googleスナップショットを表示します</string>
     <string name="lockscreen_smartspace_custom_clock_info">カスタム時計スタイルが有効になっている間は利用できません</string>
     <!-- Lock screen/Depth wallpaper -->
     <string name="depthwall_file_header_select_title">深度壁紙を選択</string>
     <string name="depthwall_file_header_select_summary">ストレージから深度壁紙画像を選択します。</string>
     <string name="depthwall_wallpaper_enabled_title">深度エフェクト壁紙</string>
-    <string name="depthwall_wallpaper_enabled_summary">iOS をインスパイアした奥行きのある壁紙を有効化します。被写体の画像が必要です。</string>
+    <string name="depthwall_wallpaper_enabled_summary">iOS をインスパイアした奥行きのある壁紙を使用します。被写体の画像が必要です。</string>
     <string name="depthwall_wallpaper_opacity_title">奥行きのある壁紙の透明度</string>
     <string name="depth_wallpaper_bottom_fade_title">下部にフェード</string>
     <string name="depth_wallpaper_bottom_fade_summary">下部の壁紙をフェードアウトします</string>
@@ -352,7 +352,7 @@
     <string name="depthwall_clear_subject_confirm_message">現在の深度壁紙の被写体画像が削除されます。続行しますか？</string>
     <string name="depthwall_clear_subject_done_toast">被写体の画像を消去しました</string>
     <string name="depthwall_spatial_effect_title">空間エフェクト</string>
-    <string name="depthwall_spatial_effect_summary">端末を傾けると、ロック画面の深度壁紙に3Dの立体効果が追加されます。</string>
+    <string name="depthwall_spatial_effect_summary">デバイスを傾けると、ロック画面の深度壁紙に3Dの立体効果が追加されます。</string>
     <string name="depthwall_spatial_sensitivity_title">空間感度</string>
     <string name="depthwall_spatial_sensitivity_summary">3D空間効果の移動感度を調整します</string>
     <string name="dw_footer_text">奥行きのある壁紙は、iOS の壁紙の被写体切り抜きからインスピレーションを得て、ロック画面の時計の上に被写体画像を重ねます。\n\n設定方法:\n1. 被写体の後ろに配置したい背景で壁紙を設定します。\n2. ロック画面の時計の上に重ねる被写体画像を選択します。\n3. オフセットと不透明度を好みに合わせて調整します。</string>
@@ -377,9 +377,9 @@
     <string name="status_bar_colored_icons_title">色付きのアイコン</string>
     <string name="status_bar_colored_icons_summary">アプリの通知にオリジナルのアプリアイコンを使用します</string>
     <string name="status_bar_notif_count_title">通知の数</string>
-    <string name="status_bar_notif_count_summary">保留中の通知の数を表示する</string>
+    <string name="status_bar_notif_count_summary">保留中の通知の数を表示します</string>
     <string name="status_bar_lyric_title">ステータスバーの歌詞</string>
-    <string name="status_bar_lyric_summary">ステータスバーに歌詞を表示する</string>
+    <string name="status_bar_lyric_summary">ステータスバーに歌詞を表示します</string>
     <!-- Status bar/Carrier -->
     <string name="status_bar_carrier_category_title">キャリアラベル</string>
     <string name="lockscreen_show_carrier_title">キャリアラベルを表示</string>
@@ -387,7 +387,7 @@
     <string name="carrier_show_statusbar_only">ステータスバーのみ</string>
     <string name="carrier_show_both">ロック画面とステータスバー</string>
     <string name="custom_carrier_label_title">カスタムキャリアラベル</string>
-    <string name="custom_carrier_label_summary">タップしてカスタムキャリアラベルを設定する</string>
+    <string name="custom_carrier_label_summary">タップしてカスタムキャリアラベルを設定します</string>
     <string name="custom_carrier_label_dialog_message">キャリアラベルをカスタムテキストに置き換えます。実際のキャリアラベルを使用する場合は空のままにしてください。</string>
     <!-- Status bar/Battery -->
     <string name="status_bar_battery_category_title">バッテリー</string>
@@ -405,9 +405,9 @@
     <string name="status_bar_battery_percent_text_inside">アイコンの中</string>
     <string name="status_bar_battery_percent_text_next">アイコンの外</string>
     <string name="status_bar_battery_text_charging_title">充電中は常に割合を表示</string>
-    <string name="status_bar_battery_text_charging_summary">デバイスの充電中は常にバッテリー残量を表示する</string>
+    <string name="status_bar_battery_text_charging_summary">デバイスの充電中は常にバッテリー残量を表示します</string>
     <string name="battery_bar_title">バッテリーバー</string>
-    <string name="battery_bar_summary">ステータスバー上部にバッテリーバーを表示しカスタマイズする</string>
+    <string name="battery_bar_summary">ステータスバー上部にバッテリーバーを表示しカスタマイズします</string>
     <string name="battery_bar_color">バーの色</string>
     <string name="battery_bar_charging_color">充電時の色</string>
     <string name="battery_bar_battery_low_color">残量低下時の色</string>
@@ -419,24 +419,24 @@
     <string name="battery_bar_style_reversed">反転</string>
     <string name="battery_bar_use_charging_color">カスタムの充電時の色</string>
     <string name="battery_bar_blend_color_title">色のブレンド</string>
-    <string name="battery_bar_blend_color_summary">バッテリー残量に基づいて色をブレンドする</string>
+    <string name="battery_bar_blend_color_summary">バッテリー残量に基づいて色をブレンドします</string>
     <string name="battery_bar_blend_color_reverse_title">色の順番を反転</string>
     <string name="battery_bar_blend_color_reverse_summary_off">満充電 → 空: 赤 ← 緑 ← 青 ← 赤</string>
     <string name="battery_bar_blend_color_reverse_summary_on">満充電 → 空: 赤 → 緑 → 青 → 赤</string>
     <string name="battery_bar_use_gradient_color">グラデーションカラーを使用</string>
-    <string name="battery_bar_gradient_color_summary">バッテリー残量に応じたグラデーションを使用する</string>
+    <string name="battery_bar_gradient_color_summary">バッテリー残量に応じたグラデーションを使用します</string>
     <string name="battery_bar_high_color">高残量時の色</string>
     <string name="battery_bar_low_color">低残量時の色</string>
     <string name="battery_bar_animate_color">充電アニメーションの色</string>
     <!-- Status bar/Clock & date -->
     <string name="status_bar_clock_and_date_title">時計と日付</string>
-    <string name="status_bar_clock_and_date_summary">時計と日付を編集する</string>
+    <string name="status_bar_clock_and_date_summary">時計と日付を編集します</string>
     <string name="status_bar_clock_position_title">時計の位置</string>
     <string name="status_bar_clock_position_right">右</string>
     <string name="status_bar_clock_position_left">左</string>
     <string name="status_bar_clock_position_center">中央</string>
     <string name="status_bar_clock_seconds_title">時計の秒</string>
-    <string name="status_bar_clock_seconds_summary">ステータスバーの時計の横に秒を表示する</string>
+    <string name="status_bar_clock_seconds_summary">ステータスバーの時計の横に秒を表示します</string>
     <string name="status_bar_clock_auto_hide_title">自動非表示</string>
     <string name="status_bar_clock_auto_hide_summary">ランチャーが表示されている間は時計を隠す</string>
     <string name="status_bar_am_pm_title">AM/PM</string>
@@ -546,7 +546,7 @@
     <string name="network_traffic_mode_down">ダウンロードのみ</string>
     <string name="network_traffic_mode_all">アップロードとダウンロード</string>
     <string name="network_traffic_autohide">自動非表示</string>
-    <string name="network_traffic_autohide_summary">非アクティブ時にトラフィックモニターを非表示にする</string>
+    <string name="network_traffic_autohide_summary">非アクティブ時にトラフィックモニターを非表示にします</string>
     <string name="network_traffic_autohide_threshold">非アクティブ判定のしきい値</string>
     <string name="network_traffic_refresh_interval_title">更新の間隔</string>
     <string name="network_traffic_refresh_interval_summary">通信速度の更新間隔</string>
@@ -558,7 +558,7 @@
     <!-- Status bar/Dynamic Bar -->
     <string name="dynamic_bar">ダイナミックバー</string>
     <string name="dynamic_bar_summary">録音、メディア、タイマーなどのアクティブなイベントを表示するスマートステータスバーチップ</string>
-    <string name="dynamic_bar_enable_summary">ライブイベント用のダイナミックチップをステータスバーに表示する</string>
+    <string name="dynamic_bar_enable_summary">ライブイベント用のダイナミックチップをステータスバーに表示します</string>
     <string name="dynamic_bar_keyguard_enable">ロック画面のダイナミックバー</string>
     <string name="dynamic_bar_keyguard_enable_summary">ロック画面のインジケーターをダイナミックバーチップに置き換える</string>
     <string name="dynamic_bar_keyguard_battery_chip">ロック画面のバッテリー情報</string>
@@ -594,24 +594,24 @@
     <string name="dynamic_bar_event_charging_summary">電源接続時のバッテリー残量</string>
     <string name="dynamic_bar_event_bluetooth">Bluetooth</string>
     <string name="dynamic_bar_event_bluetooth_summary">デバイスの接続状態</string>
-    <string name="dynamic_bar_event_hotspot">ホットスポット</string>
+    <string name="dynamic_bar_event_hotspot">アクセスポイント</string>
     <string name="dynamic_bar_event_hotspot_summary">アクセスポイントの稼働状況を表示します</string>
     <string name="dynamic_bar_event_ringer">着信モード</string>
     <string name="dynamic_bar_event_ringer_summary">サイレント、バイブレーション、着信音モードの変更</string>
     <string name="dynamic_bar_event_vpn">VPN</string>
-    <string name="dynamic_bar_event_vpn_summary">有効な VPN 接続インジケーター</string>
+    <string name="dynamic_bar_event_vpn_summary">有効なVPN 接続インジケーター</string>
     <string name="dynamic_bar_event_clipboard">クリップボード</string>
     <string name="dynamic_bar_event_clipboard_summary">コピーされたテキストと画像のプレビュー</string>
     <string name="dynamic_bar_event_torch">トーチ</string>
-    <string name="dynamic_bar_event_torch_summary">フラッシュライトのトグルと明るさ</string>
+    <string name="dynamic_bar_event_torch_summary">ライトのトグルと明るさ</string>
     <string name="dynamic_bar_event_ongoing">進行中のアクティビティ</string>
     <string name="dynamic_bar_event_ongoing_summary">ナビゲーション、配達、その他のライブアクティビティ</string>
     <string name="dynamic_bar_event_sports">スポーツ</string>
     <string name="dynamic_bar_event_sports_summary">ライブスコアと試合の更新情報</string>
     <string name="dynamic_bar_event_app_switch">最近のアプリの切り替え</string>
-    <string name="dynamic_bar_event_app_switch_summary">最近使用したアプリを切り替えるときにチップを表示する</string>
+    <string name="dynamic_bar_event_app_switch_summary">最近使用したアプリを切り替えるときにチップを表示します</string>
     <string name="dynamic_bar_event_biometric">生体認証によるロック解除</string>
-    <string name="dynamic_bar_event_biometric_summary">指紋または顔認証によるロック解除時にチップを表示する</string>
+    <string name="dynamic_bar_event_biometric_summary">指紋または顔認証によるロック解除時にチップを表示します</string>
     <string name="dynamic_bar_guide_title">ダイナミックバーの使い方</string>
     <!-- Dynamic Bar guide: expanded timer demo labels -->
     <string name="dynamic_bar_demo_running">実行中</string>
@@ -630,7 +630,7 @@
     <string name="dynamic_bar_footer_body">ダイナミックバーは、ステータスバーをインタラクティブなハブに変えます。システムイベントに基づいてチップが表示・アニメーションされ、作業を中断することなく一目で情報を確認できます。\n\n各イベントタイプには独自のアクセントカラーがあり、展開されたカードからクイックアクションが可能です。</string>
     <!-- Status bar/Cutout progress ring -->
     <string name="cutout_progress_title">カットアウトのプログレスリング</string>
-    <string name="cutout_progress_summary">カメラのカットアウトの周囲に進行状況リングを表示する</string>
+    <string name="cutout_progress_summary">カメラのカットアウトの周囲に進行状況リングを表示します</string>
     <string name="cutout_progress_cat_behaviour">動作</string>
     <string name="cutout_progress_cat_bg_ring">背景リング</string>
     <string name="cutout_progress_cat_finish">終了アニメーション</string>
@@ -662,27 +662,27 @@
     <string name="cutout_progress_finish_flash_title">完了時にフラッシュ</string>
     <string name="cutout_progress_finish_flash_summary">完了時にリングを完了色で短時間フラッシュさせます</string>
     <string name="cutout_progress_pulse_title">完了パルス</string>
-    <string name="cutout_progress_pulse_summary">終了アニメーションの前に短く輝度を上げます</string>
+    <string name="cutout_progress_pulse_summary">終了アニメーションの前に短く明るさを上げます</string>
     <string name="cutout_progress_path_mode_title">ピルモード</string>
-    <string name="cutout_progress_path_mode_summary">細長いカットアウトにピル形状のパスを使用する</string>
+    <string name="cutout_progress_path_mode_summary">細長いカットアウトにピル形状のパスを使用します</string>
     <string name="cutout_progress_scale_x_title">水平スケール</string>
     <string name="cutout_progress_scale_y_title">垂直スケール</string>
     <string name="cutout_progress_offset_x_title">水平オフセット</string>
     <string name="cutout_progress_offset_y_title">垂直オフセット</string>
     <string name="cutout_progress_percent_enabled_title">パーセンテージを表示</string>
-    <string name="cutout_progress_percent_enabled_summary">ダウンロードの進行状況をパーセンテージで表示する</string>
+    <string name="cutout_progress_percent_enabled_summary">ダウンロードの進行状況をパーセンテージで表示します</string>
     <string name="cutout_progress_percent_size_title">パーセンテージのテキストサイズ</string>
-    <string name="cutout_progress_percent_bold_title">パーセンテージを太字にする</string>
+    <string name="cutout_progress_percent_bold_title">パーセンテージを太字にします</string>
     <string name="cutout_progress_percent_position_title">パーセンテージの位置</string>
     <string name="cutout_progress_filename_enabled_title">ファイル名を表示</string>
-    <string name="cutout_progress_filename_enabled_summary">ダウンロード中のファイル名を表示する</string>
+    <string name="cutout_progress_filename_enabled_summary">ダウンロード中のファイル名を表示します</string>
     <string name="cutout_progress_filename_size_title">ファイル名のテキストサイズ</string>
-    <string name="cutout_progress_filename_bold_title">ファイル名を太字にする</string>
+    <string name="cutout_progress_filename_bold_title">ファイル名を太字にします</string>
     <string name="cutout_progress_filename_position_title">ファイル名の位置</string>
     <string name="cutout_progress_filename_max_chars_title">ファイル名の最大長</string>
     <string name="cutout_progress_filename_truncate_title">ファイル名の切り詰め</string>
     <string name="cutout_progress_badge_title">ダウンロード数バッジを表示</string>
-    <string name="cutout_progress_badge_summary">実行中のダウンロード数をバッジで表示する</string>
+    <string name="cutout_progress_badge_summary">実行中のダウンロード数をバッジで表示します</string>
     <string name="cutout_progress_badge_size_title">バッジのテキストサイズ</string>
     <string name="cutout_progress_badge_offset_x_title">バッジの水平オフセット</string>
     <string name="cutout_progress_badge_offset_y_title">バッジの垂直オフセット</string>
@@ -694,13 +694,13 @@
     <string name="cutout_progress_glow_enabled_summary">進行状況リングの周囲にハロー効果を追加</string>
     <string name="cutout_progress_glow_radius_title">グローの半径</string>
     <string name="cutout_progress_battery_indicator_title">バッテリーリング</string>
-    <string name="cutout_progress_battery_indicator_summary">充電中または満充電時に、カットアウトの周囲にバッテリー残量を表示する</string>
+    <string name="cutout_progress_battery_indicator_summary">充電中または満充電時に、カットアウトの周囲にバッテリー残量を表示します</string>
     <string name="cutout_progress_charging_ring_title">充電リング</string>
-    <string name="cutout_progress_charging_ring_summary">充電中にカットアウトの周囲にバッテリー残量をリングで表示する</string>
+    <string name="cutout_progress_charging_ring_summary">充電中にカットアウトの周囲にバッテリー残量をリングで表示します</string>
     <string name="cutout_progress_charging_pulse_title">充電パルス</string>
-    <string name="cutout_progress_charging_pulse_summary">充電中に中心から外側に向かって繰り返すパルスをアニメーション表示する</string>
+    <string name="cutout_progress_charging_pulse_summary">充電中に中心から外側に向かって繰り返すパルスをアニメーション表示します</string>
     <string name="cutout_progress_music_title">ミュージックリング</string>
-    <string name="cutout_progress_music_summary">メディア再生の進行状況を追跡するビジュアライザーリングを表示する</string>
+    <string name="cutout_progress_music_summary">メディア再生の進行状況を追跡するビジュアライザーリングを表示します</string>
     <string name="cutout_progress_music_color_mode_title">カラーモード</string>
     <string name="cutout_progress_music_color_mode_album_icon">アルバムアイコンの色</string>
     <string name="cutout_progress_music_color_mode_accent">システムアクセント</string>
@@ -721,25 +721,25 @@
     <string name="qs_single_tone_title">シングルカラークイック設定</string>
     <string name="qs_single_tone_summary">通知の背景を非表示にして、クイック設定の見た目を統一します</string>
     <string name="qs_tile_alternate_color_title">クイック設定タイルの代替色</string>
-    <string name="qs_tile_alternate_color_summary">クイック設定タイルに別の背景色を使用する</string>
+    <string name="qs_tile_alternate_color_summary">クイック設定タイルに別の背景色を使用します</string>
     <string name="qs_brightness_slider_shape_title">明るさスライダーの形状</string>
     <string name="media_waveform_seekbar_title">波形シークバー</string>
-    <string name="media_waveform_seekbar_summary">メディア再生の進行状況にアニメーション波形効果を表示する</string>
+    <string name="media_waveform_seekbar_summary">メディア再生の進行状況にアニメーション波形効果を表示します</string>
     <string name="floating_rotation_button_title">フローティング回転ボタン</string>
-    <string name="floating_rotation_button_summary">デバイスの向きが変わったときに回転用のフローティングボタンを表示する</string>
+    <string name="floating_rotation_button_summary">デバイスの向きが変わったときに回転用のフローティングボタンを表示します</string>
     <!-- Quick settings -->
     <string name="quick_settings_interface_category">インターフェース</string>
     <string name="qs_panel_style_title">クイック設定パネルのスタイル</string>
     <string name="qs_style_preview_on">ON</string>
     <string name="qs_style_preview_off">OFF</string>
     <string name="qs_panel_style_card">カード</string>
-    <string name="qs_panel_style_classic">Android11</string>
+    <string name="qs_panel_style_classic">Android 11</string>
     <string name="qs_remix_style_title">リミックススタイル</string>
     <string name="quick_settings_layout_category_title">レイアウト</string>
     <string name="quick_settings_tile_label_hide_title">ラベルを非表示</string>
-    <string name="quick_settings_tile_label_hide_summary">タイル内にアイコンのみを表示する</string>
+    <string name="quick_settings_tile_label_hide_summary">タイル内にアイコンのみを表示します</string>
     <string name="qs_coloros_media_art_fill_title">メディアカードをアートで埋める</string>
-    <string name="qs_coloros_media_art_fill_summary">メディアカード全体に、サムネイルではなくアルバムアートを表示する</string>
+    <string name="qs_coloros_media_art_fill_summary">メディアカード全体に、サムネイルではなくアルバムアートを表示します</string>
     <string name="qs_nothing_color_style_title">Nothing カラースタイル</string>
     <string name="qs_nothing_color_style_flat">Nothing OS 5.0、フラット</string>
     <string name="qs_nothing_color_style_translucent">Nothing OS 5.0、半透明</string>
@@ -798,7 +798,7 @@
     <string name="quick_settings_brightness_slider_position_top">上部</string>
     <string name="quick_settings_brightness_slider_position_bottom">下部</string>
     <string name="quick_settings_auto_brightness_icon_title">自動明るさ調整アイコン</string>
-    <string name="quick_settings_auto_brightness_icon_summary">スライダーの横に明るさの自動調整ボタンを表示する</string>
+    <string name="quick_settings_auto_brightness_icon_summary">スライダーの横に明るさの自動調整ボタンを表示します</string>
     <string name="quick_settings_brightness_slider_haptic_title">触覚フィードバック</string>
     <string name="quick_settings_brightness_slider_haptic_summary">スライダーで明るさを調整したときに振動させる</string>
     <!-- Quick settings/Animations -->
@@ -817,7 +817,7 @@
     <string name="qs_tile_animation_style_swing">スイング</string>
     <!-- Quick settings/Header image -->
     <string name="quick_settings_header_image_title">ヘッダー画像</string>
-    <string name="quick_settings_header_image_summary">クイック設定の背景画像を選択する</string>
+    <string name="quick_settings_header_image_summary">クイック設定の背景画像を選択します</string>
     <string name="quick_settings_header_image_error">ヘッダー画像の保存に失敗しました</string>
     <string name="quick_settings_header_daylight_pack_title">画像コレクション</string>
     <string name="quick_settings_header_shadow_title">ヘッダー画像の影</string>
@@ -826,10 +826,10 @@
     <string name="quick_settings_header_daylight_provider_title">画像コレクション</string>
     <string name="quick_settings_header_file_provider_title">カスタム画像または GIF</string>
     <string name="quick_settings_header_provider_title">ヘッダープロバイダー</string>
-    <string name="quick_settings_header_browse_title">インストール済みのヘッダーを表示する</string>
-    <string name="quick_settings_header_browse_summary">利用可能なすべてのヘッダーコレクションを表示する</string>
+    <string name="quick_settings_header_browse_title">インストール済みのヘッダーを表示します</string>
+    <string name="quick_settings_header_browse_summary">利用可能なすべてのヘッダーコレクションを表示します</string>
     <string name="quick_settings_header_pick_title">ヘッダー画像を選択</string>
-    <string name="quick_settings_header_pick_summary">静止ヘッダーとして使用する画像を選択する</string>
+    <string name="quick_settings_header_pick_summary">静止ヘッダーとして使用する画像を選択します</string>
     <string name="quick_settings_header_file_select_title">画像を選択</string>
     <string name="quick_settings_header_file_select_summary">カスタム画像またはアニメーション GIF を選択してください</string>
     <string name="quick_settings_header_needs_gallery">ギャラリーアプリが必要です</string>
@@ -841,17 +841,17 @@
     <string name="qs_header_preview_vertical_value">縦位置: %1$d%%</string>
     <string name="qs_header_preview_reset">リセット</string>
     <string name="quick_settings_header_offset_title">ヘッダー画像のオフセット</string>
-    <string name="quick_settings_header_offset_summary">ヘッダー画像のサイズを調整する</string>
+    <string name="quick_settings_header_offset_summary">ヘッダー画像のサイズを調整します</string>
     <string name="quick_settings_header_file_failed">選択した画像を読み込めませんでした</string>
     <!-- Quick settings/Misc -->
     <string name="quick_settings_data_usage_title">データ使用量</string>
-    <string name="quick_settings_data_usage_summary">クイック設定のフッターにデータ使用量を表示する</string>
+    <string name="quick_settings_data_usage_summary">クイック設定のフッターにデータ使用量を表示します</string>
     <string name="quick_settings_data_usage_window_title">データ使用期間</string>
     <string name="quick_settings_lock_screen_category">ロック画面</string>
     <string name="quick_settings_secure_lock_screen_title">保護されたロック画面に表示</string>
-    <string name="quick_settings_secure_lock_screen_summary">ロック画面で下にスワイプしてクイック設定を開くことを許可する</string>
+    <string name="quick_settings_secure_lock_screen_summary">ロック画面で下にスワイプしてクイック設定を開くことを許可します</string>
     <string name="quick_settings_require_unlock_title">セキュアなタイルはロック解除が必要</string>
-    <string name="quick_settings_require_unlock_summary">「機内モード、バッテリーセーバー、Bluetooth、データセーバー、ホットスポット、インターネット、NFC、画面回転ロック」のタイルを操作するには、デバイスのロックを解除する必要があります</string>
+    <string name="quick_settings_require_unlock_summary">「機内モード、バッテリーセーバー、Bluetooth、データセーバー、アクセスポイント、インターネット、NFC、画面回転ロック」のタイルを操作するには、デバイスのロックを解除する必要があります</string>
     <string name="quick_settings_footer_category">フッター</string>
     <string name="quick_settings_footer_edit_icon_title">タイルの編集アイコン</string>
     <string name="quick_settings_footer_show_power_menu_title">電源メニューのショートカット</string>
@@ -862,23 +862,23 @@
     <string name="qs_header_style3">アナログ</string>
     <string name="qs_header_style4">シンプル</string>
     <string name="qs_compact_media_player_mode_title">コンパクトなプレイヤー</string>
-    <string name="qs_compact_media_player_mode_summary">クイック設定のメディアプレイヤーにコンパクトモードを使用する</string>
+    <string name="qs_compact_media_player_mode_summary">クイック設定のメディアプレイヤーにコンパクトモードを使用します</string>
     <string name="qs_show_media_player_title">プレイヤーの位置</string>
     <string name="qs_show_media_player_hide">非表示</string>
     <string name="qs_show_media_player_top">上部に表示</string>
     <string name="qs_show_media_player_bottom">下部に表示</string>
     <!-- QS widget -->
-    <string name="qs_widget_panel_title">クイック設定パネルにウィジェットを表示する</string>
-    <string name="qs_widget_panel_summary">QS パネルにメディア、音量、明るさのウィジェットを表示する</string>
+    <string name="qs_widget_panel_title">クイック設定パネルにウィジェットを表示します</string>
+    <string name="qs_widget_panel_summary">QS パネルにメディア、音量、明るさのウィジェットを表示します</string>
     <string name="qs_widget_ios_music_title">iOS音楽ウィジェットを表示</string>
-    <string name="qs_widget_ios_music_summary">iOS 風のメディアパネルを表示する</string>
+    <string name="qs_widget_ios_music_summary">iOS 風のメディアパネルを表示します</string>
     <string name="qs_widget_slider_corner_title">角丸ウィジェットスライダーを表示</string>
-    <string name="qs_widget_slider_corner_summary">クイック設定パネルに垂直方向のウィジェットスライダーを表示する</string>
+    <string name="qs_widget_slider_corner_summary">クイック設定パネルに垂直方向のウィジェットスライダーを表示します</string>
     <!-- Notifications -->
     <string name="notifications_heads_up_title">Heads Up</string>
     <string name="notifications_interface_category">インターフェース</string>
     <string name="notifications_kill_app_button_title">アプリの終了</string>
-    <string name="notifications_kill_app_button_summary">通知の長押しメニューにアプリ終了ボタンを表示する</string>
+    <string name="notifications_kill_app_button_summary">通知の長押しメニューにアプリ終了ボタンを表示します</string>
     <string name="notifications_sounds_vibration_category">音とバイブレーション</string>
     <string name="notifications_alert_display_on_title">画面点灯時に通知</string>
     <string name="notifications_alert_display_on_summary">画面が ON の時に音と振動で通知を知らせます</string>
@@ -919,7 +919,7 @@
     <string name="edge_light_stroke_width_title">線の太さ</string>
     <string name="edge_light_stroke_width_summary">エッジライトバーの太さを設定する</string>
     <string name="edge_light_style_title">描画スタイル</string>
-    <string name="edge_light_style_default">既定 (左右)</string>
+    <string name="edge_light_style_default">デフォルト (左右)</string>
     <string name="edge_light_style_frame">フレーム (全方向)</string>
     <string name="edge_light_animation_effect_title">アニメーション効果</string>
     <string name="edge_light_animation_effect_none">標準</string>
@@ -991,7 +991,7 @@
     <string name="miscellaneous_spoofing_category">偽装ハブ</string>
     <string name="miscellaneous_developer_options_category">開発者向けオプション</string>
     <string name="miscellaneous_app_downgrade_title">アプリのダウングレードを許可</string>
-    <string name="miscellaneous_app_downgrade_summary">システムアプリケーションのダウングレードを許可します。クラッシュやデータの損失が発生する可能性があります。</string>
+    <string name="miscellaneous_app_downgrade_summary">システムアプリのダウングレードを許可します。クラッシュやデータの損失が発生する可能性があります。</string>
     <string name="miscellaneous_pairip_activity_block_title">PairIP ライセンスチェックをブロック</string>
     <string name="miscellaneous_pairip_activity_block_summary">Play ストア経由でインストールされていないアプリに「Play ストアからこのアプリを入手してください」という画面が表示されないようにします</string>
     <string name="miscellaneous_block_wallpaper_dimming_title">壁紙の調光リクエストを無視</string>
@@ -1020,8 +1020,8 @@
     <string name="spoofing_pixel_props_title">Pixelプロパティ偽装</string>
     <string name="spoofing_pixel_props_summary">選択したアプリを Pixel デバイスとして偽装し、Pixel 限定機能をアンロックします！</string>
     <string name="spoofing_app_specific_category">アプリごとの上書き</string>
-    <string name="spoofing_photos_title">Googleフォト</string>
-    <string name="spoofing_photos_summary">Googleフォトを Pixel XL として偽装します</string>
+    <string name="spoofing_photos_title">Google フォト</string>
+    <string name="spoofing_photos_summary">Google フォトを Pixel XL に偽装します</string>
     <string name="spoofing_snap_title">Snapchat</string>
     <string name="spoofing_snap_summary">Snapchat を Pixel XL として偽装し、チャットの問題を修正します</string>
     <string name="spoofing_applying_changes">偽装設定を適用中\u2026</string>
@@ -1046,7 +1046,7 @@
     <string name="app_spoofing_configured_count">%1$d 個のアプリとゲームを偽装中</string>
     <string name="app_spoofing_disabled">無効</string>
     <string name="app_spoofing_add_apps">アプリとゲームを追加</string>
-    <string name="app_spoofing_clear_all">全て消去</string>
+    <string name="app_spoofing_clear_all">すべて消去</string>
     <string name="app_spoofing_configured_apps">設定済みアプリとゲーム</string>
     <string name="app_spoofing_no_apps_configured">設定されたアプリやゲームはありません</string>
     <string name="app_spoofing_spoof_model">偽装モデル</string>
@@ -1085,7 +1085,7 @@
     <string name="pif_imported_as">%s としてインポートされました</string>
     <string name="pif_delete_title">%s を削除しますか？</string>
     <string name="pif_delete_message">この設定ファイルは完全に削除されます。</string>
-    <string name="pif_wipe_playstore_title">Playストアのデータを消去しますか？</string>
+    <string name="pif_wipe_playstore_title">Play ストアのデータを消去しますか？</string>
     <string name="pif_wipe_playstore_message">このフィンガープリントは、Play ストアのデータを初期化した状態で適用するのが最適です。Play ストアのデータを消去しますか？実行するとサインアウトされ、ローカルキャッシュとダウンロードキューが削除されます。</string>
     <string name="pif_wipe_confirm">データを消去</string>
     <string name="spoof_choice_select">選択</string>
@@ -1098,7 +1098,7 @@
     <string name="pif_invalid_fingerprint">フィンガープリントの形式が無効です</string>
     <string name="pif_no_devices_found">デバイスが見つかりません</string>
     <string name="pif_advanced_settings">高度な設定</string>
-    <string name="pif_spoof_vending_finger_title">Playストアのフィンガープリントの偽装</string>
+    <string name="pif_spoof_vending_finger_title">Play ストアのフィンガープリントの偽装</string>
     <string name="pif_spoof_vending_sdk_title">Play ストアにSDKを偽装する</string>
     <string name="pif_spoof_vending_sdk_summary">Play ストアに対して SDK 32 を提示し、Android 13 より前のレガシー判定パスを強制します。実際の SDK バージョンより高い値が設定されることはありません。Play ストアの動作に影響が出る可能性があるため、テスト時以外はオフにしてください</string>
     <string name="pif_vending_finger_custom_summary">カスタムフィンガープリント: %1$s</string>
@@ -1155,7 +1155,7 @@
     <string name="ts_kb_cert_root">%1$s · Root (%2$s)</string>
     <string name="ts_kb_cert_note">シリアル %1$s· %2$s 〜 %3$s まで有効</string>
     <string name="ts_keybox_extract_failed">そのファイルからキーボックスを読み込めませんでした: %s</string>
-    <string name="ts_wipe_playstore_message">Playストアが整合性の判定結果をキャッシュしています。新しいキーボックスをすぐに反映させるため、今すぐデータを消去しますか？ログアウトされ、ローカルキャッシュやダウンロードキューがクリアされます。</string>
+    <string name="ts_wipe_playstore_message">Play ストアが整合性の判定結果をキャッシュしています。新しいキーボックスをすぐに反映させるため、今すぐデータを消去しますか？ログアウトされ、ローカルキャッシュやダウンロードキューがクリアされます。</string>
     <string name="ts_delete_keybox_title">キーボックスを削除しますか？</string>
     <string name="ts_delete_keybox_message">キーボックスファイルは完全に削除されます。</string>
     <string name="ts_keybox_deleted">キーボックスを削除しました</string>
@@ -1172,10 +1172,10 @@
     <string name="ts_target_list_imported">ターゲットリストをインポートしました</string>
     <string name="ts_target_list_invalid">ターゲットリストが拒否されました: %s</string>
     <string name="ts_failed">失敗: %s</string>
-    <string name="ts_footer_body">キーボックスは自動的に取得され、有効な状態が維持されます。失効状況は24時間ごとにチェックされ、現在のキーボックスが失効または停止された場合は、公式ソースから新しいキーボックスが取得されます。\n\n【手動で設定する場合】\n1.「最新のキーボックスを取得」をタップして自動ダウンロードするか、信頼できる情報元から独自のキーボックスをインポートしてください。\n2. 「ターゲットアプリの管理」を開き、整合性チェックが必要なアプリを選択します。\n3. 端末の TEE が正常に機能している場合はターゲットモードを「Leaf」に設定し、そうでない場合は「自動」のままにしてください。\n4. 再度 Play Integrity のステータスを確認します。\n\n注: 有効な最新キーボックスが利用できない場合、自動取得は24時間停止された後に再試行されます。新しいキーボックスをインポートする前に、必ず既存のキーボックスを削除してください。</string>
+    <string name="ts_footer_body">キーボックスは自動的に取得され、有効な状態が維持されます。失効状況は24時間ごとにチェックされ、現在のキーボックスが失効または停止された場合は、公式ソースから新しいキーボックスが取得されます。\n\n【手動で設定する場合】\n1.「最新のキーボックスを取得」をタップして自動ダウンロードするか、信頼できる情報元から独自のキーボックスをインポートしてください。\n2. 「ターゲットアプリの管理」を開き、整合性チェックが必要なアプリを選択します。\n3. デバイスの TEE が正常に機能している場合はターゲットモードを「Leaf」に設定し、そうでない場合は「自動」のままにしてください。\n4. 再度 Play Integrity のステータスを確認します。\n\n注: 有効な最新キーボックスが利用できない場合、自動取得は24時間停止された後に再試行されます。新しいキーボックスをインポートする前に、必ず既存のキーボックスを削除してください。</string>
     <string name="ts_patch_stale_warning">%1$s (12 か月以上前の古いパッチ)</string>
     <string name="ts_security_patch">セキュリティパッチの日付</string>
-    <string name="ts_no_patch">未設定 (デバイスの既定を使用)</string>
+    <string name="ts_no_patch">未設定 (デバイスのデフォルトを使用)</string>
     <string name="ts_mode_auto">自動</string>
     <string name="ts_mode_leaf">Leaf</string>
     <string name="ts_mode_cert">Cert</string>
@@ -1187,7 +1187,7 @@
     <string name="ts_verification_leaf_count">%1$d leaf</string>
     <string name="ts_verification_skip_count">%1$d スキップ</string>
     <string name="ts_fetch_keybox">最新のキーボックスを取得</string>
-    <string name="ts_fetch_keybox_summary">EvolutionXのサーバーからキーボックスをダウンロードする</string>
+    <string name="ts_fetch_keybox_summary">Evolution Xのサーバーからキーボックスをダウンロードする</string>
     <string name="ts_fetch_keybox_fetching">キーボックスを取得中…</string>
     <string name="ts_fetch_keybox_success">公式キーボックスの取得に成功しました</string>
     <string name="ts_fetch_keybox_failed">取得失敗: %s</string>
@@ -1242,7 +1242,7 @@
     <string name="frosted_blur">すりガラスのぼかし</string>
     <string name="wallpaper_dim_level_summary">壁紙の減光レベルを設定する</string>
     <string name="wallpaper_styles_footer">壁紙スタイルを機能させるには、ロック画面とホーム画面の壁紙を個別に設定してください。同じ画像を使用しても問題ありませんが、同時に両方に適用することは避けてください。ぼかしや減光スタイルで「両方」オプションを使用する場合は、この操作は不要です。</string>
-    <string name="wallpaper_performance_warning">これらのエフェクトは多くのリソースを消費するため、低スペックの端末ではパフォーマンスに影響が及ぶ可能性があります。古い機種では、動作の遅延、バッテリーの急速な消耗、カクつきが生じることがあります。</string>
+    <string name="wallpaper_performance_warning">これらのエフェクトは多くのリソースを消費するため、低スペックのデバイスではパフォーマンスに影響が及ぶ可能性があります。古い機種では、動作の遅延、バッテリーの急速な消耗、カクつきが生じることがあります。</string>
     <string name="wallpaper_saturation_title">彩度レベル</string>
     <string name="wallpaper_saturation_summary">色の鮮やかさを強調または軽減します</string>
     <string name="wallpaper_pixelation_size_title">ピクセル化のサイズ</string>
@@ -1274,7 +1274,7 @@
     <string name="lock_glymps_folder_create">フォルダを作成</string>
     <string name="lock_glymps_folder_created">フォルダを作成しました: %1$s</string>
     <string name="lock_glymps_folder_create_failed">フォルダの作成に失敗しました</string>
-    <string name="lock_glymps_folder_info_message">フォルダーの場所: %1$s\n\n見つかった壁紙: %2$d\n\n対応形式: JPG, PNG, WEBP\n\nこのフォルダーに壁紙画像を配置すると、それらがランダムに使用されます。</string>
+    <string name="lock_glymps_folder_info_message">フォルダの場所: %1$s\n\n見つかった壁紙: %2$d\n\n対応形式: JPG, PNG, WEBP\n\nこのフォルダに壁紙画像を配置すると、それらがランダムに使用されます。</string>
     <string name="lock_glymps_custom_urls_dialog_title">カスタム壁紙URL</string>
     <string name="lock_glymps_custom_urls_dialog_message">画像のURLを1行に1つずつ入力してください</string>
     <string name="lock_glymps_custom_urls_hint">https://example.com/image1.jpg\nhttps://example.com/image2.png</string>
@@ -1350,7 +1350,7 @@
     <string name="font_applied">適用済み</string>
     <string name="font_applying">適用中…</string>
     <string name="font_tab_emoji">絵文字</string>
-    <string name="font_filter_all">全て</string>
+    <string name="font_filter_all">すべて</string>
     <string name="font_filter_sans">サンズ</string>
     <string name="font_filter_serif">セリフ</string>
     <string name="font_filter_display">ディスプレイ</string>
@@ -1383,19 +1383,19 @@
     <string name="font_error_invalid_name">このフォントには PostScript 名がないため、システムに登録できません。</string>
     <string name="font_error_downgrading">このフォントの新しいバージョンがすでにシステムに存在します。</string>
     <string name="font_error_verification">fs-verity でフォントファイルを保護できなかったため、インストールされませんでした。</string>
-    <string name="font_error_storage">システムはフォントを保存できませんでした。空き容量があることを確認して再度お試し下さい。</string>
+    <string name="font_error_storage">システムはフォントを保存できませんでした。空き容量があることを確認して再度お試しください。</string>
     <string name="font_error_unreadable">このフォントファイルを読み込めませんでした。 %1$d MBまでのフォントは.ttfまたは.otfファイルでなければなりません。</string>
     <string name="font_install_failed">フォントをインストールできませんでした（ エラー%1$d ）</string>
     <string name="font_apply_systemui_message">アプリはすぐに %1$s に切り替わります。システムUIの再起動後にステータスバー、ロック画面、クイック設定を切り替えます。</string>
-    <string name="font_apply_reboot_message">これによりカスタムフォントが削除され、 %1$sに切り替わります。すべてのアプリが新しいフォントを使用する前に再起動が必要です。</string>
+    <string name="font_apply_reboot_message">これによりカスタムフォントが削除され、 %1$sに切り替わります。すべてのアプリに新しいフォントを適用するには、再起動が必要です。</string>
     <string name="font_apply_restart_now">適用して、今すぐシステムUIを再起動する</string>
     <string name="font_apply_restart_later">適用して、後でシステムUIを再起動する</string>
     <string name="font_apply_reboot_now">適用して、今すぐ再起動する</string>
     <string name="font_apply_reboot_later">適用して、後で再起動する</string>
     <string name="font_pending_systemui_title">システム UI を再起動して完了</string>
     <string name="font_pending_reboot_title">再起動して完了</string>
-    <string name="font_pending_systemui_body">アプリは既に %1$sを使用しています。システムUIの再起動後にステータスバー、ロック画面、クイック設定を切り替えます。</string>
-    <string name="font_pending_reboot_body">%1$s は再起動後どこでも使用されます。</string>
+    <string name="font_pending_systemui_body">アプリは既に %1$sを使用しています。ステータスバー、ロック画面、クイック設定は、システム UI の再起動後に切り替わります。</string>
+    <string name="font_pending_reboot_body">再起動後、システム全体で %1$s が使用されます。</string>
     <string name="font_pending_systemui_action">システムUIを再起動</string>
     <string name="font_summary_pending_systemui">%1$s · システムUIの再起動を保留中</string>
     <string name="font_summary_pending_reboot">%1$s · 再起動を保留中</string>
@@ -1410,7 +1410,7 @@
     <string name="emoji_preview_dialog_title">絵文字のプレビュー</string>
     <string name="emoji_preview_coverage">このフォントに含まれる最新の絵文字(Unicode 15および16)：%1$d個(全%2$d個中)</string>
     <string name="toast_failed_apply_emoji">絵文字の適用に失敗しました</string>
-    <string name="toast_emoji_updater_disabled">この端末ではフォントの更新は無効になっています</string>
+    <string name="toast_emoji_updater_disabled">このデバイスではフォントの更新は無効になっています</string>
     <string name="toast_invalid_emoji_file">無効な絵文字フォントファイル</string>
     <string name="toast_emoji_not_installed">先にカスタム絵文字フォントを追加してください</string>
     <string name="toast_emoji_busy">別の絵文字変更がまだ進行中です</string>
@@ -1427,14 +1427,14 @@
     <string name="emoji_apps_restore_short">アプリを復元</string>
     <string name="emoji_apps_restore_confirm">Gboard、Facebook、Messengerなどのアプリで、削除したはずのフォントに含まれる絵文字が依然として表示される場合、この操作を行うことで、アプリデータ内に保存されているすべての絵文字フォントが削除され、各アプリが改めてフォントを取得し直すようになります。具体的には、FacebookやMessengerが独自のフォントを再ダウンロードできるようになるほか、それらのアプリおよびGboardのキャッシュが消去され、Google Play開発者サービスのフォント提供機能が有効に戻ります。なお、対象となるアプリは強制停止されます。</string>
     <string name="emoji_apps_restore_button">復元</string>
-    <string name="emoji_apps_restored">コピーされた絵文字フォントを持つアプリが再度取得されるようになりました。</string>
+    <string name="emoji_apps_restored">絵文字フォントを置き換えていたアプリで、フォントの再取得が有効になりました。</string>
     <plurals name="emoji_apps_done">
         <item quantity="other">アプリデータ内の %1$d 個の絵文字フォントを置き換えました。ダウンロード可能な絵文字を使用するアプリでは、システムの絵文字が使用されるようになります。</item>
     </plurals>
     <string name="custom_system_theme_title">テーマ</string>
     <string name="custom_system_theme_summary">テーマやアイコンパックでシステムの見た目をカスタマイズする</string>
     <!-- About -->
-    <string name="about_info">EvolutionXは、Google Pixel の体験を再現しつつカスタマイズ機能を追加することを目指したカスタムROMです。LineageOSプロジェクトに基づいています。</string>
+    <string name="about_info">Evolution Xは、Google Pixel の体験を再現しつつカスタマイズ機能を追加することを目指したカスタムROMです。LineageOSプロジェクトに基づいています。</string>
     <string name="about_website_title">ウェブサイト</string>
     <string name="about_website_summary">アップデートについてはサイトをご覧ください</string>
     <string name="about_x_summary">X で最新ニュースをチェック！</string>
@@ -1501,7 +1501,7 @@
     <string name="hide_system_apps">システムアプリを非表示</string>
     <string name="default_value">既定</string>
     <string name="never">なし</string>
-    <string name="boot_animation_applied">ブートアニメーションを適用しました</string>
+    <string name="boot_animation_applied">起動アニメーションを適用しました</string>
     <string name="reboot_required_title">再起動が必要です</string>
     <string name="action_later">後で</string>
     <!-- Hardware key actions (shared by buttons, gestures) -->
@@ -1517,7 +1517,7 @@
     <string name="hardware_keys_action_split_screen">画面分割</string>
     <string name="hardware_keys_action_close_app">アプリの終了</string>
     <string name="hardware_keys_action_play_pause_music">音楽の再生/一時停止</string>
-    <string name="hardware_keys_action_torch">フラッシュライトの切り替え</string>
+    <string name="hardware_keys_action_torch">ライトの切り替え</string>
     <string name="hardware_keys_action_screenshot">スクリーンショットを撮影</string>
     <string name="hardware_keys_action_partial_screenshot">部分スクリーンショットを撮影</string>
     <string name="hardware_keys_action_volume_panel">音量パネルの切り替え</string>
@@ -1532,7 +1532,7 @@
     <string name="shake_gestures_action_title">シェイクジェスチャーのアクション</string>
     <string name="shake_gestures_intensity_title">シェイク感度</string>
     <string name="shake_gestures_intensity_summary">シェイク検出の感度を調整する</string>
-    <string name="flashlight_on_call_title">着信時にフラッシュライトを点滅</string>
+    <string name="flashlight_on_call_title">着信時にライトを点滅</string>
     <string name="flashlight_on_call_disabled">無効</string>
     <string name="flashlight_on_call_ringer">着信時</string>
     <string name="flashlight_on_call_no_ringer">着信音がサイレントの時</string>
@@ -1576,7 +1576,7 @@
     <string name="emoji_picker_footer">絵文字スタイルはEvolution Xのテーマリポジトリからダウンロードされ、デバイス内に保存されます。そのため、一度ダウンロードしてしまえば、再ダウンロードすることなくスタイルを切り替えることが可能です。また、最大128MBまでの独自の絵文字フォント（.ttf形式）を追加することもできます。例えば、絵文字用Magiskモジュールに含まれるフォント（system/fonts/NotoColorEmoji.ttfなど）を利用可能です。なお、追加したフォントに含まれていない絵文字については、引き続きシステム標準の絵文字が表示されます。</string>
     <string name="font_picker_footer">システムが提供するフォントスタイルが先頭に表示されます。独自のフォントを使用するには、「フォントを追加」をタップして 64 MB 以下の .ttf または .otf ファイルを選択するか、Google Fonts からダウンロードします。標準 UI フォントを使用するすべてのシステムやアプリのテキストにカスタムフォントが使用され、システム全体に適用するには再起動が必要です。</string>
     <string name="online_fonts_footer">フォントは Google Fonts から提供されており、無料で使用できます。フォントをタップするとダウンロードしてプレビューでき、チップから別のスタイルを選択して「適用」をタップします。選択したスタイルのみがインストールされ、システム全体に適用するには再起動が必要です。</string>
-    <string name="emoji_error_download">絵文字フォントをダウンロードできませんでした。接続を確認して再度お試し下さい。</string>
+    <string name="emoji_error_download">絵文字フォントをダウンロードできませんでした。接続を確認して再度お試しください。</string>
     <string name="emoji_error_checksum">ダウンロードした絵文字フォントが想定されたファイルと一致しませんでした。後でもう一度お試しください。</string>
     <string name="emoji_style_ios">iOS</string>
     <string name="emoji_style_samsung">Samsung</string>
@@ -1587,7 +1587,7 @@
     <string name="settings_icon_summary">設定アプリの UI スタイルをカスタマイズしよう</string>
     <!-- Volume slider -->
     <string name="qs_show_volume_slider_title">スライダーモード</string>
-    <string name="qs_show_volume_slider_hide">明るさスライダーを表示</string>
+    <string name="qs_show_volume_slider_hide">明るさスライダーのみ</string>
     <string name="qs_show_volume_slider_both">明るさスライダーと音量スライダー</string>
     <string name="qs_show_volume_slider_below">明るさスライダーの下の音量スライダー</string>
     <string name="qs_show_volume_slider_only">音量スライダーのみ</string>
@@ -1595,8 +1595,8 @@
     <string name="qs_show_ringer_mode_summary">音量スライダーに着信モードアイコンを表示</string>
     <!-- Custom power menu style -->
     <string name="global_actions_use_compose_dialog_title">電源メニューの変更</string>
-    <string name="global_actions_use_compose_dialog_summary">カスタマイズ可能なドラッグ可能なタイルレイアウトで新しい電源メニューを使用します。無効にすると、クラシックな電源メニューを使用します。</string>
-    <string name="global_actions_advanced_reboot_title">高度な再起動を有効</string>
+    <string name="global_actions_use_compose_dialog_summary">ドラッグでカスタマイズできるタイルレイアウトの新しい電源メニューを使用します。無効にすると、クラシックな電源メニューを使用します。</string>
+    <string name="global_actions_advanced_reboot_title">高度な再起動を使用</string>
     <string name="global_actions_advanced_reboot_summary">高度な再起動を可能にする新しいダイアログを表示します</string>
     <!-- Screenshots -->
     <string name="screenshot_clipboard_only_title">クリップボードにのみコピー</string>
@@ -1624,15 +1624,15 @@
     <string name="dynamic_island_charging_title">中程度</string>
     <string name="dynamic_island_charging_summary">充電器が接続されている間、タップしたときに充電の詳細をDynamic Islandに表示する</string>
     <string name="dynamic_island_bluetooth_title">Bluetooth デバイス</string>
-    <string name="dynamic_island_bluetooth_summary">タップ時に、接続されているBluetoothデバイスと装置のバッテリー残量をアイランド内に表示する</string>
-    <string name="dynamic_island_hotspot_title">ホットスポット</string>
-    <string name="dynamic_island_hotspot_summary">アイランド内にホットスポットに接続されているデバイスの数を表示します</string>
+    <string name="dynamic_island_bluetooth_summary">タップ時に、接続中の Bluetooth デバイスとバッテリー残量をアイランド内に表示します</string>
+    <string name="dynamic_island_hotspot_title">アクセスポイント</string>
+    <string name="dynamic_island_hotspot_summary">アイランド内にアクセスポイントに接続されているデバイスの数を表示します</string>
     <string name="dynamic_island_vpn_title">VPN</string>
     <string name="dynamic_island_vpn_summary">VPN接続時にアイランドを表示する</string>
     <string name="dynamic_island_calls_title">通話</string>
     <string name="dynamic_island_calls_summary">アイランド内に、着信および進行中の通話を表示します</string>
     <string name="dynamic_island_flashlight_title">トーチ</string>
-    <string name="dynamic_island_flashlight_summary">フラッシュライトの点灯時に、アイランド内にステータスを表示します</string>
+    <string name="dynamic_island_flashlight_summary">ライトの点灯時に、アイランド内にステータスを表示します</string>
     <string name="dynamic_island_stopwatch_title">ストップウォッチ</string>
     <string name="dynamic_island_stopwatch_summary">アイランド内にストップウォッチの進行状況とコントロールを表示します</string>
     <string name="dynamic_island_live_updates_title">ライブアップデート</string>
@@ -1646,7 +1646,7 @@
     <string name="dynamic_island_height_scale_title">高さのスケール</string>
     <string name="dynamic_island_offset_x_title">水平方向の位置調整</string>
     <string name="dynamic_island_offset_y_title">垂直方向の位置調整</string>
-    <string name="dynamic_island_landscape_top_title">横向きに表示する</string>
+    <string name="dynamic_island_landscape_top_title">横向き時は上部に表示</string>
     <string name="dynamic_island_landscape_top_summary">横向き時に、カメラの横ではなく画面上部にアイランドを表示する</string>
     <string name="dynamic_island_coloros_style_title">ColorOS スタイル</string>
     <string name="dynamic_island_coloros_style_summary">カメラホールからアイランドを広げ、ColorOSスタイルのカードを使用する</string>
@@ -1669,7 +1669,7 @@
     <string name="ts_rkp_provision">キーボックスを生成</string>
     <string name="ts_rkp_provision_summary">新しいキーボックスを今すぐリクエストするか、一時停止中の自動プロビジョニングを再試行します。対応する Qualcomm ファームウェアが必要です。</string>
     <string name="ts_rkp_status">プロビジョニングの状態</string>
-    <string name="ts_rkp_owner_only">デバイスのRKPを所有者のプロファイルから管理する</string>
+    <string name="ts_rkp_owner_only">デバイス RKP は所有者プロファイルからのみ管理できます</string>
     <string name="ts_rkp_unavailable">デバイス RKP は利用できません</string>
     <string name="ts_rkp_imported">インポートされたキーボックスがインストールされている間は無効です</string>
     <string name="ts_rkp_disabled">無効です。デバイスの RKP を有効にすると、キーボックスが自動生成・更新されます。</string>
@@ -1680,7 +1680,7 @@
     <string name="ts_rkp_validating">キーボックスを検証して保存しています…</string>
     <string name="ts_rkp_ready">生成されたキーボックスが有効です（有効期限:%1$s）。%2$sに自動更新される予定です。</string>
     <string name="ts_rkp_active_subtitle">デバイスの RKP キーボックスが有効</string>
-    <string name="ts_rkp_fetch_disabled">端末の RKP が有効な間は使用できません。オンラインのキーボックスを使用するには無効にしてください。</string>
+    <string name="ts_rkp_fetch_disabled">デバイスの RKP が有効な間は使用できません。オンラインのキーボックスを使用するには無効にしてください。</string>
     <string name="ts_rkp_expired">生成されたキーボックスの有効期限が切れました。通信可能なときに自動で更新されます。</string>
     <string name="ts_rkp_hal_rejected">ファームウェアが要求を拒否しました（コード %1$d）。対応するプロビジョニング方法が見つかりませんでした。</string>
     <string name="ts_rkp_http_error">プロビジョニング サーバーが要求を拒否しました（HTTP %1$d）</string>
@@ -1697,7 +1697,7 @@
     <string name="ts_rkp_auto_retry">%1$s 次の自動試行: %2$s。</string>
     <string name="ts_rkp_native_unavailable">標準のプロビジョニング補助機能が利用できないか、このファームウェアに対応していません</string>
     <string name="ts_rkp_native_transport">標準のプロビジョニング機能が予期せず停止しました。自動プロビジョニングは一時停止中です。</string>
-    <string name="ts_rkp_invalid_response">端末から無効なプロビジョニング応答が返されました。既存のキーボックスが維持されます。</string>
+    <string name="ts_rkp_invalid_response">デバイスから無効なプロビジョニング応答が返されました。既存のキーボックスが維持されます。</string>
     <!-- Lockscreen lock icon -->
     <string name="lockscreen_hide_lock_icon_title">ロックアイコンを非表示</string>
     <string name="lockscreen_hide_lock_icon_summary">ロック画面で、指紋アイコンは表示したまま、ロックおよびロック解除のアイコンを非表示にする</string>
