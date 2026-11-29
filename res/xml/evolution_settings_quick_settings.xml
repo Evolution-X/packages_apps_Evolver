@@ -160,6 +160,12 @@
             android:title="@string/qs_panel_style_title"
             android:fragment="org.evolution.settings.fragments.quicksettings.QsPanelStyleSettings" />
 
+        <!-- Shade layout -->
+        <Preference
+            android:key="shade_layout"
+            android:title="@string/shade_layout_title"
+            android:fragment="org.evolution.settings.fragments.quicksettings.ShadeLayoutSettings" />
+
         <org.evolution.settings.preferences.SystemSettingListPreference
             android:key="qs_tile_animation_style"
             android:title="@string/qs_tile_animation_style_title"
