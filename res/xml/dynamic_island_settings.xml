@@ -95,6 +95,55 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="dynamic_island_cards_category"
+        android:title="@string/dynamic_island_cards_title">
+
+        <org.evolution.settings.preferences.SystemSettingSwitchPreference
+            android:key="status_bar_dynamic_island_cover_cutout"
+            android:title="@string/dynamic_island_cover_cutout_title"
+            android:summary="@string/dynamic_island_cover_cutout_summary"
+            android:dependency="status_bar_show_dynamic_island"
+            android:defaultValue="false" />
+
+        <org.evolution.settings.preferences.SystemSettingSeekBarPreference
+            android:key="status_bar_dynamic_island_card_top_offset"
+            android:title="@string/dynamic_island_card_top_offset_title"
+            settings:min="-24"
+            android:max="100"
+            settings:showSign="true"
+            settings:units="dp"
+            android:dependency="status_bar_show_dynamic_island"
+            android:defaultValue="0" />
+
+        <org.evolution.settings.preferences.SystemSettingSeekBarPreference
+            android:key="status_bar_dynamic_island_card_side_margin"
+            android:title="@string/dynamic_island_card_side_margin_title"
+            settings:min="0"
+            android:max="48"
+            settings:units="dp"
+            android:dependency="status_bar_show_dynamic_island"
+            android:defaultValue="8" />
+
+        <org.evolution.settings.preferences.SystemSettingSeekBarPreference
+            android:key="status_bar_dynamic_island_card_padding"
+            android:title="@string/dynamic_island_card_padding_title"
+            android:summary="@string/dynamic_island_card_padding_summary"
+            settings:min="0"
+            android:max="24"
+            settings:units="dp"
+            android:dependency="status_bar_show_dynamic_island"
+            android:defaultValue="0" />
+
+        <org.evolution.settings.preferences.SystemSettingSwitchPreference
+            android:key="status_bar_dynamic_island_redesigned_media"
+            android:title="@string/dynamic_island_redesigned_media_title"
+            android:summary="@string/dynamic_island_redesigned_media_summary"
+            android:dependency="status_bar_show_dynamic_island"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="dynamic_island_features_category"
         android:title="@string/dynamic_island_features_title">
 
