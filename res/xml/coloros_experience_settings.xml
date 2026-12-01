@@ -39,6 +39,13 @@
             android:summary="@string/coloros_experience_volume_summary"
             android:defaultValue="false" />
 
+        <!-- Lock screen glass -->
+        <org.evolution.settings.preferences.SecureSettingSwitchPreference
+            android:key="cos_lockscreen_glass"
+            android:title="@string/coloros_experience_lockscreen_glass_title"
+            android:summary="@string/coloros_experience_lockscreen_glass_summary"
+            android:defaultValue="false" />
+
     </PreferenceCategory>
 
 </PreferenceScreen>
