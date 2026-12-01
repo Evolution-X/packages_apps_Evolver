@@ -117,5 +117,18 @@
                 style="@style/QsStylePreviewThumbTitle"
                 android:text="@string/qs_panel_style_harmony" />
         </LinearLayout>
+
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.quicksettings.QsStylePreviewView
+                android:id="@+id/qs_style_thumb_oneui"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/qs_style_thumb_oneui_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/qs_panel_style_oneui" />
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>
