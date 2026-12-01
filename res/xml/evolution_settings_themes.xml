@@ -80,6 +80,13 @@
             android:summary="@string/coloros_experience_summary"
             android:fragment="org.evolution.settings.fragments.themes.ColorOSExperienceSettings" />
 
+        <!-- Volume panel style -->
+        <Preference
+            android:key="volume_panel_style_settings"
+            android:title="@string/volume_panel_style_title"
+            android:summary="@string/volume_panel_style_summary"
+            android:fragment="org.evolution.settings.fragments.themes.VolumePanelStyleSettings" />
+
     </PreferenceCategory>
 
     <PreferenceCategory
