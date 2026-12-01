@@ -43,10 +43,11 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
     private static final int PANEL_STYLE_COLOROS = 2;
     private static final int PANEL_STYLE_NOTHINGOS = 3;
     private static final int PANEL_STYLE_REMIX = 4;
+    private static final int PANEL_STYLE_MYUI = 5;
 
     private ListPreference mQsPanelStyle;
     private QsStylePreviewView mQsStylePreview;
-    private final QsStylePreviewView[] mQsStyleThumbs = new QsStylePreviewView[5];
+    private final QsStylePreviewView[] mQsStyleThumbs = new QsStylePreviewView[6];
     private Preference mQsColorOSMediaArtFill;
     private Preference mQsNothingColorStyle;
     private Preference mQsRemixStyle;
@@ -147,12 +148,12 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         final int[] thumbIds = {
             R.id.qs_style_thumb_card, R.id.qs_style_thumb_classic,
             R.id.qs_style_thumb_coloros, R.id.qs_style_thumb_nothingos,
-            R.id.qs_style_thumb_remix,
+            R.id.qs_style_thumb_remix, R.id.qs_style_thumb_myui,
         };
         final int[] titleIds = {
             R.id.qs_style_thumb_card_title, R.id.qs_style_thumb_classic_title,
             R.id.qs_style_thumb_coloros_title, R.id.qs_style_thumb_nothingos_title,
-            R.id.qs_style_thumb_remix_title,
+            R.id.qs_style_thumb_remix_title, R.id.qs_style_thumb_myui_title,
         };
         for (int i = 0; i < mQsStyleThumbs.length; i++) {
             final int style = i;
@@ -219,11 +220,14 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         final boolean isColorOS = panelStyle == PANEL_STYLE_COLOROS;
         final boolean isNothingOS = panelStyle == PANEL_STYLE_NOTHINGOS;
         final boolean isRemix = panelStyle == PANEL_STYLE_REMIX;
+        final boolean isMyUi = panelStyle == PANEL_STYLE_MYUI;
 
-        // ColorOS pins the tile shapes, but still lets the labels be hidden.
+        // ColorOS pins the tile shapes, but still lets the labels be hidden. MyUI pins its own
+        // tiles and labels.
         // NothingOS pins both the shapes and the labels.
         if (mQsTileShape != null) {
-            mQsTileShape.setVisible(!isClassic && !isColorOS && !isNothingOS && !isRemix);
+            mQsTileShape.setVisible(!isClassic && !isColorOS && !isNothingOS && !isRemix
+                    && !isMyUi);
         }
         if (mQsTileIconShape != null) {
             mQsTileIconShape.setVisible(isClassic);

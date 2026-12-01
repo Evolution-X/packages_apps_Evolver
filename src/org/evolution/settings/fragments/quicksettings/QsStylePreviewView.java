@@ -43,6 +43,7 @@ public class QsStylePreviewView extends View {
     public static final int COLOROS = 2;
     public static final int NOTHING = 3;
     public static final int REMIX = 4;
+    public static final int MYUI = 5;
 
     // The Remix looks, the values of Settings.System.QS_REMIX_STYLE and QsStyle in SystemUI.
     // 7 belonged to RR's Catalyxx glass, which Liquid Glass replaces.
@@ -243,7 +244,7 @@ public class QsStylePreviewView extends View {
     private void drawBackdrop(Canvas canvas, int w, int h) {
         mPaint.setStyle(Paint.Style.FILL);
         mPaint.setShader(null);
-        final boolean wallpaper = mStyle == COLOROS
+        final boolean wallpaper = mStyle == COLOROS || mStyle == MYUI
                 || (mStyle == NOTHING && mNothingColors == NOTHING_COLORS_TRANSLUCENT);
         if (wallpaper) {
             mPaint.setShader(new LinearGradient(0, 0, w * .4f, h, 0xFF3B2440, 0xFF101527,
@@ -261,7 +262,7 @@ public class QsStylePreviewView extends View {
             mPaint.setColor(mNothingColors == NOTHING_COLORS_TRANSLUCENT
                     ? alpha(NOTHING_PANEL, .7f) : NOTHING_PANEL);
             canvas.drawRect(0, 0, w, h, mPaint);
-        } else if (mStyle == COLOROS) {
+        } else if (mStyle == COLOROS || mStyle == MYUI) {
             mPaint.setColor(0x33000000);
             canvas.drawRect(0, 0, w, h, mPaint);
         } else if (mStyle == REMIX && mRemixLook == LOOK_SOFT) {
@@ -283,6 +284,9 @@ public class QsStylePreviewView extends View {
         switch (mStyle) {
             case REMIX:
                 return drawRemixSlider(canvas);
+            case MYUI:
+                // The sliders stand next to the connectivity card instead.
+                return 0;
             case COLOROS:
                 pill(canvas, 0, 0, WIDTH, 40, 20, 0x26FFFFFF, 0x66FFFFFF);
                 outline(canvas, 0, 0, WIDTH, 40, 20, 0x40FFFFFF);
@@ -309,6 +313,9 @@ public class QsStylePreviewView extends View {
                 break;
             case COLOROS:
                 drawColorOS(canvas, top, bottom);
+                break;
+            case MYUI:
+                drawMyUi(canvas, top, bottom);
                 break;
             case NOTHING:
                 drawNothing(canvas, top, bottom);
@@ -423,6 +430,91 @@ public class QsStylePreviewView extends View {
             icon(canvas, i, cx, y + 30, 24, on ? mOnPrimary : Color.WHITE);
             label(canvas, mLabels[i], cx, y + 78, colWidth + gap, 11.5f, false, Color.WHITE,
                     true);
+            col++;
+        }
+    }
+
+    // MyUI: the connectivity card next to two tall sliders, the media card, then upright tiles
+    // on four columns.
+    private void drawMyUi(Canvas canvas, float top, float bottom) {
+        final float gap = 12;
+        final float colWidth = (WIDTH - gap * 3) / 4;
+        final float tileHeight = colWidth * 188f / 166f;
+        final float headHeight = tileHeight * 2 + gap;
+        final float half = (WIDTH - gap) / 2;
+        float y = top;
+
+        // The connectivity card, three rows of an icon and a label.
+        mRect.set(d(0), d(y), d(half), d(y + headHeight));
+        fill(canvas, 0x26FFFFFF, 22);
+        outline(canvas, 0, y, half, headHeight, 22, 0x40FFFFFF);
+        final float rowHeight = headHeight / 3;
+        for (int i = 0; i < 3; i++) {
+            final float cy = y + rowHeight * i + rowHeight / 2;
+            final boolean on = ON[i];
+            mPaint.setColor(on ? 0xE6FFFFFF : 0x29FFFFFF);
+            canvas.drawCircle(d(26), d(cy), d(15), mPaint);
+            icon(canvas, i, 26, cy, 18, on ? 0xFF1A1A1A : Color.WHITE);
+            label(canvas, mLabels[i], 50, cy + 4, half - 58, 11.5f, true, Color.WHITE, false);
+        }
+
+        // Brightness and volume, filled from the bottom.
+        final float sliderWidth = (half - gap) / 2;
+        for (int k = 0; k < 2; k++) {
+            final float x = half + gap + k * (sliderWidth + gap);
+            final float level = k == 0 ? .6f : .45f;
+            mRect.set(d(x), d(y), d(x + sliderWidth), d(y + headHeight));
+            fill(canvas, 0x26FFFFFF, 22);
+            mRect.set(d(x), d(y + headHeight * (1 - level)), d(x + sliderWidth),
+                    d(y + headHeight));
+            fill(canvas, 0xE6FFFFFF, 22);
+            if (k == 0) {
+                sun(canvas, x + sliderWidth / 2, y + headHeight - 20, 0xFF1A1A1A);
+            } else {
+                mPaint.setColor(0xFF1A1A1A);
+                canvas.drawCircle(d(x + sliderWidth / 2), d(y + headHeight - 20), d(4), mPaint);
+            }
+        }
+        y += headHeight + gap;
+
+        // The media card: dark, with the art, two lines of text and the controls.
+        final float mediaHeight = 64;
+        mRect.set(d(0), d(y), d(WIDTH), d(y + mediaHeight));
+        fill(canvas, 0xFF1E1F22, 30);
+        mRect.set(d(16), d(y + 12), d(56), d(y + 52));
+        fill(canvas, alpha(mPrimary, .8f), 10);
+        mRect.set(d(68), d(y + 18), d(150), d(y + 26));
+        fill(canvas, 0xCCFFFFFF, 4);
+        mRect.set(d(68), d(y + 33), d(120), d(y + 39));
+        fill(canvas, 0x66FFFFFF, 3);
+        for (int k = 0; k < 3; k++) {
+            mPaint.setColor(k == 1 ? Color.WHITE : 0x99FFFFFF);
+            canvas.drawCircle(d(WIDTH - 26 - k * 30), d(y + mediaHeight / 2), d(k == 1 ? 8 : 6),
+                    mPaint);
+        }
+        y += mediaHeight + gap;
+
+        // The rest of the tiles.
+        int col = 0;
+        for (int i = 3; i < ICONS.length; i++) {
+            if (col == 4) {
+                col = 0;
+                y += tileHeight + gap;
+            }
+            if (y >= bottom) {
+                return;
+            }
+            final float x = col * (colWidth + gap);
+            final boolean on = ON[i];
+            mRect.set(d(x), d(y), d(x + colWidth), d(y + tileHeight));
+            fill(canvas, on ? 0xE6FFFFFF : 0x26FFFFFF, 22);
+            if (!on) {
+                outline(canvas, x, y, colWidth, tileHeight, 22, 0x40FFFFFF);
+            }
+            icon(canvas, i, x + colWidth / 2, y + tileHeight * .4f, 24,
+                    on ? 0xFF1A1A1A : Color.WHITE);
+            label(canvas, mLabels[i], x + colWidth / 2, y + tileHeight - 14, colWidth - 4, 10.5f,
+                    false, on ? 0xFF1A1A1A : Color.WHITE, true);
             col++;
         }
     }
