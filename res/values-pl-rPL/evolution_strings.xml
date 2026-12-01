@@ -589,7 +589,9 @@
     <string name="dynamic_bar_lyrics_language">Język tekstów piosenek</string>
     <string name="dynamic_bar_lyrics_language_original">Oryginalny</string>
     <string name="dynamic_bar_lyrics_language_romanized">Zapisany alfabetem łacińskim</string>
-    <string name="dynamic_bar_lyrics_language_english">Przetłumacz na angielski</string>
+    <string name="dynamic_bar_lyrics_language_translated">Przetłumacz</string>
+    <string name="dynamic_bar_lyrics_translate_to">Przetłumacz na</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">Język systemu (%1$s)</string>
     <string name="dynamic_bar_lyrics_device_languages">Języki obsługiwane przez urządzenie</string>
     <string name="dynamic_bar_lyrics_device_languages_summary">Pobierz języki, w których są twoje piosenki, aby tłumaczyć je bez wysyłania tekstów piosenek gdziekolwiek</string>
     <string name="dynamic_bar_lyrics_online_translation">Tłumacz przez internet</string>
@@ -1551,6 +1553,15 @@
     <string name="hardware_keys_action_notifications_panel">Przełącz panel powiadomień</string>
     <string name="hardware_keys_action_expand_qs_panel">Rozwiń szybkie ustawienia</string>
     <string name="hardware_keys_action_ringer_modes">Zmień tryb dzwonka</string>
+    <string name="hardware_keys_action_power_menu">Menu zasilania</string>
+    <string name="hardware_keys_action_contextual_search">Zakreśl, aby wyszukać</string>
+    <string name="hardware_keys_action_silence_call">Wycisz połączenie przychodzące</string>
+    <string name="hardware_keys_action_launch_app">Otwórz aplikację</string>
+    <string name="launch_app_summary">Otwórz <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="launch_app_shortcut_summary">Otwórz <xliff:g id="app" example="Chrome">%1$s</xliff:g>: <xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">Nie wybrano żadnych aplikacji</string>
+    <string name="launch_app_not_installed">Aplikacja nie jest zainstalowana</string>
+    <string name="launch_app_shortcuts_a11y">Skróty do <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
     <!-- Gestures -->
     <string name="three_fingers_swipe_title">Przesunięcie trzema palcami</string>
     <string name="shake_gestures_enabled_title">Gesty potrząsania</string>
