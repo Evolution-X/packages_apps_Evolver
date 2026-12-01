@@ -46,17 +46,34 @@
     <string name="themes_navigation_bar_icons_summary">設定自訂導覽列樣式</string>
     <string name="themes_udfps_icon_title">指紋辨識圖示</string>
     <string name="themes_udfps_icon_summary">設定自訂指紋辨識圖示樣式</string>
-    <string name="themes_screen_off_animation_title">螢幕關閉動畫</string>
-    <string name="themes_screen_off_animation_crt">CRT螢幕</string>
-    <string name="themes_screen_off_animation_scale">縮放</string>
+    <string name="screen_off_animation_title">螢幕關閉動畫</string>
+    <string name="screen_off_animation_colorfade">ColorFade</string>
+    <string name="screen_off_animation_crt">CRT螢幕</string>
+    <string name="screen_off_animation_scale">縮放</string>
+    <string name="screen_off_animation_iris">Iris</string>
+    <string name="screen_off_animation_desaturate">去飽和</string>
+    <string name="screen_off_animation_shutter">快門</string>
+    <string name="screen_off_animation_blackhole">黑洞</string>
     <string name="themes_udfps_animation_title">螢幕下指紋辨識動畫</string>
     <string name="themes_udfps_animation_summary">設定自訂指紋辨識動畫樣式</string>
+    <string name="dialog_blur_title">對話框與提示訊息模糊</string>
+    <string name="dialog_blur_summary">模糊系統對話框與提示訊息的背景</string>
     <!-- Themes/Boot animation -->
     <string name="themes_boot_animation_title">開機動畫</string>
     <string name="boot_animation_applied_error">套用boot animation失敗</string>
     <string name="boot_animation_preview_title">開機動畫預覽</string>
     <string name="boot_animation_no_preview">無可用預覽</string>
     <string name="boot_animation_style_unknown">未知</string>
+    <string name="boot_animation_custom_pick">選擇開機動畫 zip 檔</string>
+    <string name="boot_animation_custom_replace">輕觸以選擇其他 zip 檔</string>
+    <string name="boot_animation_download_size">下載 ・ %1$s</string>
+    <string name="boot_animation_downloaded_size">已下載 ・ %1$s</string>
+    <string name="boot_animation_downloading">下載中 ・ %1$d%%</string>
+    <string name="boot_animation_delete_download">刪除下載</string>
+    <string name="boot_animation_catalog_retry">重試</string>
+    <string name="boot_animation_catalog_error">無法載入線上開機動畫。請檢查您的網路連線。</string>
+    <string name="boot_animation_error_download">無法下載開機動畫。請檢查您的網路連線並再試一次。</string>
+    <string name="boot_animation_error_checksum">下載的開機動畫與預期檔案不符。請稍後再試。</string>
     <!-- Themes/Monet Settings -->
     <string name="monet_settings_title">色彩自訂</string>
     <string name="color_settings_category">色彩設定</string>
@@ -107,6 +124,8 @@
     <string name="secondary_seed_color_title">次要種子色</string>
     <!-- Lock screen -->
     <string name="lock_screen_interface_category">介面</string>
+    <string name="face_unlock_animation_title">人臉解鎖動畫</string>
+    <string name="face_unlock_animation_summary">使用人臉解鎖時，在鎖定畫面上顯示掃描、成功與失敗動畫</string>
     <string name="lock_screen_charging_stats_title">充電狀態</string>
     <string name="lock_screen_charging_stats_summary">充電時在鎖定畫面上顯示充電時最大電流、電壓和電池溫度</string>
     <string name="lock_screen_charging_time_title">鎖定畫面顯示充電時間</string>
@@ -146,9 +165,9 @@
     <string name="pulse_renderer_particle">特效</string>
     <string name="pulse_renderer_waveform">波形</string>
     <string name="pulse_renderer_dot_wave">點狀波浪</string>
-    <string name="pulse_capture_mode_title"></string>
-    <string name="pulse_capture_mode_fft"></string>
-    <string name="pulse_capture_mode_amplitude"></string>
+    <string name="pulse_capture_mode_title">音訊擷取模式</string>
+    <string name="pulse_capture_mode_fft">FFT（頻率）</string>
+    <string name="pulse_capture_mode_amplitude">振幅（波形）</string>
     <string name="pulse_show_on_ambient_title">在環境顯示上顯示</string>
     <string name="pulse_show_on_ambient_summary">於常亮顯示與環境模式中顯示視覺化效果。停用後僅於鎖定螢幕上顯示。</string>
     <string name="pulse_show_on_ambient_disabled_player">啟用媒體播放器背景時，環境顯示無法使用視覺化效果</string>
@@ -161,9 +180,6 @@
     <string name="ls_clock_summary">設定時鐘樣式與小工具</string>
     <string name="clock_styles_disclaimer_title">繼續之前</string>
     <string name="clock_styles_disclaimer_message">如需獲得時鐘錶面與小工具的最佳體驗，請務必：\n\n• 停用鎖定畫面 Smartspace\n• 停用鎖定畫面天氣\n• 停用大型時鐘樣式\n\n這些選項可在鎖定畫面設定中找到。</string>
-    <!-- Lockscreen Clock Accent Color -->
-    <!-- Lockscreen Clock Opacity -->
-    <!-- Lock screen/Clock -->
     <!-- Lock screen/Custom clock -->
     <string name="lockscreen_custom_clock_style_title">自訂時鐘樣式</string>
     <string name="lockscreen_custom_clock_style_summary">設定鎖定畫面時鐘樣式</string>
@@ -192,9 +208,13 @@
     <string name="lockscreen_custom_clock_gradient_category_title">漸層</string>
     <string name="lockscreen_custom_clock_layout_category_title">大小 &amp; 位置</string>
     <string name="lockscreen_custom_clock_animation_category_title">動畫</string>
+    <string name="lockscreen_custom_clock_browse_all_clocks">瀏覽所有時鐘</string>
+    <string name="lockscreen_custom_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> 已套用</string>
     <!-- Lockscreen Clock Size -->
     <string name="clock_size_title">大小</string>
     <string name="clock_size_summary">縮放鎖定畫面時鐘（50–150%）</string>
+    <string name="lockscreen_custom_clock_dynamic_size_title">動態時鐘大小</string>
+    <string name="lockscreen_custom_clock_dynamic_size_summary">當鎖定畫面上沒有通知或媒體時，放大時鐘。大型時鐘樣式會維持原大小</string>
     <!-- Lockscreen clock: album art color override -->
     <string name="clock_album_art_color_title">跟隨專輯封面色彩</string>
     <string name="clock_album_art_color_summary">當音樂播放時將專輯封面顔色套用於時鐘顔色</string>
@@ -236,6 +256,8 @@
     <!-- Lock screen/Media art -->
     <string name="ls_media_art_title">媒體封面</string>
     <string name="ls_media_art_summary">啟用鎖定畫面背景設定為撥放中的媒體封面功能</string>
+    <string name="ls_media_art_status_bar_above_title">狀態列顯示於封面圖片上方</string>
+    <string name="ls_media_art_status_bar_above_summary">在封面圖片上方保持顯示電量、訊號與時鐘</string>
     <string name="ls_media_art_filter_title">媒體封面效果</string>
     <string name="ls_media_art_filter_none">無</string>
     <string name="ls_media_art_filter_blur">模糊</string>
@@ -257,26 +279,17 @@
     <!-- Lock screen/Now Playing -->
     <string name="nowplaying_title">現正播放</string>
     <string name="nowplaying_summary">在鎖定螢幕和 AOD 上顯示正在播放的音樂資訊</string>
-    <string name="nowplaying_color_mode_title">文字色彩模式</string>
-    <string name="nowplaying_track_text_size_title">曲目標題大小</string>
-    <string name="nowplaying_track_text_size_summary">曲目標題文字的大小</string>
-    <string name="nowplaying_artist_text_size_title">藝人名稱大小</string>
-    <string name="nowplaying_artist_text_size_summary">藝人或專輯名稱文字的大小</string>
-    <string name="nowplaying_display_title">顯示選項</string>
-    <string name="nowplaying_show_on_lockscreen_title">在鎖定畫面上顯示</string>
-    <string name="nowplaying_show_on_lockscreen_summary">當裝置鎖定時顯示音樂資訊</string>
-    <string name="nowplaying_icon_style_title">圖示樣式</string>
-    <string name="nowplaying_icon_style_summary">選擇要顯示的圖示</string>
-    <string name="nowplaying_icon_size_title">圖示大小</string>
-    <string name="nowplaying_icon_size_summary">調整圖示大小</string>
-    <string name="nowplaying_show_on_aod_title">在 Always-On Display 上顯示</string>
-    <string name="nowplaying_show_on_aod_summary">在環境顯示上顯示音樂資訊</string>
-    <string name="nowplaying_info_summary">Now Playing將會在鎖屏界面和AOD上顯示當前播放的曲目和歌手。他在音樂播放時出現、結束播放后消失。位置可以上下調整。</string>
-    <string name="nowplaying_expand_dialog">展開對話框</string>
-    <string name="nowplaying_expand_dialog_summary">展開正在播放彈窗</string>
+    <string name="nowplaying_on_demand_title">隨選捷徑</string>
+    <string name="nowplaying_on_demand_summary">在鎖定畫面上顯示搜尋圖示。長按即可開始搜尋。</string>
     <string name="nowplaying_lyrics_mode_title">歌詞模式</string>
     <string name="nowplaying_lyrics_mode_summary">顯示動態歌詞，取代曲目名稱與圖示</string>
-    <string name="nowplaying_pixel_native_footer">這部裝置已透過 Pixel 的環境顯示指示原生提供「正在播放」功能。內建版本啟用時，這些設定無法使用。</string>
+    <string name="nowplaying_saved_title">已儲存的歌曲</string>
+    <string name="nowplaying_saved_summary">您在鎖定畫面按愛心儲存的歌曲</string>
+    <string name="nowplaying_saved_empty_title">尚無已儲存的歌曲</string>
+    <string name="nowplaying_saved_empty_summary">在辨識出的歌曲上按愛心，即可儲存在這裡</string>
+    <string name="nowplaying_saved_remove">移除</string>
+    <string name="nowplaying_saved_no_music_app">找不到可播放此歌曲的音樂應用程式</string>
+    <string name="nowplaying_pixel_native_summary">此裝置已透過 Pixel 的環境指示原生提供「現在播放」功能</string>
     <!-- Lock screen/Weather -->
     <string name="weather_settings_title">天氣服務設定</string>
     <string name="weather_settings_summary">設定圖示包和天氣服務</string>
@@ -308,14 +321,13 @@
     <string name="display_icon_summary">在電量 &amp; 溫度旁邊顯示圖示</string>
     <string name="ambient_wallpaper_title">設定桌布</string>
     <string name="doze_always_on_wallpaper_summary">在環境顯示上顯示鎖定畫面桌布</string>
-    <!-- Lock screen/Peek display -->
-    <!-- Lock screen/Now bar -->
     <!-- Lock screen/Scrim -->
     <string name="keyguard_scrim_transparent_title">透明鎖定畫面遮罩</string>
     <string name="keyguard_scrim_transparent_summary">隱藏鎖定畫面桌布的暗化層</string>
     <!-- Lock screen/Smartspace -->
     <string name="lockscreen_smartspace_title">Smartspace</string>
     <string name="lockscreen_smartspace_summary">可用時顯示 Google Smartspace</string>
+    <string name="lockscreen_smartspace_custom_clock_info">啟用自訂時時鐘 樣式時無法使用</string>
     <!-- Lock screen/Depth wallpaper -->
     <string name="depthwall_file_header_select_title">選擇景深桌布主體</string>
     <string name="depthwall_file_header_select_summary">從儲存空間選擇景深桌布主體圖片。</string>
@@ -338,8 +350,14 @@
     <string name="depthwall_clear_subject_summary">移除目前擷取或手動設定的主體</string>
     <string name="depthwall_clear_subject_confirm_message">這將移除目前的景深桌布主體圖片。要繼續嗎？</string>
     <string name="depthwall_clear_subject_done_toast">已清除主體圖片</string>
+    <string name="depthwall_spatial_effect_title">空間效果</string>
+    <string name="depthwall_spatial_effect_summary">傾斜裝置時，為鎖定畫面的景深桌布加入 3D 空間效果。</string>
+    <string name="depthwall_spatial_sensitivity_title">空間靈敏度</string>
+    <string name="depthwall_spatial_sensitivity_summary">調整 3D 空間效果的移動靈敏度</string>
     <string name="dw_footer_text">深度壁紙功能的靈感來自於ios的壁紙主題分割，可以將一個主題疊加在鎖定螢幕時鐘上方，以顯示壁紙深度效果。 \n\n設定深度桌布功能：\n1. 設定一個帶有主題的桌布，或者您希望主題位於其上方的背景。 \n2. 選擇要追蹤的主題影像，該影像將疊加在鎖定螢幕時鐘上方。 \n3. 根據您的需求修改偏移量和不透明度。</string>
     <!-- Status bar -->
+    <string name="status_bar_triple_tap_freeform_title">輕觸三下以懸浮視窗開啟</string>
+    <string name="status_bar_triple_tap_freeform_summary">在狀態列輕觸三下，以懸浮視窗開啟目前應用程式</string>
     <string name="status_bar_toggle_brightness_title">亮度控制</string>
     <string name="status_bar_toggle_brightness_summary">在狀態列上左右滑動以調整亮度</string>
     <string name="status_bar_toggle_brightness_lockscreen_title">鎖定畫面上的亮度控制</string>
@@ -440,6 +458,10 @@
     <string name="status_bar_clock_date_position">日期位置</string>
     <string name="status_bar_clock_date_right">時間置右</string>
     <string name="status_bar_clock_date_left">時間置左</string>
+    <string name="status_bar_clock_period_separator_title">句點分隔符</string>
+    <string name="status_bar_clock_period_separator_summary">以句點代替冒號顯示時間（10.45 而非 10:45）</string>
+    <string name="status_bar_clock_bold_title">粗體時鐘</string>
+    <string name="status_bar_clock_bold_summary">以粗體文字顯示狀態列時鐘</string>
     <string name="statusbar_clock_chip_title">時鐘背景晶片</string>
     <string name="solid_accent">單色強調色</string>
     <string name="outline">外框</string>
@@ -509,6 +531,7 @@
     <!-- Custom image logo style -->
     <string name="status_bar_logo_custom_image_title">選擇自訂標誌圖片</string>
     <string name="status_bar_logo_custom_image_pick_summary">從相簿選擇圖片</string>
+    <string name="status_bar_logo_add">新增標誌</string>
     <!-- Statusbar logo color -->
     <string name="status_bar_logo_color_title">電量條顏色</string>
     <string name="status_bar_logo_color_default">預設（白色）</string>
@@ -538,14 +561,45 @@
     <string name="dynamic_bar_keyguard_enable">鎖定畫面上的動態列</string>
     <string name="dynamic_bar_keyguard_enable_summary">在鎖定畫面上，以動態列晶片取代鍵盤鎖指示</string>
     <string name="dynamic_bar_keyguard_battery_chip">鎖定畫面上的電池資訊</string>
+    <string name="dynamic_bar_haptics">輕觸震動</string>
+    <string name="dynamic_bar_haptics_summary">輕觸晶片時提供細微震動</string>
+    <string name="dynamic_bar_chip_morph">變形動畫</string>
+    <string name="dynamic_bar_chip_morph_summary">展開晶片成為面板，關閉時縮回</string>
+    <string name="dynamic_bar_center_island">動態島模式</string>
+    <string name="dynamic_bar_center_island_summary">將晶片包覆在前置相機周圍形成黑色膠囊，兩側顯示即時內容</string>
+    <string name="dynamic_bar_card_style">卡片樣式</string>
+    <string name="dynamic_bar_card_style_frosted">磨砂玻璃</string>
+    <string name="dynamic_bar_card_style_shade">與通知抽屜一致</string>
+    <string name="dynamic_bar_card_style_black">純黑</string>
     <string name="dynamic_bar_keyguard_battery_chip_disabled">永不顯示</string>
     <string name="dynamic_bar_keyguard_battery_chip_charging">僅充電時</string>
     <string name="dynamic_bar_keyguard_battery_chip_always">一律顯示</string>
     <string name="dynamic_bar_events">事件</string>
     <string name="dynamic_bar_event_audio_recording">音訊錄製</string>
     <string name="dynamic_bar_event_audio_recording_summary">錄音機與音訊擷取</string>
+    <string name="dynamic_bar_event_call">通話中</string>
+    <string name="dynamic_bar_event_call_summary">來電與通話中</string>
     <string name="dynamic_bar_event_media">媒體播放</string>
     <string name="dynamic_bar_event_media_summary">正在播放的音樂與音訊控制</string>
+    <string name="dynamic_bar_event_lyrics">歌詞</string>
+    <string name="dynamic_bar_event_lyrics_summary">展開的媒體卡片中顯示同步歌詞</string>
+    <string name="dynamic_bar_lyrics_title">歌詞</string>
+    <string name="dynamic_bar_lyrics_settings_summary">語言、螢幕與歌詞伺服器</string>
+    <string name="dynamic_bar_lyrics_language">歌詞語言</string>
+    <string name="dynamic_bar_lyrics_language_original">原文</string>
+    <string name="dynamic_bar_lyrics_language_romanized">羅馬拼音</string>
+    <string name="dynamic_bar_lyrics_language_translated">翻譯</string>
+    <string name="dynamic_bar_lyrics_translate_to">翻譯為</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">系統語言（%1$s）</string>
+    <string name="dynamic_bar_lyrics_device_languages">裝置上的語言</string>
+    <string name="dynamic_bar_lyrics_device_languages_summary">下載歌曲所用的語言，以便翻譯歌詞而無須將歌詞傳送到任何地方</string>
+    <string name="dynamic_bar_lyrics_online_translation">線上翻譯</string>
+    <string name="dynamic_bar_lyrics_online_translation_summary">未安裝裝置端翻譯器時，將歌詞傳送到 Google 翻譯</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on">保持螢幕開啟</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on_summary">展開的卡片顯示正在播放歌曲的歌詞時</string>
+    <string name="dynamic_bar_lyrics_sources">自訂歌詞伺服器</string>
+    <string name="dynamic_bar_lyrics_sources_message">依順序在 lrclib.net 之前查詢。輸入以分號分隔的 https 網址：可回應 /v1/lyrics 與 /v2/lyrics 的基礎網址，或以 /lyrics 結尾的網址。每個伺服器都會收到每首歌的標題、演出者、長度與應用程式資訊。</string>
+    <string name="dynamic_bar_lyrics_sources_none">無，僅使用 lrclib.net</string>
     <string name="dynamic_bar_event_notification">通知</string>
     <string name="dynamic_bar_event_notification_summary">來訊通知警示</string>
     <string name="dynamic_bar_compact_notifications">精簡通知</string>
@@ -579,6 +633,9 @@
     <string name="dynamic_bar_event_biometric">生物辨識解鎖</string>
     <string name="dynamic_bar_event_biometric_summary">指紋或臉部解鎖時顯示晶片</string>
     <string name="dynamic_bar_guide_title">如何使用動態列</string>
+    <!-- Dynamic Bar guide: expanded timer demo labels -->
+    <string name="dynamic_bar_demo_running">執行中</string>
+    <string name="dynamic_bar_demo_add_minute">+1 分鐘</string>
     <string name="dynamic_bar_guide_chip">錄音、媒體播放、計時器等事件進行時，晶片會出現在狀態列</string>
     <string name="dynamic_bar_guide_swipe">當多個事件同時進行時，在晶片上向左或向右滑動即可循環切換</string>
     <string name="dynamic_bar_guide_expand">輕觸晶片即可展開為詳細卡片，內含控制項與更多資訊</string>
@@ -693,11 +750,20 @@
     <!-- Quick settings -->
     <string name="quick_settings_interface_category">介面</string>
     <string name="qs_panel_style_title">快速設定面板樣式</string>
+    <string name="qs_style_preview_on">開啟</string>
+    <string name="qs_style_preview_off">關閉</string>
     <string name="qs_panel_style_card">卡片</string>
     <string name="qs_panel_style_classic">傳統</string>
+    <string name="qs_remix_style_title">Remix 樣式</string>
     <string name="quick_settings_layout_category_title">版面配置</string>
     <string name="quick_settings_tile_label_hide_title">隱藏標題</string>
     <string name="quick_settings_tile_label_hide_summary">圖塊中只顯示圖示</string>
+    <string name="qs_coloros_media_art_fill_title">以專輯封面填滿媒體卡片</string>
+    <string name="qs_coloros_media_art_fill_summary">在整張媒體卡片顯示專輯封面，而非縮圖</string>
+    <string name="qs_nothing_color_style_title">Nothing 色彩樣式</string>
+    <string name="qs_nothing_color_style_flat">Nothing OS 5.0，平面</string>
+    <string name="qs_nothing_color_style_translucent">Nothing OS 5.0，半透明</string>
+    <string name="qs_nothing_color_style_classic">經典深色</string>
     <string name="quick_settings_layout_columns_rows_title">欄&amp;列</string>
     <string name="quick_settings_layout_columns_rows_summary">自定義快速設定欄和列</string>
     <string name="quick_settings_layout_columns_rows_footer_text">快速設定列的數量應等於或大於快速設定行的數量
@@ -756,8 +822,6 @@
     <string name="quick_settings_auto_brightness_icon_summary">在亮度控制條附近顯示自動調整亮度開關</string>
     <string name="quick_settings_brightness_slider_haptic_title">震動回饋</string>
     <string name="quick_settings_brightness_slider_haptic_summary">調整亮度控制條時，提供震動回饋</string>
-    <string name="qs_brightness_slider_gradient_title">亮度滑桿漸層</string>
-    <string name="qs_brightness_slider_gradient_summary">為亮度滑桿啟用漸層背景</string>
     <!-- Quick settings/Animations -->
     <string name="qs_tile_animation_style_title">圖塊動畫</string>
     <string name="qs_tile_animation_style_bounce">彈跳</string>
@@ -790,8 +854,16 @@
     <string name="quick_settings_header_file_select_title">選擇圖片</string>
     <string name="quick_settings_header_file_select_summary">選擇自訂圖片</string>
     <string name="quick_settings_header_needs_gallery">您必須安裝相簿應用程式！</string>
+    <string name="qs_header_preview_title">標題預覽</string>
+    <string name="qs_header_preview_summary">以雙指縮放並拖曳以調整位置，或使用滑桿。變更會立即套用至快速設定。</string>
+    <string name="qs_header_preview_empty">匯入圖片或從 OmniStyle 選擇靜態標題，以調整其裁切範圍。</string>
+    <string name="qs_header_preview_zoom_value">縮放：%1$d%%</string>
+    <string name="qs_header_preview_horizontal_value">水平位置：%1$d%%</string>
+    <string name="qs_header_preview_vertical_value">垂直位置：%1$d%%</string>
+    <string name="qs_header_preview_reset">重置</string>
     <string name="quick_settings_header_offset_title">頂部圖片位移</string>
     <string name="quick_settings_header_offset_summary">調整頂部圖片大小</string>
+    <string name="quick_settings_header_file_failed">無法載入所選圖片</string>
     <!-- Quick settings/Misc -->
     <string name="quick_settings_data_usage_title">數據使用量</string>
     <string name="quick_settings_data_usage_summary">在快速設定底部顯示數據用量</string>
@@ -816,8 +888,6 @@
     <string name="qs_show_media_player_hide">隱藏</string>
     <string name="qs_show_media_player_top">顯示在頂部</string>
     <string name="qs_show_media_player_bottom">顯示在底部</string>
-    <string name="qs_tile_gradient_title">快速設定圖塊漸層</string>
-    <string name="qs_tile_gradient_summary">為快速設定圖塊啟用漸層背景</string>
     <!-- QS widget -->
     <string name="qs_widget_panel_title">在快速設定面板顯示小工具</string>
     <string name="qs_widget_panel_summary">在快速設定面板顯示媒體、音量與亮度小工具</string>
@@ -837,6 +907,8 @@
     <string name="compact_heads_up_notifications_enabled_summary">以較緊湊的尺寸顯示浮動通知</string>
     <string name="notifications_less_boring_heads_up_title">減少無關的浮動通知</string>
     <string name="notifications_less_boring_heads_up_summary">僅顯示鬧鐘、電話或簡訊的浮動通知</string>
+    <string name="notification_heads_up_timeout_title">通知顯示時間</string>
+    <string name="notification_heads_up_timeout_summary">顯示浮動通知的時間</string>
     <string name="notification_use_app_icons_title">在通知中使用應用程式圖示</string>
     <string name="notification_use_app_icons_summary">以應用程式啟動器圖示取代小型通知圖示</string>
     <string name="notification_use_themed_app_icons_title">使用主題化應用程式圖示</string>
@@ -856,6 +928,12 @@
     <!-- Notifications/Edge light -->
     <string name="edge_light_title">螢幕邊緣光線</string>
     <string name="edge_light_summary">收到通知時顯示螢幕邊緣光線</string>
+    <string name="edge_light_display_mode_title">顯示模式</string>
+    <string name="edge_light_trigger_unlock_only_title">僅解鎖時觸發邊緣燈光</string>
+    <string name="edge_light_trigger_unlock_only_description">啟用後，邊緣燈光只會在裝置解鎖時觸發，不會因通知而觸發</string>
+    <string name="edge_light_display_mode_lockscreen">僅鎖定畫面</string>
+    <string name="edge_light_display_mode_unlocked">僅裝置解鎖時</string>
+    <string name="edge_light_display_mode_both">全部</string>
     <string name="edge_light_color_mode_title">邊緣光線顏色</string>
     <string name="edge_light_pulse_count_title">光線數量</string>
     <string name="edge_light_pulse_count_summary">邊緣光線的光線數量</string>
@@ -871,6 +949,42 @@
     <string name="edge_light_animation_effect_sparkle">閃爍</string>
     <string name="edge_light_animation_effect_chase">追逐</string>
     <string name="edge_light_animation_effect_comet">彗星</string>
+    <string name="edge_light_design_chase_around">環繞追逐</string>
+    <string name="edge_light_design_mirror_rain">鏡像雨滴</string>
+    <string name="edge_light_design_corner_out">角落擴散</string>
+    <string name="edge_light_design_fire_dance">火焰舞動</string>
+    <string name="edge_light_design_side_ripples">側邊漣漪</string>
+    <string name="edge_light_design_flat_ripples">平面漣漪</string>
+    <string name="edge_light_design_flat_bars">平面光條</string>
+    <string name="edge_light_design_side_bars">側邊光條</string>
+    <string name="edge_light_design_flat_streaks">平面光帶</string>
+    <string name="edge_light_design_side_streaks">側邊光帶</string>
+    <string name="edge_light_design_side_flutter">側邊閃動</string>
+    <string name="edge_light_design_flat_flutter">平面閃動</string>
+    <string name="edge_light_design_flat_waves">平面波浪</string>
+    <string name="edge_light_design_side_waves">側邊波浪</string>
+    <string name="edge_light_design_waves_around">環繞波浪</string>
+    <string name="edge_light_design_lights_around">環繞光點</string>
+    <string name="edge_light_design_bars_around">環繞光條</string>
+    <string name="edge_light_design_side_braids">側邊辮子</string>
+    <string name="edge_light_design_side_lights">側邊燈光</string>
+    <string name="edge_light_design_serial_lights">串行燈光</string>
+    <string name="edge_light_design_serials_around">環繞串行</string>
+    <string name="edge_light_design_snow_particles">雪花粒子</string>
+    <string name="edge_light_design_bubble_particles">泡泡粒子</string>
+    <string name="edge_light_design_dot_particles">點狀粒子</string>
+    <string name="edge_light_design_strings_around">環繞光弦</string>
+    <string name="edge_light_animation_speed_title">動畫速度</string>
+    <string name="edge_light_animation_speed_summary">邊緣效果移動的速度</string>
+    <string name="edge_light_design_length_title">效果長度</string>
+    <string name="edge_light_design_length_summary">拖尾的長度與粒子觸及的範圍</string>
+    <string name="edge_light_design_size_title">效果大小</string>
+    <string name="edge_light_design_size_summary">光條與波浪的高度，或粒子的大小</string>
+    <string name="edge_light_design_density_title">效果密度</string>
+    <string name="edge_light_design_density_summary">燈光、光條、波浪或粒子的數量</string>
+    <string name="edge_light_animation_direction_title">動畫方向</string>
+    <string name="edge_light_direction_normal">適中</string>
+    <string name="edge_light_direction_reversed">反向</string>
     <string name="edge_light_spread_title">光暈擴散</string>
     <string name="edge_light_spread_summary">光暈自邊緣向內延伸的距離</string>
     <string name="edge_light_intensity_title">光暈強度</string>
@@ -908,10 +1022,6 @@
 您可能需要重新啟動應用程式才能使變更生效。</string>
     <string name="miscellaneous_screenshot_flash_title">顯示截圖閃爍</string>
     <string name="miscellaneous_screenshot_flash_summary">擷取螢幕畫面時短暫閃爍螢幕</string>
-    <string name="miscellaneous_block_screenshot_detection_title">封鎖螢幕擷圖偵測</string>
-    <string name="miscellaneous_block_screenshot_detection_summary">防止應用程式偵知其內容已被擷取螢幕畫面</string>
-    <string name="miscellaneous_block_screenrecord_detection_title">封鎖螢幕錄製偵測</string>
-    <string name="miscellaneous_block_screenrecord_detection_summary">防止應用程式偵知其內容正在被錄製螢幕畫面</string>
     <string name="miscellaneous_unlimit_screenrecord_title">無限制螢幕錄影</string>
     <string name="miscellaneous_unlimit_screenrecord_summary">移除檔案大小最高 15GB 的限制\n可能導致輸出檔案大小高於所需的大小</string>
     <string name="disable_flash_sms_title">停用快閃簡訊</string>
@@ -938,7 +1048,6 @@
     <string name="spoofing_snap_summary">針對 Snapchat 偽裝成 Pixel XL 以解決可能的聊天問題</string>
     <string name="spoofing_applying_changes">套用偽裝變更中\u2026</string>
     <string name="spoofing_reset_defaults_title">重設為預設值</string>
-    <string name="spoofing_reset_defaults_summary">將 Play Integrity、目標清單、修補層級與 GameProps 還原為預設值。你的金鑰匣會保留</string>
     <string name="spoofing_reset_defaults_dialog_title">重設偽裝設定？</string>
     <string name="spoofing_reset_defaults_dialog_message">這會清除 Play Integrity 設定、安全性修補程式覆寫與 GameProps 設定，並還原預設的 TrickyStore 目標清單。你的金鑰匣會保留。Play Integrity 與修補層級隨後將再次擷取。各項啟用開關不會變動。</string>
     <string name="spoofing_reset_defaults_confirm">重置</string>
@@ -949,6 +1058,9 @@
     <string name="tensor_targets_none_configured">未指定任何應用程式</string>
     <string name="tensor_targets_count">已指定 %1$d 個應用程式</string>
     <string name="tensor_targets_empty_description">選取的應用程式將回報 Tensor 硬體功能，以解鎖 AI 與 Pixel 專屬功能</string>
+    <string name="tensor_spoof_timed_title">暫時（1 小時）</string>
+    <string name="tensor_spoof_timed_summary_off">維持開啟直到您關閉為止</string>
+    <string name="tensor_spoof_timed_remaining">剩餘 %1$d 分鐘</string>
     <string name="user_selectable_app_spoofing_title">應用程式與遊戲偽裝</string>
     <string name="user_selectable_app_spoofing_summary">為特定應用程式與遊戲偽裝裝置屬性</string>
     <string name="user_select_spoofing_profile_title">選擇偽裝設定檔</string>
@@ -985,59 +1097,94 @@
     <!-- Miscellaneous/Sensor block -->
     <string name="sensor_block_title">個別應用程式感應器封鎖</string>
     <string name="sensor_block_summary">封鎖選取的應用程式存取特定感應器，以節省電力</string>
-    <!-- Miscellaneous/Idle Manager -->
     <!-- Miscellaneous/Play Integrity & TrickyStore -->
     <string name="play_integrity_fix_title">Play Integrity Fix</string>
     <string name="play_integrity_fix_summary">管理 PIF 設定與裝置指紋，以通過基本完整性驗證</string>
-    <string name="pif_status">狀態</string>
     <string name="pif_active_config">目前的設定</string>
     <string name="pif_no_config">未載入任何設定</string>
-    <string name="pif_config_loaded">已載入設定</string>
     <string name="pif_fetch_pixel_beta">擷取 Pixel Canary 指紋</string>
-    <string name="pif_fetch_pixel_beta_summary">從 Google 下載最新的 Pixel Canary 指紋</string>
-    <string name="pif_fetching">正在從 Google 擷取\u2026</string>
     <string name="pif_fetched_model">已擷取 %s 的指紋</string>
-    <string name="pif_import_config">匯入設定</string>
-    <string name="pif_import_config_summary">從檔案匯入 PIF 設定</string>
     <string name="pif_imported_as">已匯入為 %s</string>
-    <string name="pif_delete_config">刪除目前的設定</string>
-    <string name="pif_delete_config_summary">移除目前啟用中的設定檔</string>
     <string name="pif_delete_title">刪除 %s？</string>
     <string name="pif_delete_message">這個設定檔將被永久移除。</string>
     <string name="pif_wipe_playstore_title">清除 Play 商店資料？</string>
     <string name="pif_wipe_playstore_message">在全新的 Play 商店工作階段下，套用此指紋的效果最佳。要立即清除 Play 商店的應用程式資料嗎？系統會將你登出，並清除本機快取與下載佇列。</string>
     <string name="pif_wipe_confirm">清除資料</string>
+    <string name="spoof_choice_select">選擇</string>
     <string name="pif_deleted">已刪除 %s</string>
-    <string name="pif_config_details">設定詳細資訊</string>
     <string name="pif_failed">失敗：%s</string>
     <string name="pif_select_device">選擇裝置</string>
     <string name="pif_recommended_suffix">建議</string>
-    <string name="pif_generating">正在產生設定\u2026</string>
-    <string name="pif_footer_title">正在通過基本完整性</string>
+    <string name="pif_device_suggested">%1$s ・ 建議</string>
     <string name="pif_footer_body">Canary 指紋會自動擷取，並每 21 天自動更新一次。Canary 設定自發布日起約 6 週後到期，到期日會顯示在目前設定的摘要中。\n\n手動設定步驟：\n1. 輕觸「擷取 Pixel Canary 指紋」並選擇一部裝置。\n2. 若找不到裝置，請從可信來源匯入可用的 PIF 設定。本功能不提供設定檔。\n3. 重新檢查你的 Play Integrity 狀態。\n\n匯入新設定前，請務必先刪除目前的設定。載入過期的 PIF 設定會導致 TrickyStore 的嚴格完整性驗證失敗，即使金鑰匣有效也一樣。\n\n進階偽裝：\n• Play 商店指紋偽裝——除非他人特別建議，否則請保持停用。對 Play 商店偽裝 FINGERPRINT 的需求極少，且可能造成問題。\n• 對 DroidGuard 偽裝 SDK——強制改用 Android 13 之前的舊版認證路徑。僅在基本完整性驗證失敗，且你的設定針對較舊 SDK 時才啟用。</string>
     <string name="pif_invalid_fingerprint">指紋格式無效</string>
     <string name="pif_no_devices_found">找不到裝置</string>
     <string name="pif_advanced_settings">進階偽裝</string>
     <string name="pif_spoof_vending_finger_title">Play 商店指紋偽裝</string>
-    <string name="pif_spoof_vending_finger_summary">控制 Play 商店處理程序收到的 FINGERPRINT 為何</string>
     <string name="pif_spoof_vending_sdk_title">對 DroidGuard 偽裝 SDK</string>
     <string name="pif_spoof_vending_sdk_summary">為 DroidGuard 覆寫 SDK_INT，強制使用 &lt;A13 的舊版認證路徑</string>
+    <string name="pif_vending_finger_custom_summary">自訂指紋：%1$s</string>
+    <string name="pif_spoof_build_title">偽造版本欄位</string>
+    <string name="pif_spoof_build_summary">向 DroidGuard 呈現指紋的版本欄位（型號、裝置、指紋等）</string>
+    <string name="pif_spoof_props_title">偽造系統屬性</string>
+    <string name="pif_spoof_props_summary">向 DroidGuard 呈現指紋的版本 ID、安全性修補程式、API 層級與產品識別資訊</string>
+    <string name="pif_spoof_provider_title">偽造 KeyStore 提供者</string>
+    <string name="pif_spoof_provider_summary">讓 DroidGuard 的憑證鏈要求失敗。這會略過 keybox 驗證，因此使用 keybox 時請保持關閉</string>
+    <string name="pif_spoof_signature_title">偽造 ROM 簽章</string>
+    <string name="pif_spoof_signature_summary">實驗性功能。規避 DroidGuard 對測試金鑰 ROM 的封鎖</string>
+    <string name="pif_reset_advanced_title">重設進階偽造設定</string>
+    <string name="pif_reset_advanced_message">將所有進階偽造選項重設為預設值？目前的指紋會保留。</string>
     <string name="pif_vending_finger_disabled">已停用（預設）</string>
     <string name="pif_vending_finger_same">與 DroidGuard 指紋相同</string>
+    <string name="pif_fingerprint_spoofing">裝置偽裝</string>
+    <string name="pif_active_model">使用中：%1$s</string>
+    <string name="pif_canary_fingerprint">金絲雀指紋</string>
+    <string name="pif_patch_age">修補程式 %1$s \u00b7 %2$d 天前</string>
+    <string name="pif_days_left">剩餘 %1$d 天</string>
+    <string name="pif_expired">已過期</string>
+    <string name="pif_vending_finger_custom_clear_hint">輕觸以關閉</string>
     <string name="tricky_store_title">TrickyStore</string>
     <string name="tricky_store_summary">管理金鑰匣與目標應用程式，以進行嚴格完整性認證</string>
     <string name="ts_keybox_management">金鑰匣管理</string>
-    <string name="ts_import_keybox">匯入金鑰匣</string>
     <string name="ts_no_keybox">未安裝金鑰匣</string>
     <string name="ts_keybox_installed">已安裝金鑰匣</string>
     <string name="ts_keybox_imported">金鑰匣匯入成功</string>
-    <string name="ts_delete_keybox">刪除金鑰匣</string>
-    <string name="ts_delete_keybox_summary">移除金鑰匣檔案</string>
+    <string name="ts_keybox_exported">Keybox 已儲存</string>
+    <!-- TrickyStore: keybox details -->
+    <string name="ts_kb_details_title">Keybox 詳細資訊</string>
+    <string name="ts_kb_manufacturer">核發對象</string>
+    <string name="ts_kb_manufacturer_unknown">憑證中未註明</string>
+    <string name="ts_kb_source_rkp">來自 Google 簽署的 RKP 佈建資訊</string>
+    <string name="ts_kb_source_subject">來自憑證主體</string>
+    <string name="ts_kb_source_subject_org">來自憑證主體（O=%1$s）</string>
+    <string name="ts_kb_source_org_only">憑證註明組織為 %1$s</string>
+    <string name="ts_kb_source_none">Google 核發的 keybox 通常不會註明裝置製造商</string>
+    <string name="ts_kb_tee_vendor">TEE 供應商</string>
+    <string name="ts_kb_security_level">安全等級</string>
+    <string name="ts_kb_level_strongbox">StrongBox</string>
+    <string name="ts_kb_level_tee">TEE</string>
+    <string name="ts_kb_level_software">軟體（AOSP）</string>
+    <string name="ts_kb_level_unknown">未註明</string>
+    <string name="ts_kb_level_note">來自中繼憑證主體</string>
+    <string name="ts_kb_level_software_note">軟體驗證 keybox 無法通過完整完整性驗證</string>
+    <string name="ts_kb_root">驗證根</string>
+    <string name="ts_kb_root_unknown">不是已知的 Google 驗證根</string>
+    <string name="ts_kb_rkp_title">%1$s ・ RKP 佈建資訊</string>
+    <string name="ts_kb_rkp_certs">關於過去 30 天內核發的 %1$d 張憑證</string>
+    <string name="ts_kb_rkp_issue">部分無法讀取：%1$s</string>
+    <string name="ts_kb_cert_attest_key">%1$s ・ 驗證金鑰（%2$s）</string>
+    <string name="ts_kb_cert_intermediate">%1$s ・ 中繼憑證（%2$s）</string>
+    <string name="ts_kb_cert_root">%1$s ・ 根憑證（%2$s）</string>
+    <string name="ts_kb_cert_note">序號 %1$s ・ 有效期限 %2$s 至 %3$s</string>
+    <string name="ts_keybox_extract_failed">無法從該檔案讀取 keybox：%s</string>
+    <string name="ts_wipe_playstore_message">Play 商店會快取完整性判定結果。是否立即清除其資料，讓新的 keybox 立刻生效？這會將您登出，並清除其本機快取與下載佇列。</string>
     <string name="ts_delete_keybox_title">刪除金鑰匣？</string>
     <string name="ts_delete_keybox_message">金鑰匣檔案將被永久移除。</string>
     <string name="ts_keybox_deleted">金鑰匣已刪除</string>
     <string name="ts_target_configuration">目標設定</string>
     <string name="ts_manage_target_apps">管理目標應用程式</string>
+    <string name="ts_auto_target">自動新增應用程式</string>
+    <string name="ts_auto_target_summary">自動將新安裝的應用程式加入目標清單。商店、root 與系統工具及代理伺服器用戶端一律跳過。</string>
     <string name="ts_no_targets">未設定任何目標應用程式</string>
     <string name="ts_target_apps_count">已設定 %d 個應用程式</string>
     <string name="ts_target_apps_empty_description">沒有符合搜尋或設定的應用程式</string>
@@ -1045,8 +1192,8 @@
     <string name="ts_import_target_list_summary">從檔案匯入 target.txt</string>
     <string name="ts_invalid_patch_date">日期格式無效。請使用 YYYY-MM-DD</string>
     <string name="ts_target_list_imported">目標清單已匯入</string>
+    <string name="ts_target_list_invalid">目標清單在此附近遭拒：%s</string>
     <string name="ts_failed">失敗：%s</string>
-    <string name="ts_footer_title">正在通過嚴格完整性</string>
     <string name="ts_footer_body">金鑰匣會自動擷取並保持有效。系統每 24 小時檢查一次撤銷狀態，若目前的金鑰匣遭撤銷或停用，會自動從官方來源擷取新的金鑰匣。\n\n手動設定步驟：\n1. 輕觸「擷取官方金鑰匣」自動下載，或從可信來源匯入你自己的金鑰匣。\n2. 開啟「管理目標應用程式」，選取需要完整性檢查的應用程式。\n3. 若你的裝置 TEE 正常運作，將目標模式設為「Leaf」；否則保持「自動」。\n4. 重新檢查你的 Play Integrity 狀態。\n\n注意：若暫時沒有有效的官方金鑰匣，自動擷取會暫停 24 小時後再重試。匯入新金鑰匣前，請務必先刪除現有的金鑰匣。</string>
     <string name="ts_patch_stale_warning">%1$s（已過期，超過 12 個月）</string>
     <string name="ts_security_patch">安全性修補程式日期</string>
@@ -1060,6 +1207,7 @@
     <string name="ts_verification_auto_count">%1$d 自動</string>
     <string name="ts_verification_cert_count">%1$d Cert</string>
     <string name="ts_verification_leaf_count">%1$d Leaf</string>
+    <string name="ts_verification_skip_count">%1$d 次略過</string>
     <string name="ts_fetch_keybox">擷取官方金鑰匣</string>
     <string name="ts_fetch_keybox_summary">從 Evolution X 伺服器下載金鑰匣</string>
     <string name="ts_fetch_keybox_fetching">正在擷取金鑰匣…</string>
@@ -1094,6 +1242,12 @@
     <string name="ts_revocation_last_checked">上次檢查：%1$s</string>
     <string name="ts_revocation_not_yet_checked">尚未檢查——輕觸立即驗證</string>
     <!-- Toasts for new auto-replace triggers -->
+    <string name="ts_chip_valid">有效</string>
+    <string name="ts_chip_expiring">即將到期</string>
+    <string name="ts_chip_invalid">憑證鏈無效</string>
+    <string name="ts_chip_unknown_root">未知 root</string>
+    <string name="ts_chip_checking">檢查中</string>
+    <string name="ts_chip_unchecked">未檢查</string>
     <string name="ts_fetch_keybox_revoked_refetch">金鑰匣已遭撤銷，正在擷取較新的金鑰匣…</string>
     <string name="ts_fetch_keybox_suspended_refetch">金鑰匣已遭停用，正在擷取較新的金鑰匣…</string>
     <!-- Wallpaper styles -->
@@ -1137,6 +1291,20 @@
     <string name="lock_glymps_advanced_category">進階</string>
     <string name="lock_glymps_clear_cache_title">清除快取</string>
     <string name="lock_glymps_clear_cache_summary">移除所有快取的桌布</string>
+    <string name="lock_glymps_folder_dialog_title">本機桌布資料夾</string>
+    <string name="lock_glymps_folder_missing_message">資料夾尚不存在。\n\n位置：%1$s\n\n是否要建立？</string>
+    <string name="lock_glymps_folder_create">建立資料夾</string>
+    <string name="lock_glymps_folder_created">資料夾已建立：%1$s</string>
+    <string name="lock_glymps_folder_create_failed">無法建立資料夾</string>
+    <string name="lock_glymps_folder_info_message">資料夾位置：%1$s\n\n找到的桌布：%2$d 張\n\n支援格式：JPG、PNG、WEBP\n\n將桌布圖片放入此資料夾，系統就會隨機使用。</string>
+    <string name="lock_glymps_custom_urls_dialog_title">自訂桌布網址</string>
+    <string name="lock_glymps_custom_urls_dialog_message">輸入圖片直接網址，每行一個</string>
+    <string name="lock_glymps_custom_urls_hint">https://example.com/image1.jpg\nhttps://example.com/image2.png</string>
+    <string name="lock_glymps_custom_urls_saved">自訂網址已儲存</string>
+    <string name="lock_glymps_clear_cache_dialog_title">清除快取</string>
+    <string name="lock_glymps_clear_cache_dialog_message">這將刪除所有快取桌布並重新下載。是否繼續？</string>
+    <string name="lock_glymps_clear_cache_confirm">清晰</string>
+    <string name="lock_glymps_cache_cleared">快取已清除。將下載新桌布。</string>
     <string name="lock_glymps_behavior_category">行為</string>
     <string name="lock_glymps_change_on_title">更換桌布時機</string>
     <string name="lock_glymps_change_on_summary">何時更換桌布</string>
@@ -1156,13 +1324,15 @@
     <string name="video_wallpaper_category">桌布自訂</string>
     <string name="video_wallpaper_category_title">影片桌布</string>
     <string name="video_wallpaper_category_summary">設定動態桌布（MP4、GIF、WebP）</string>
-    <!-- Haptics settings -->
-    <!-- Volume panel styles -->
     <!-- Gradient styles -->
     <string name="gradient_settings_title">漸層自訂</string>
     <string name="gradient_settings_summary">為系統元素套用漸層色彩</string>
     <string name="gradient_elements_category">系統元素</string>
     <string name="gradient_colors_category">漸層色彩</string>
+    <string name="qs_tile_gradient_title">快速設定圖塊漸層</string>
+    <string name="qs_tile_gradient_summary">為快速設定圖塊啟用漸層背景</string>
+    <string name="qs_brightness_slider_gradient_title">亮度滑桿漸層</string>
+    <string name="qs_brightness_slider_gradient_summary">為亮度滑桿啟用漸層背景</string>
     <string name="volume_slider_gradient_title">音量滑桿漸層</string>
     <string name="volume_slider_gradient_summary">為音量滑桿啟用漸層背景</string>
     <string name="custom_gradient_color_mode_title">漸層色彩模式</string>
@@ -1170,16 +1340,119 @@
     <string name="custom_gradient_color_mode_custom">自訂</string>
     <string name="custom_gradient_start_color_title">起始色</string>
     <string name="custom_gradient_end_color_title">結束色</string>
-    <!-- Progress bar styles -->
+    <string name="custom_gradient_angle_title">漸層角度</string>
+    <string name="custom_gradient_angle_summary">以逆時針方向旋轉漸層。在 0° 時，會沿滑桿的填滿方向從起點流向終點</string>
+    <!-- Liquid Glass -->
+    <string name="liquid_glass_title">液態玻璃</string>
+    <string name="liquid_glass_summary">將模糊表面繪製為帶有發光邊緣的玻璃</string>
+    <string name="liquid_glass_use_title">使用液態玻璃</string>
+    <string name="liquid_glass_use_summary">將系統的霧面表面（例如動態島卡片）變成玻璃</string>
+    <string name="liquid_glass_style_title">樣式</string>
+    <string name="liquid_glass_style_ios">iOS</string>
+    <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_refraction_title">折射</string>
+    <string name="liquid_glass_refraction_summary">玻璃邊緣對其後方內容的彎曲程度</string>
+    <string name="liquid_glass_shade_category">抽屜</string>
+    <string name="liquid_glass_dual_tone_title">雙色調抽屜</string>
+    <string name="liquid_glass_dual_tone_summary">在通知後方加入淡色調，使其與快速設定區隔</string>
+    <string name="liquid_glass_tab_bars_category">在應用程式中</string>
+    <string name="liquid_glass_tab_bars_title">玻璃分頁列</string>
+    <string name="liquid_glass_tab_bars_summary">將應用程式底部列懸浮為 iOS 風格的玻璃膠囊</string>
+    <string name="liquid_glass_tab_bars_apps_title">選擇應用程式</string>
+    <string name="liquid_glass_tab_bars_apps_summary">針對個別應用程式關閉玻璃效果，或讓其內容延伸到列下方</string>
+    <string name="liquid_glass_tab_bar_mode_off">關閉</string>
+    <string name="liquid_glass_tab_bar_mode_glass">玻璃</string>
+    <string name="liquid_glass_tab_bar_mode_float">懸浮</string>
     <!-- Fonts -->
     <string name="font_styles_title">字型</string>
     <string name="font_styles_summary">設定系統字型</string>
     <string name="font_preview_dialog_title">字型預覽</string>
     <string name="font_preview_quote">恐懼是創新的敵人。</string>
     <string name="add_font">新增字型</string>
+    <string name="font_applied">已套用</string>
+    <string name="font_applying">正在套用…</string>
+    <string name="font_tab_emoji">Emoji</string>
+    <string name="font_filter_all">全部</string>
+    <string name="font_filter_sans">無襯線</string>
+    <string name="font_filter_serif">襯線</string>
+    <string name="font_filter_display">標題</string>
+    <string name="font_filter_script">手寫風格</string>
+    <string name="font_filter_mono">等寬</string>
+    <string name="font_filter_handwriting">手寫</string>
+    <string name="font_online_title">Google 字型</string>
+    <string name="font_online_search">搜尋字型</string>
+    <string name="font_online_loading">正在載入字型…</string>
+    <string name="font_online_error">無法載入字型清單。請檢查您的網路連線。</string>
+    <string name="font_online_retry">重試</string>
+    <string name="font_online_empty">找不到符合搜尋的字型</string>
+    <string name="font_filter_saved">已儲存</string>
+    <string name="font_online_sort_popular">熱門</string>
+    <string name="font_online_sort_az">A–Z</string>
+    <string name="font_online_save">儲存供離線使用</string>
+    <string name="font_online_unsave">從已儲存中移除</string>
+    <string name="font_online_save_failed">無法儲存字型</string>
+    <string name="font_online_saved_marker">已儲存</string>
+    <string name="font_online_saved_empty">尚無已儲存的字型。請選擇字型並輕觸「儲存供離線使用」，即可將該樣式保留在此裝置上。</string>
+    <string name="font_online_progress">%1$d%%</string>
+    <string name="font_online_style_italic">%1$s 斜體</string>
+    <!-- Two letters, capital and small, that show the shape of a font; use ones from your script -->
+    <string name="font_sample_hint">試試您自己的文字</string>
+    <string name="font_sample_clear">清除文字</string>
+    <string name="font_default">預設值</string>
+    <string name="font_install_message">此字型會用於系統與應用程式文字，直到您選擇其他字型為止。僅安裝此檔案的樣式，因此粗體與斜體文字會由它產生。字型樣式會回到預設，且需要重新啟動才能套用到所有地方。</string>
+    <string name="font_error_updater_disabled">此裝置不支援自訂字型。核心與資料分割區都需要 fs-verity 支援。</string>
+    <string name="font_error_invalid_file">此檔案不是系統可使用的字型。僅支援大小不超過 %1$d MB 的 .ttf 與 .otf 字型。</string>
+    <string name="font_error_invalid_name">此字型沒有 PostScript 名稱，因此系統無法登錄。</string>
+    <string name="font_error_downgrading">系統中已有此字型的較新版本。</string>
+    <string name="font_error_verification">系統無法以 fs-verity 保護字型檔案，因此未安裝。</string>
+    <string name="font_error_storage">系統無法儲存字型。請確認有足夠儲存空間後再試。</string>
+    <string name="font_error_unreadable">無法讀取字型檔案。字型必須是大小不超過 %1$d MB 的 .ttf 或 .otf 檔案。</string>
+    <string name="font_install_failed">無法安裝字型（錯誤 %1$d）</string>
+    <string name="font_apply_systemui_message">應用程式會立即切換為 %1$s。狀態列、鎖定畫面與快速設定會在 SystemUI 重新啟動後切換。</string>
+    <string name="font_apply_reboot_message">這會移除您的自訂字型並切換為 %1$s。需要重新啟動，所有應用程式才會使用新字型。</string>
+    <string name="font_apply_restart_now">套用並重新啟動 SystemUI</string>
+    <string name="font_apply_restart_later">套用，稍後重新啟動</string>
+    <string name="font_apply_reboot_now">套用並重新啟動裝置</string>
+    <string name="font_apply_reboot_later">套用，稍後重新啟動裝置</string>
+    <string name="font_pending_systemui_title">重新啟動 SystemUI 以完成</string>
+    <string name="font_pending_reboot_title">重新啟動裝置以完成</string>
+    <string name="font_pending_systemui_body">應用程式已使用 %1$s。狀態列、鎖定畫面與快速設定會在 SystemUI 重新啟動後切換。</string>
+    <string name="font_pending_reboot_body">重新啟動後，%1$s 會套用到所有地方。</string>
+    <string name="font_pending_systemui_action">重新啟動 SystemUI</string>
+    <string name="font_summary_pending_systemui">%1$s ・ 待重新啟動 SystemUI</string>
+    <string name="font_summary_pending_reboot">%1$s ・ 待重新啟動</string>
+    <string name="font_replace">取代字型</string>
+    <string name="font_remove">移除字型</string>
+    <string name="sound_preview_play">播放預覽</string>
+    <string name="sound_preview_stop">停止預覽</string>
     <string name="reboot_required_custom_font_title">自訂字型需要重新啟動</string>
     <string name="toast_failed_apply_font">套用字型失敗</string>
     <string name="toast_invalid_font_file">字型檔案無效</string>
+    <string name="add_emoji_font">新增 Emoji 字型</string>
+    <string name="emoji_preview_dialog_title">Emoji 預覽</string>
+    <string name="emoji_preview_coverage">此字型中最新的 Emoji（Unicode 15 與 16）：%1$d 個，共 %2$d 個</string>
+    <string name="toast_failed_apply_emoji">套用 Emoji 字型失敗</string>
+    <string name="toast_emoji_updater_disabled">此裝置已停用字型更新</string>
+    <string name="toast_invalid_emoji_file">Emoji 字型檔案無效</string>
+    <string name="toast_emoji_not_installed">請先新增自訂 Emoji 字型</string>
+    <string name="toast_emoji_busy">另一項 Emoji 變更仍在執行</string>
+    <string name="emoji_restart_title">重新啟動以套用 Emoji</string>
+    <string name="emoji_restart_message">這些 Emoji 會取代所有使用系統字型的應用程式中的系統 Emoji。立即重新啟動會重新啟動 SystemUI 並關閉所有執行中的應用程式，以便它們採用新的 Emoji。若選擇稍後重新啟動，每個應用程式會在下次啟動時切換。</string>
+    <string name="emoji_restart_now">立即重新啟動</string>
+    <string name="emoji_pending_title">重新啟動以套用 Emoji</string>
+    <string name="emoji_pending_body">%1$s 會在 SystemUI 與每個應用程式重新啟動後取代其系統 Emoji。立即重新啟動會關閉所有執行中的應用程式。</string>
+    <string name="emoji_apps_reset">重設第三方應用程式</string>
+    <string name="emoji_apps_reset_short">重設應用程式</string>
+    <string name="emoji_apps_confirm">這會將您的 Emoji 字型複製到應用程式資料中的所有 Emoji 字型，阻止 Facebook 與 Messenger 下載自己的字型，清除這些應用程式與 Gboard 的快取，並關閉 Google Play 服務的字型提供者。受影響的應用程式會被強制停止。在那些應用程式更新後 後請再執行一次。</string>
+    <string name="emoji_apps_reset_button">重置</string>
+    <string name="emoji_apps_restore">還原第三方應用程式</string>
+    <string name="emoji_apps_restore_short">還原應用程式</string>
+    <string name="emoji_apps_restore_confirm">如果 Gboard、Facebook 或 Messenger 等應用程式仍顯示已移除字型的 Emoji，這會刪除應用程式資料中的所有 Emoji 字型，讓每個應用程式重新擷取自己的字型。這會讓 Facebook 與 Messenger 重新下載自己的字型，清除這些應用程式與 Gboard 的快取，並重新開啟 Google Play 服務的字型提供者。受影響的應用程式會被強制停止。</string>
+    <string name="emoji_apps_restore_button">還原</string>
+    <string name="emoji_apps_restored">已複製 Emoji 字型的應用程式現在會重新擷取自己的字型。</string>
+    <plurals name="emoji_apps_done">
+        <item quantity="other">已取代應用程式資料中 %1$d 個 Emoji 字型。使用可下載 Emoji 的應用程式現在會回退到系統 Emoji。</item>
+    </plurals>
     <string name="custom_system_theme_title">主題</string>
     <string name="custom_system_theme_summary">使用主題與圖示包自訂系統外觀</string>
     <!-- About -->
@@ -1205,13 +1478,26 @@
     <string name="changelog_summary">查看 ROM 的變更內容</string>
     <string name="changelog_error_no_official">這個裝置或版本沒有官方更新日誌。請前往 %1$s 查看更多資訊。</string>
     <!-- Color picker -->
+    <string name="color_picker_reset">重設為預設值</string>
+    <string name="color_picker_apply">套用</string>
+    <string name="color_picker_clock_title">時鐘顏色</string>
+    <string name="color_picker_tab_preset">預設</string>
+    <string name="color_picker_tab_image">圖片</string>
+    <string name="color_picker_tab_custom">自訂</string>
+    <string name="color_picker_import_gallery">從相簿匯入</string>
+    <string name="color_picker_import_image">匯入圖片</string>
+    <string name="color_picker_selected_color">已選取的顏色</string>
+    <string name="color_picker_title_image">從圖片挑選顏色</string>
+    <string name="color_picker_title_wallpaper">從桌布挑選顏色</string>
+    <string name="color_picker_wallpaper_error">無法載入桌布</string>
+    <string name="color_picker_hint_image">輕觸圖片以挑選顏色</string>
+    <string name="color_picker_hint_wallpaper">輕觸桌布以挑選顏色</string>
     <string name="accent_color">強調色（預設）</string>
     <string name="notification_color">通知顏色</string>
     <string name="wallpaper_color">桌布顏色</string>
     <string name="rainbow_color">Rainbow</string>
     <string name="custom_color">自訂顏色</string>
     <string name="custom_color_summary">為部分時鐘樣式自訂色彩</string>
-    <!-- Custom seekbar -->
     <!-- SystemUI restart dialog -->
     <string name="systemui_restart_title">需要重新啟動系統介面</string>
     <string name="systemui_restart_message">需要重新啟動系統介面以套用更改，是否現在重新啟動？</string>
@@ -1224,10 +1510,13 @@
     <string name="action_enable">啟用</string>
     <string name="action_apply">套用</string>
     <string name="action_delete">刪除</string>
+    <string name="action_import">匯入</string>
+    <string name="action_export">匯出</string>
     <string name="action_yes">是</string>
     <string name="action_reset">重置</string>
     <string name="action_search_apps">搜尋應用程式</string>
     <string name="action_select_all">全選</string>
+    <string name="action_deselect_unnecessary">取消不必要的選取</string>
     <string name="action_reboot_now">立即重新啟動</string>
     <string name="action_add_installed">加入已安裝的應用程式</string>
     <string name="show_system_apps">顯示系統應用程式</string>
@@ -1258,6 +1547,15 @@
     <string name="hardware_keys_action_notifications_panel">切換通知面板</string>
     <string name="hardware_keys_action_expand_qs_panel">展開快速設定面板</string>
     <string name="hardware_keys_action_ringer_modes">切換鈴聲模式</string>
+    <string name="hardware_keys_action_power_menu">電源按鈕選單</string>
+    <string name="hardware_keys_action_contextual_search">畫圈搜尋</string>
+    <string name="hardware_keys_action_silence_call">靜音來電</string>
+    <string name="hardware_keys_action_launch_app">開啟應用程式</string>
+    <string name="launch_app_summary">開啟 <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="launch_app_shortcut_summary">開啟 <xliff:g id="app" example="Chrome">%1$s</xliff:g>：<xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">未選擇應用程式</string>
+    <string name="launch_app_not_installed">應用程式未安裝</string>
+    <string name="launch_app_shortcuts_a11y"><xliff:g id="app" example="Chrome">%1$s</xliff:g> 的捷徑</string>
     <!-- Gestures -->
     <string name="three_fingers_swipe_title">三指滑動</string>
     <string name="shake_gestures_enabled_title">搖晃手勢</string>
@@ -1278,6 +1576,12 @@
     <string name="charging_animation_title">充電動畫</string>
     <string name="charging_animation_summary">在鎖定畫面或 AOD 充電時顯示視覺效果</string>
     <string name="charging_animation_style_title">效果類型</string>
+    <string name="charging_plug_animation_category_title">插電動畫</string>
+    <string name="charging_plug_animation_title">插電動畫</string>
+    <string name="charging_preview_mode_lock">鎖定畫面</string>
+    <string name="charging_preview_mode_plug">插入</string>
+    <string name="charging_plug_default_hint">預設插電動畫會在鎖定畫面播放，此處不預覽</string>
+    <string name="charging_plug_preview_label">充電中</string>
     <string name="charging_ripple_opacity_title">漣漪不透明度</string>
     <string name="charging_ripple_opacity_summary">調整漣漪波紋的可見度</string>
     <string name="charging_glow_intensity_title">光暈強度</string>
@@ -1287,11 +1591,24 @@
     <string name="charging_appearance_category_title">外觀</string>
     <string name="charging_color_mode_title">色彩模式</string>
     <string name="charging_display_category_title">顯示選項</string>
+    <string name="charging_show_on_lockscreen_title">顯示於鎖定畫面</string>
     <string name="charging_show_on_lockscreen_summary">鎖定畫面可見時顯示動畫</string>
+    <string name="charging_show_on_aod_title">顯示於 Always-on Display</string>
     <string name="charging_show_on_aod_summary">在環境顯示模式中顯示動畫</string>
     <!-- Emoji style -->
     <string name="emoji_style_title">表情符號樣式</string>
     <string name="emoji_style_stock">預設</string>
+    <string name="emoji_custom_label">自訂：%1$s</string>
+    <string name="emoji_download_size">下載 ・ %1$s</string>
+    <string name="emoji_downloaded_size">已下載 ・ %1$s</string>
+    <string name="emoji_delete_download">刪除下載</string>
+    <string name="emoji_catalog_error">無法載入線上 Emoji 樣式。請檢查您的網路連線。</string>
+    <string name="emoji_catalog_retry">重試</string>
+    <string name="emoji_picker_footer">Emoji 樣式會從 Evolution X 的主題存放庫下載並保存在裝置上，因此您可以直接切換而無需重新下載。您也可以加入自己的 Emoji 字型（.ttf，最大 128 MB），例如來自 Emoji Magisk 模組（system/fonts/NotoColorEmoji.ttf）。字型缺少的 Emoji 仍會由系統 Emoji 提供。</string>
+    <string name="font_picker_footer">系統提供的字型樣式會列在最前面。若要使用自己的字型，請輕觸「新增字型」並選擇大小不超過 64 MB 的 .ttf 或 .otf 檔案，或從 Google 字型下載。自訂字型會用於所有使用標準 UI 字型的系統與應用程式文字，且需要重新啟動才能套用到所有地方。</string>
+    <string name="online_fonts_footer">字型來自 Google 字型，可免費使用。輕觸字型以下載並預覽，用標籤選擇其他樣式，再輕觸「套用」。僅會安裝所選樣式，且需要重新啟動才能套用到所有地方。</string>
+    <string name="emoji_error_download">無法下載 Emoji 字型。請檢查您的網路連線並再試一次。</string>
+    <string name="emoji_error_checksum">下載的 Emoji 字型與預期檔案不符。請稍後再試。</string>
     <string name="emoji_style_ios">iOS</string>
     <string name="emoji_style_samsung">Samsung</string>
     <string name="emoji_style_swiftui">SwiftUI</string>
@@ -1303,6 +1620,7 @@
     <string name="qs_show_volume_slider_title">滑桿模式</string>
     <string name="qs_show_volume_slider_hide">僅顯示亮度滑桿</string>
     <string name="qs_show_volume_slider_both">同時顯示亮度與音量滑桿</string>
+    <string name="qs_show_volume_slider_below">亮度滑桿下方顯示音量滑桿</string>
     <string name="qs_show_volume_slider_only">僅顯示音量滑桿</string>
     <string name="qs_show_ringer_mode_title">響鈴模式</string>
     <string name="qs_show_ringer_mode_summary">在音量滑桿旁顯示響鈴模式圖示</string>
@@ -1316,4 +1634,122 @@
     <string name="screenshot_clipboard_only_summary">將螢幕截圖複製至剪貼簿，而不儲存至儲存空間</string>
     <string name="hide_status_bar_in_screenshot_title">螢幕截圖中隱藏狀態列</string>
     <string name="hide_status_bar_in_screenshot_summary">從全螢幕截圖中裁切掉狀態列區域</string>
+    <!-- Wallpaper zoom -->
+    <string name="wallpaper_zoom_title">桌布縮放</string>
+    <string name="wallpaper_zoom_summary">關閉即顯示桌布而不額外縮放</string>
+    <!-- Hide screen capture status -->
+    <string name="hide_screen_capture_status_title">隱藏螢幕截圖狀態</string>
+    <string name="hide_screen_capture_status_summary">對應用程式隱藏螢幕擷取／錄影狀態，並允許擷取受保護的內容。實用但可能涉及隱私風險。</string>
+    <!-- Dynamic island -->
+    <string name="status_bar_dynamic_island_title">動態島</string>
+    <string name="status_bar_dynamic_island_summary">設定動態島並選擇可顯示的功能</string>
+    <string name="dynamic_island_footer_title">關於動態島</string>
+    <string name="dynamic_island_intro">開啟動態島，並選擇您想要顯示在中央晶片的功能。</string>
+    <string name="dynamic_island_features_title">功能</string>
+    <string name="dynamic_island_media_controls_title">媒體控制</string>
+    <string name="dynamic_island_media_controls_summary">在動態島顯示播放控制與專輯封面</string>
+    <string name="dynamic_island_screen_recording_title">螢幕錄影</string>
+    <string name="dynamic_island_screen_recording_summary">在動態島顯示錄影計時器與控制項</string>
+    <string name="dynamic_island_alarms_title">鬧鐘</string>
+    <string name="dynamic_island_alarms_summary">在動態島顯示您的下一個鬧鐘或進行中的鬧鐘通知</string>
+    <string name="dynamic_island_charging_title">充電中</string>
+    <string name="dynamic_island_charging_summary">充電器連線時，在動態島顯示電量，輕觸後顯示詳細充電資訊</string>
+    <string name="dynamic_island_bluetooth_title">藍牙裝置</string>
+    <string name="dynamic_island_bluetooth_summary">在動態島顯示已連線的藍牙裝置，輕觸後顯示其電量</string>
+    <string name="dynamic_island_hotspot_title">熱點</string>
+    <string name="dynamic_island_hotspot_summary">在動態島顯示連線到您熱點的裝置數量</string>
+    <string name="dynamic_island_vpn_title">VPN</string>
+    <string name="dynamic_island_vpn_summary">VPN 連線時顯示動態島</string>
+    <string name="dynamic_island_calls_title">通話</string>
+    <string name="dynamic_island_calls_summary">在動態島顯示來電與通話中</string>
+    <string name="dynamic_island_flashlight_title">手電筒</string>
+    <string name="dynamic_island_flashlight_summary">啟用時在動態島顯示手電筒狀態</string>
+    <string name="dynamic_island_stopwatch_title">碼表</string>
+    <string name="dynamic_island_stopwatch_summary">在動態島顯示碼表進度與控制項</string>
+    <string name="dynamic_island_live_updates_title">即時動態</string>
+    <string name="dynamic_island_live_updates_summary">在動態島顯示應用程式\u2019的即時動態，例如計時器、導航與外送進度</string>
+    <string name="dynamic_island_live_scores_title">即時比分</string>
+    <string name="dynamic_island_live_scores_summary">對於提供即時比分通知的應用程式，在動態島顯示運動賽事即時比分。</string>
+    <string name="dynamic_island_lyrics_title">顯示歌詞</string>
+    <string name="dynamic_island_lyrics_summary">在動態島的音樂卡片下方，以卡片顯示支援應用程式的歌詞</string>
+    <string name="dynamic_island_lockscreen_title">鎖定畫面</string>
+    <string name="dynamic_island_lockscreen_summary">在鎖定畫面顯示動態島</string>
+    <string name="dynamic_island_unlock_title">解除鎖定</string>
+    <string name="dynamic_island_unlock_summary">使用人臉或指紋解鎖時，在動態島顯示簡短動畫</string>
+    <string name="dynamic_island_notifications_title">通知</string>
+    <string name="dynamic_island_notifications_summary">在動態島顯示新通知</string>
+    <string name="dynamic_island_ringer_title">鈴聲模式</string>
+    <string name="dynamic_island_ringer_summary">在音效、震動與靜音之間切換時顯示動態島</string>
+    <string name="dynamic_island_clipboard_title">剪貼簿</string>
+    <string name="dynamic_island_clipboard_summary">有內容複製到剪貼簿時顯示動態島</string>
+    <string name="dynamic_island_timer_title">計時器</string>
+    <string name="dynamic_island_timer_summary">在動態島顯示計時器倒數</string>
+    <string name="dynamic_island_audio_recording_title">錄音</string>
+    <string name="dynamic_island_audio_recording_summary">應用程式錄音時顯示動態島</string>
+    <string name="dynamic_island_now_playing_title">現在播放</string>
+    <string name="dynamic_island_now_playing_summary">「現在播放」辨識出歌曲時顯示動態島</string>
+    <string name="dynamic_island_recent_apps_title">最近使用的應用程式</string>
+    <string name="dynamic_island_recent_apps_summary">在最近使用的應用程式之間切換時顯示動態島</string>
+    <string name="dynamic_island_customization_title">動態島自訂</string>
+    <string name="dynamic_island_width_scale_title">寬度比例</string>
+    <string name="dynamic_island_height_scale_title">高度比例</string>
+    <string name="dynamic_island_offset_x_title">水平偏移</string>
+    <string name="dynamic_island_offset_y_title">垂直偏移</string>
+    <string name="dynamic_island_landscape_top_title">橫向時保持在頂端</string>
+    <string name="dynamic_island_landscape_top_summary">橫向時在螢幕頂端顯示動態島，而非側邊相機旁</string>
+    <string name="dynamic_island_coloros_style_title">ColorOS 樣式</string>
+    <string name="dynamic_island_coloros_style_summary">讓動態島從相機孔長出，並使用 ColorOS 樣式卡片</string>
+    <string name="dynamic_island_status_glow_title">狀態光暈</string>
+    <string name="dynamic_island_status_glow_summary">曲目或事件變更時，沿動態島掃過 ColorOS 風格的燈光</string>
+    <string name="dynamic_island_popup_color_mode_title">彈出式背景</string>
+    <string name="dynamic_island_popup_color_mode_summary">選擇展開彈出式視窗的外觀：預設、桌布模糊或純黑</string>
+    <string name="dynamic_island_popup_color_mode_entry_default">預設值</string>
+    <string name="dynamic_island_popup_color_mode_entry_blur">模糊</string>
+    <string name="dynamic_island_popup_color_mode_entry_solid_black">純黑</string>
+    <!-- Shade style -->
+    <string name="shade_color_style_title">抽屜樣式</string>
+    <string name="shade_color_style_summary">選擇通知抽屜與鎖定畫面解鎖介面的外觀</string>
+    <string name="shade_color_style_summary_coloros">選擇 ColorOS 快速設定樣式時一律使用透明</string>
+    <string name="shade_color_style_aosp">Android 原廠色彩</string>
+    <string name="shade_color_style_glass">通透、霧面面板，可透出桌布</string>
+    <string name="shade_color_style_tinted">以您的強調色著色的面板，可選擇是否模糊</string>
+    <!-- Device RKP (Duck) keybox generation in TrickyStore -->
+    <string name="ts_rkp_title">裝置 RKP · Duck</string>
+    <string name="ts_rkp_enabled">使用裝置 RKP</string>
+    <string name="ts_rkp_enabled_summary">自動產生 keybox 並在到期前更新。匯入 keybox 會關閉此功能。</string>
+    <string name="ts_rkp_provision">產生 keybox</string>
+    <string name="ts_rkp_provision_summary">立即要求替換，或重試已暫停的自動佈建。需要相容的 Qualcomm 韌體。</string>
+    <string name="ts_rkp_status">佈建狀態</string>
+    <string name="ts_rkp_owner_only">從裝置所有者的設定檔管理裝置 RKP</string>
+    <string name="ts_rkp_unavailable">裝置 RKP 無法使用</string>
+    <string name="ts_rkp_imported">安裝匯入的 keybox 時已停用</string>
+    <string name="ts_rkp_disabled">已關閉。啟用裝置 RKP 即可自動產生並更新 keybox。</string>
+    <string name="ts_rkp_idle">已排定自動產生</string>
+    <string name="ts_rkp_fetching">正在取得佈建挑戰…</string>
+    <string name="ts_rkp_hardware">正在等待裝置的佈建服務…</string>
+    <string name="ts_rkp_signing">正在向 Google 要求憑證…</string>
+    <string name="ts_rkp_validating">正在驗證並儲存 keybox…</string>
+    <string name="ts_rkp_ready">產生的 keybox 已生效。將於 %1$s 到期。自動更新已排定於 %2$s。</string>
+    <string name="ts_rkp_active_subtitle">裝置 RKP keybox 已生效</string>
+    <string name="ts_rkp_fetch_disabled">裝置 RKP 開啟時已停用。請關閉以使用線上 keybox。</string>
+    <string name="ts_rkp_expired">產生的 keybox 已過期。有網路連線時將自動替換。</string>
+    <string name="ts_rkp_hal_rejected">韌體拒絕要求（代碼 %1$d）。沒有相容的佈建方式成功。</string>
+    <string name="ts_rkp_http_error">佈建伺服器拒絕要求（HTTP %1$d）</string>
+    <string name="ts_rkp_unsupported">此裝置未提供相容的佈建介面</string>
+    <string name="ts_rkp_network_error">無法連線至佈建伺服器。請檢查您的網路連線。</string>
+    <string name="ts_rkp_submission_unknown">伺服器回應遺失。要求可能已處理；未自動重試。</string>
+    <string name="ts_rkp_invalid_chain">Keybox 憑證驗證失敗。已保留原有 keybox。</string>
+    <string name="ts_rkp_timeout">佈建逾時。若裝置服務仍在忙碌，請重新啟動裝置後再試。</string>
+    <string name="ts_rkp_canceled">因 keybox 設定變更而已取消要求</string>
+    <string name="ts_rkp_save_failed">無法儲存產生的 keybox</string>
+    <string name="ts_rkp_action_failed">無法完成 keybox 操作</string>
+    <string name="ts_rkp_waiting_network">正在等待網路連線以產生或更新 keybox</string>
+    <string name="ts_rkp_auto_paused">%1$s 自動佈建已暫停。請使用「產生 keybox」重試。</string>
+    <string name="ts_rkp_auto_retry">%1$s 下次自動嘗試：%2$s。</string>
+    <string name="ts_rkp_native_unavailable">原生佈建輔助程式無法使用或與此韌體不相容</string>
+    <string name="ts_rkp_native_transport">原生佈建服務意外停止。自動佈建已暫停。</string>
+    <string name="ts_rkp_invalid_response">裝置回傳無效的佈建回應。已保留原有 keybox。</string>
+    <!-- Lockscreen lock icon -->
+    <string name="lockscreen_hide_lock_icon_title">隱藏鎖定圖示</string>
+    <string name="lockscreen_hide_lock_icon_summary">隱藏鎖定畫面上的鎖定與解鎖圖示，但保持指紋圖示可見</string>
 </resources>
