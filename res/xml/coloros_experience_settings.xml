@@ -32,6 +32,13 @@
             android:summary="@string/coloros_experience_shade_summary"
             android:persistent="false" />
 
+        <!-- Volume panel -->
+        <org.evolution.settings.preferences.SecureSettingSwitchPreference
+            android:key="cos_volume"
+            android:title="@string/coloros_experience_volume_title"
+            android:summary="@string/coloros_experience_volume_summary"
+            android:defaultValue="false" />
+
     </PreferenceCategory>
 
 </PreferenceScreen>
