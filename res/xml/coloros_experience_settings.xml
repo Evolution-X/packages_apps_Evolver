@@ -25,6 +25,13 @@
             android:summary="@string/coloros_experience_media_summary"
             android:defaultValue="true" />
 
+        <!-- Shade -->
+        <androidx.preference.SwitchPreferenceCompat
+            android:key="cos_shade"
+            android:title="@string/coloros_experience_shade_title"
+            android:summary="@string/coloros_experience_shade_summary"
+            android:persistent="false" />
+
     </PreferenceCategory>
 
 </PreferenceScreen>
