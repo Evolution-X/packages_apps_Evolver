@@ -45,10 +45,11 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
     private static final int PANEL_STYLE_REMIX = 4;
     private static final int PANEL_STYLE_MYUI = 5;
     private static final int PANEL_STYLE_HARMONY = 6;
+    private static final int PANEL_STYLE_ONEUI = 7;
 
     private ListPreference mQsPanelStyle;
     private QsStylePreviewView mQsStylePreview;
-    private final QsStylePreviewView[] mQsStyleThumbs = new QsStylePreviewView[7];
+    private final QsStylePreviewView[] mQsStyleThumbs = new QsStylePreviewView[8];
     private Preference mQsColorOSMediaArtFill;
     private Preference mQsNothingColorStyle;
     private Preference mQsRemixStyle;
@@ -150,12 +151,13 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
             R.id.qs_style_thumb_card, R.id.qs_style_thumb_classic,
             R.id.qs_style_thumb_coloros, R.id.qs_style_thumb_nothingos,
             R.id.qs_style_thumb_remix, R.id.qs_style_thumb_myui, R.id.qs_style_thumb_harmony,
+            R.id.qs_style_thumb_oneui,
         };
         final int[] titleIds = {
             R.id.qs_style_thumb_card_title, R.id.qs_style_thumb_classic_title,
             R.id.qs_style_thumb_coloros_title, R.id.qs_style_thumb_nothingos_title,
             R.id.qs_style_thumb_remix_title, R.id.qs_style_thumb_myui_title,
-            R.id.qs_style_thumb_harmony_title,
+            R.id.qs_style_thumb_harmony_title, R.id.qs_style_thumb_oneui_title,
         };
         for (int i = 0; i < mQsStyleThumbs.length; i++) {
             final int style = i;
@@ -223,10 +225,10 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         final boolean isNothingOS = panelStyle == PANEL_STYLE_NOTHINGOS;
         final boolean isRemix = panelStyle == PANEL_STYLE_REMIX;
         final boolean isMyUi = panelStyle == PANEL_STYLE_MYUI
-                || panelStyle == PANEL_STYLE_HARMONY;
+                || panelStyle == PANEL_STYLE_HARMONY || panelStyle == PANEL_STYLE_ONEUI;
 
-        // ColorOS pins the tile shapes, but still lets the labels be hidden. MyUI and Harmony pin
-        // their own tiles and labels.
+        // ColorOS pins the tile shapes, but still lets the labels be hidden. MyUI, Harmony and One UI
+        // pin their own tiles and labels.
         // NothingOS pins both the shapes and the labels.
         if (mQsTileShape != null) {
             mQsTileShape.setVisible(!isClassic && !isColorOS && !isNothingOS && !isRemix
