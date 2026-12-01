@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.themes.LiquidGlassPreviewView
+                android:id="@+id/liquid_glass_thumb_ios"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/liquid_glass_thumb_ios_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/liquid_glass_style_ios" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.themes.LiquidGlassPreviewView
+                android:id="@+id/liquid_glass_thumb_coloros"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/liquid_glass_thumb_coloros_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/liquid_glass_style_coloros" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
