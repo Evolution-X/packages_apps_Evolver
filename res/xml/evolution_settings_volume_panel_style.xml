@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/volume_panel_style_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="volume_panel_style_thumbs"
+        android:layout="@layout/volume_panel_style_thumbs"
+        android:selectable="false"
+        settings:searchable="false" />
+
+    <!-- The value is worked out from volume_panel_style and cos_volume, see the fragment. -->
+    <androidx.preference.ListPreference
+        android:key="volume_panel_style"
+        android:title="@string/volume_panel_style_title"
+        android:entries="@array/volume_panel_style_entries"
+        android:entryValues="@array/volume_panel_style_values"
+        android:persistent="false"
+        android:defaultValue="0"
+        app:useSimpleSummaryProvider="true" />
+
+</PreferenceScreen>
