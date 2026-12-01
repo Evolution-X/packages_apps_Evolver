@@ -115,7 +115,7 @@ class ClockPickerFragment : Fragment() {
                             Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE,
                             0,
                             UserHandle.USER_CURRENT
-                        )
+                        ).takeIf { ClockUtils.indexOfClock(it) >= 0 } ?: 0
                     }
                     ClockPickerScreen(
                         initialClock = initialClock,
@@ -167,8 +167,7 @@ fun ClockPickerScreen(
     onApply: (Int) -> Unit
 ) {
     var selectedClock by rememberSaveable { mutableStateOf(initialClock) }
-    val clockNames = remember { ClockUtils.getClockNames() }
-    val clockLayouts = remember { ClockUtils.CLOCK_LAYOUTS }
+    val clocks = remember { ClockUtils.CLOCKS }
     val context = LocalContext.current
     val hostView = LocalView.current
 
@@ -212,15 +211,16 @@ fun ClockPickerScreen(
                 .scrollbar(gridState.scrollIndicatorState, Orientation.Vertical)
         ) {
             items(
-                count = clockLayouts.size,
-                key = { it }
+                count = clocks.size,
+                key = { clocks[it].id }
             ) { index ->
+                val clock = clocks[index]
                 ClockItem(
-                    name = clockNames[index],
-                    layoutRes = clockLayouts[index],
-                    isSelected = index == selectedClock,
+                    name = clock.name,
+                    layoutRes = clock.layout,
+                    isSelected = clock.id == selectedClock,
                     wallpaper = wallpaperBitmap,
-                    onClick = { selectedClock = index }
+                    onClick = { selectedClock = clock.id }
                 )
             }
         }
