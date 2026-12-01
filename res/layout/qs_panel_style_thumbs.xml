@@ -83,4 +83,26 @@
                 android:text="@string/qs_panel_style_remix" />
         </LinearLayout>
     </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:weightSum="5">
+
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.quicksettings.QsStylePreviewView
+                android:id="@+id/qs_style_thumb_myui"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/qs_style_thumb_myui_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/qs_panel_style_myui" />
+        </LinearLayout>
+    </LinearLayout>
 </LinearLayout>
