@@ -87,7 +87,7 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
 
     private Handler mHandler = new Handler();
 
-    private static final int[] CLOCK_LAYOUTS = ClockUtils.INSTANCE.getCLOCK_LAYOUTS();
+    private static final List<ClockUtils.ClockDef> CLOCKS = ClockUtils.INSTANCE.getCLOCKS();
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -246,9 +246,9 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
         viewPager.setClipChildren(true);
         viewPager.setClipToPadding(true);
 
-        mClockPosition = Settings.Secure.getIntForUser(
-                getContext().getContentResolver(), Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT);
-        if (mClockPosition < 0 || mClockPosition >= CLOCK_LAYOUTS.length) {
+        mClockPosition = ClockUtils.indexOfClock(Settings.Secure.getIntForUser(
+                getContext().getContentResolver(), Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT));
+        if (mClockPosition < 0) {
             mClockPosition = 0;
             Settings.Secure.putIntForUser(
                     getContext().getContentResolver(), Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT);
@@ -261,11 +261,12 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
             Context ctx = getContext();
             int currentClock = Settings.Secure.getIntForUser(
                     ctx.getContentResolver(), Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT);
-            if (mClockPosition != currentClock) {
-                ClockUtils.applyClockStyle(ctx, mClockPosition);
+            int clockId = CLOCKS.get(mClockPosition).getId();
+            if (clockId != currentClock) {
+                ClockUtils.applyClockStyle(ctx, clockId);
             }
             mAppliedClock = mClockPosition;
-            ClockUtils.showClockAppliedToast(ctx, mClockPosition);
+            ClockUtils.showClockAppliedToast(ctx, clockId);
         });
 
         View browseButton = clockPreviewPref.findViewById(R.id.browse_clocks_button);
@@ -312,9 +313,9 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
 
     private void syncWithAppliedClock() {
         if (viewPager == null) return;
-        int applied = Settings.Secure.getIntForUser(getContext().getContentResolver(),
-                Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT);
-        if (applied == mAppliedClock || applied < 0 || applied >= CLOCK_LAYOUTS.length) return;
+        int applied = ClockUtils.indexOfClock(Settings.Secure.getIntForUser(getContext().getContentResolver(),
+                Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_STYLE, 0, UserHandle.USER_CURRENT));
+        if (applied == mAppliedClock || applied < 0) return;
 
         mAppliedClock = applied;
         mClockPosition = applied;
@@ -324,9 +325,8 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
     }
 
     private void updateClockName(int position) {
-        String[] clockNames = ClockUtils.INSTANCE.getClockNames();
-        if (clockNameTextView != null && position >= 0 && position < clockNames.length) {
-            clockNameTextView.setText(clockNames[position]);
+        if (clockNameTextView != null && position >= 0 && position < CLOCKS.size()) {
+            clockNameTextView.setText(CLOCKS.get(position).getName());
         }
     }
 
@@ -356,7 +356,7 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
         @Override
         public Object instantiateItem(@NonNull ViewGroup container, int position) {
             LayoutInflater inflater = LayoutInflater.from(getActivity());
-            View layout = inflater.inflate(CLOCK_LAYOUTS[position], container, false);
+            View layout = inflater.inflate(CLOCKS.get(position).getLayout(), container, false);
             container.addView(layout);
             return layout;
         }
@@ -368,7 +368,7 @@ public class CustomClockPreview extends SettingsPreferenceFragment implements Pr
 
         @Override
         public int getCount() {
-            return CLOCK_LAYOUTS.length;
+            return CLOCKS.size();
         }
 
         @Override
