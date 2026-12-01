@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/coloros_experience_title">
+
+    <PreferenceCategory
+        android:key="coloros_experience_category"
+        android:title="@string/coloros_experience_title">
+
+        <!-- All parts -->
+        <androidx.preference.SwitchPreferenceCompat
+            android:key="cos_experience"
+            android:title="@string/coloros_experience_all_title"
+            android:summary="@string/coloros_experience_all_summary"
+            android:persistent="false" />
+
+        <!-- Media lights -->
+        <org.evolution.settings.preferences.SecureSettingSwitchPreference
+            android:key="cos_media"
+            android:title="@string/coloros_experience_media_title"
+            android:summary="@string/coloros_experience_media_summary"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

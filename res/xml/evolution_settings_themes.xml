@@ -73,6 +73,13 @@
             android:summary="@string/liquid_glass_summary"
             android:fragment="org.evolution.settings.fragments.themes.LiquidGlassSettings" />
 
+        <!-- ColorOS experience -->
+        <Preference
+            android:key="coloros_experience_settings"
+            android:title="@string/coloros_experience_title"
+            android:summary="@string/coloros_experience_summary"
+            android:fragment="org.evolution.settings.fragments.themes.ColorOSExperienceSettings" />
+
     </PreferenceCategory>
 
     <PreferenceCategory
