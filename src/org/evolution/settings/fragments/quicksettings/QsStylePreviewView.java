@@ -45,6 +45,7 @@ public class QsStylePreviewView extends View {
     public static final int REMIX = 4;
     public static final int MYUI = 5;
     public static final int HARMONY = 6;
+    public static final int ONEUI = 7;
 
     // The Remix looks, the values of Settings.System.QS_REMIX_STYLE and QsStyle in SystemUI.
     // 7 belonged to RR's Catalyxx glass, which Liquid Glass replaces.
@@ -246,6 +247,7 @@ public class QsStylePreviewView extends View {
         mPaint.setStyle(Paint.Style.FILL);
         mPaint.setShader(null);
         final boolean wallpaper = mStyle == COLOROS || mStyle == MYUI || mStyle == HARMONY
+                || mStyle == ONEUI
                 || (mStyle == NOTHING && mNothingColors == NOTHING_COLORS_TRANSLUCENT);
         if (wallpaper) {
             mPaint.setShader(new LinearGradient(0, 0, w * .4f, h, 0xFF3B2440, 0xFF101527,
@@ -263,7 +265,8 @@ public class QsStylePreviewView extends View {
             mPaint.setColor(mNothingColors == NOTHING_COLORS_TRANSLUCENT
                     ? alpha(NOTHING_PANEL, .7f) : NOTHING_PANEL);
             canvas.drawRect(0, 0, w, h, mPaint);
-        } else if (mStyle == COLOROS || mStyle == MYUI || mStyle == HARMONY) {
+        } else if (mStyle == COLOROS || mStyle == MYUI || mStyle == HARMONY
+                || mStyle == ONEUI) {
             mPaint.setColor(0x33000000);
             canvas.drawRect(0, 0, w, h, mPaint);
         } else if (mStyle == REMIX && mRemixLook == LOOK_SOFT) {
@@ -287,6 +290,7 @@ public class QsStylePreviewView extends View {
                 return drawRemixSlider(canvas);
             case MYUI:
             case HARMONY:
+            case ONEUI:
                 // The sliders are part of the panel itself.
                 return 0;
             case COLOROS:
@@ -321,6 +325,9 @@ public class QsStylePreviewView extends View {
                 break;
             case HARMONY:
                 drawHarmony(canvas, top, bottom);
+                break;
+            case ONEUI:
+                drawOneUi(canvas, top, bottom);
                 break;
             case NOTHING:
                 drawNothing(canvas, top, bottom);
@@ -594,6 +601,72 @@ public class QsStylePreviewView extends View {
             fill(canvas, 0xCCFFFFFF, 4);
             mPaint.setColor(0x29FFFFFF);
             canvas.drawCircle(d(WIDTH / 2), d(y + 70), d(28), mPaint);
+        }
+    }
+
+    // One UI: the Wi-Fi and Bluetooth pills, a card of round toggles, the brightness and volume
+    // rows with a round button each, then the media pill.
+    private void drawOneUi(Canvas canvas, float top, float bottom) {
+        final float gap = 12;
+        final float half = (WIDTH - gap) / 2;
+        float y = top;
+
+        // The Wi-Fi and Bluetooth pills.
+        for (int i = 0; i < 2; i++) {
+            final float x = i * (half + gap);
+            mRect.set(d(x), d(y), d(x + half), d(y + 52));
+            fill(canvas, 0x26FFFFFF, 26);
+            outline(canvas, x, y, half, 52, 26, 0x40FFFFFF);
+            mPaint.setColor(ON[i] ? Color.WHITE : 0x2E000000);
+            canvas.drawCircle(d(x + 26), d(y + 26), d(20), mPaint);
+            icon(canvas, i, x + 26, y + 26, 20, ON[i] ? 0xFF1C1B1F : Color.WHITE);
+            label(canvas, mLabels[i], x + 54, y + 30, half - 62, 11.5f, true, Color.WHITE, false);
+        }
+        y += 52 + gap;
+
+        // The toggles card: two rows of four round toggles and the page dots.
+        final float cardHeight = 128;
+        mRect.set(d(0), d(y), d(WIDTH), d(y + cardHeight));
+        fill(canvas, 0x26FFFFFF, 26);
+        outline(canvas, 0, y, WIDTH, cardHeight, 26, 0x40FFFFFF);
+        final float slot = (WIDTH - 28) / 4;
+        for (int k = 0; k < 8; k++) {
+            final int i = WIDE + k;
+            final float cx = 14 + slot * (k % 4) + slot / 2;
+            final float cy = y + 34 + (k / 4) * 54;
+            mPaint.setColor(ON[i] ? Color.WHITE : 0x2E000000);
+            canvas.drawCircle(d(cx), d(cy), d(21), mPaint);
+            icon(canvas, i, cx, cy, 20, ON[i] ? 0xFF1C1B1F : Color.WHITE);
+        }
+        mRect.set(d(WIDTH / 2 - 14), d(y + cardHeight - 10), d(WIDTH / 2 + 2),
+                d(y + cardHeight - 6));
+        fill(canvas, 0x99FFFFFF, 2);
+        mRect.set(d(WIDTH / 2 + 8), d(y + cardHeight - 10), d(WIDTH / 2 + 14),
+                d(y + cardHeight - 6));
+        fill(canvas, 0x40FFFFFF, 2);
+        y += cardHeight + gap;
+
+        // The brightness and volume rows, each with a round button.
+        for (int k = 0; k < 2; k++) {
+            if (y + 44 > bottom) {
+                return;
+            }
+            pill(canvas, 0, y, WIDTH - 56, 44, 22, 0x2E000000, 0xFFFFFFFF);
+            sun(canvas, 24, y + 22, 0xFF1C1B1F);
+            mPaint.setColor(k == 0 ? 0x2E000000 : 0xFFFFFFFF);
+            canvas.drawCircle(d(WIDTH - 22), d(y + 22), d(22), mPaint);
+            y += 44 + gap;
+        }
+
+        // The media pill.
+        if (y + 52 <= bottom) {
+            mRect.set(d(0), d(y), d(WIDTH), d(y + 52));
+            fill(canvas, 0x26FFFFFF, 26);
+            outline(canvas, 0, y, WIDTH, 52, 26, 0x40FFFFFF);
+            mRect.set(d(52), d(y + 22), d(130), d(y + 30));
+            fill(canvas, 0xCCFFFFFF, 4);
+            mPaint.setColor(0xCCFFFFFF);
+            canvas.drawCircle(d(32), d(y + 26), d(7), mPaint);
         }
     }
 
