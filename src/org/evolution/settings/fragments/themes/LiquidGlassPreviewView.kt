@@ -42,6 +42,7 @@ class LiquidGlassPreviewView @JvmOverloads constructor(
     private val cardRadius = resources.getDimension(R.dimen.preview_card_corner_radius)
     private val primary = context.getColor(android.R.color.system_accent1_200)
     private val accent = context.getColor(android.R.color.system_accent1_500)
+    private val onPrimary = context.getColor(android.R.color.system_accent1_800)
     private val night = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
         Configuration.UI_MODE_NIGHT_YES
 
@@ -49,6 +50,7 @@ class LiquidGlassPreviewView @JvmOverloads constructor(
     private var style = STYLE_IOS
     private var refraction = 60
     private var dualTone = false
+    private var iosSliders = false
     private var mini = false
     private var scale = 1f
     private var originX = 0f
@@ -71,6 +73,8 @@ class LiquidGlassPreviewView @JvmOverloads constructor(
     fun setRefraction(percent: Int) = update { refraction = percent.coerceIn(0, 100) }
 
     fun setDualTone(on: Boolean) = update { dualTone = on }
+
+    fun setIosSliders(on: Boolean) = update { iosSliders = on }
 
     fun setMini(value: Boolean) {
         mini = value
@@ -156,26 +160,41 @@ class LiquidGlassPreviewView @JvmOverloads constructor(
             }
         }
 
-        // Brightness
-        glass(canvas, 8f, 142f, 184f, 22f, 11f)
-        fill(canvas, 8f, 142f, 118f, 22f, 11f, 0xF2FFFFFF.toInt())
+        // Sliders: the theme look keeps the Monet colors, the iOS one is a white fill with the
+        // icon in an accent color, yellow for the brightness and blue for the volume.
+        slider(canvas, 136f, .64f, 0xFFFFCC00.toInt())
+        slider(canvas, 160f, .42f, 0xFF32ADE6.toInt())
 
         // Dual tone tints the part under Quick Settings, where the notifications sit.
         if (glassOn && dualTone) {
             paint.shader = null
             paint.style = Paint.Style.FILL
             paint.color = 0x38000000
-            rect.set(d(0f), d(172f), d(200f), d(240f))
+            rect.set(d(0f), d(186f), d(200f), d(240f))
             canvas.drawRect(rect, paint)
         }
 
         // Notifications
         for (i in 0..1) {
-            val y = 176f + i * 32f
-            glass(canvas, 8f, y, 184f, 28f, 14f)
-            fill(canvas, 20f, y + 7f, 80f, 6f, 3f, 0xF2FFFFFF.toInt())
-            fill(canvas, 20f, y + 17f, 120f, 5f, 2.5f, 0x99FFFFFF.toInt())
+            val y = 190f + i * 26f
+            glass(canvas, 8f, y, 184f, 22f, 11f)
+            fill(canvas, 20f, y + 5f, 80f, 5f, 2.5f, 0xF2FFFFFF.toInt())
+            fill(canvas, 20f, y + 13f, 120f, 4f, 2f, 0x99FFFFFF.toInt())
         }
+    }
+
+    private fun slider(canvas: Canvas, y: Float, level: Float, accentIos: Int) {
+        glass(canvas, 8f, y, 184f, 20f, 10f)
+        val width = 184f * level
+        val fill = if (iosSliders && glassOn) 0xF2FFFFFF.toInt() else primary
+        fill(canvas, 8f, y, width, 20f, 10f, fill)
+        // The icon sits at the start of the fill.
+        val icon = when {
+            !glassOn -> onPrimary
+            iosSliders -> accentIos
+            else -> onPrimary
+        }
+        fill(canvas, 15f, y + 6f, 8f, 8f, 4f, icon)
     }
 
     private fun fill(canvas: Canvas, x: Float, y: Float, w: Float, h: Float, r: Float, color: Int) {

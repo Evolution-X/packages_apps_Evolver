@@ -53,6 +53,11 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
             thumbs.forEach { it?.setRefraction(percent) }
             true
         }
+        findPreference<Preference>(KEY_SLIDER_STYLE)?.setOnPreferenceChangeListener { _, newValue ->
+            val ios = newValue.toString().toIntOrNull() == SLIDER_IOS
+            applyToPreviews { it.setIosSliders(ios) }
+            true
+        }
         findPreference<Preference>(KEY_DUAL_TONE)?.setOnPreferenceChangeListener { _, newValue ->
             applyToPreviews { it.setDualTone(newValue as Boolean) }
             true
@@ -99,6 +104,7 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
             it.setGlassOn(readInt(KEY_ENABLED, 0) == 1)
             it.setRefraction(readInt(KEY_REFRACTION, DEFAULT_REFRACTION))
             it.setDualTone(readInt(KEY_DUAL_TONE, 0) == 1)
+            it.setIosSliders(readInt(KEY_SLIDER_STYLE, 0) == SLIDER_IOS)
             change(it)
         }
         val style = readStyle()
@@ -128,6 +134,8 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
         const val KEY_STYLE = "liquid_glass_style"
         const val KEY_REFRACTION = "liquid_glass_refraction"
         const val KEY_DUAL_TONE = "liquid_glass_dual_tone"
+        const val KEY_SLIDER_STYLE = "liquid_glass_slider_style"
+        const val SLIDER_IOS = 1
         const val KEY_THUMBS = "liquid_glass_style_thumbs"
         const val STYLE_IOS = 0
         const val DEFAULT_REFRACTION = 60
