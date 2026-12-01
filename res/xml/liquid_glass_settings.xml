@@ -48,6 +48,17 @@
             android:dependency="liquid_glass"
             android:defaultValue="60" />
 
+        <!-- Slider colors, for the stock Quick Settings style -->
+        <org.evolution.settings.preferences.SecureSettingListPreference
+            android:key="liquid_glass_slider_style"
+            android:title="@string/liquid_glass_slider_style_title"
+            android:summary="%s"
+            android:dialogTitle="@string/liquid_glass_slider_style_title"
+            android:entries="@array/liquid_glass_slider_style_entries"
+            android:entryValues="@array/liquid_glass_slider_style_values"
+            android:dependency="liquid_glass"
+            android:defaultValue="0" />
+
     </PreferenceCategory>
 
     <PreferenceCategory
