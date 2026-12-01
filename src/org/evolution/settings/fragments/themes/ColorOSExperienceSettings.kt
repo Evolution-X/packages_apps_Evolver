@@ -85,6 +85,7 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
 
         val PARTS = listOf(
             Part("cos_media", defaultOn = true),
+            Part("cos_volume"),
             // On until it is set when the ColorOS glass style or the ColorOS QS panel is picked.
             Part("cos_shade", computedDefault = { context ->
                 Settings.Secure.getIntForUser(context.contentResolver, KEY_LIQUID_GLASS_STYLE, 0,
