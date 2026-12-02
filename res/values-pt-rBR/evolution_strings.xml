@@ -565,6 +565,8 @@
     <string name="dynamic_bar_haptics_summary">Vibrar sutilmente ao tocar no chip</string>
     <string name="dynamic_bar_chip_morph">Animação de transformação</string>
     <string name="dynamic_bar_chip_morph_summary">Expandir o chip até o painel e encolhê-lo de volta ao fechar</string>
+    <string name="dynamic_bar_center_island">Modo Dynamic Island</string>
+    <string name="dynamic_bar_center_island_summary">Posicionar o chip em volta da câmera frontal como uma pílula preta, com conteúdo ao vivo em cada lado</string>
     <string name="dynamic_bar_card_style">Estilo do cartão</string>
     <string name="dynamic_bar_card_style_frosted">Vidro fosco</string>
     <string name="dynamic_bar_card_style_shade">Igual ao painel de notificações</string>
@@ -579,6 +581,25 @@
     <string name="dynamic_bar_event_call_summary">Chamadas recebidas e ativas</string>
     <string name="dynamic_bar_event_media">Reprodução de mídia</string>
     <string name="dynamic_bar_event_media_summary">Música em reprodução e controles de áudio</string>
+    <string name="dynamic_bar_event_lyrics">Letras</string>
+    <string name="dynamic_bar_event_lyrics_summary">Letras sincronizadas no cartão de mídia expandido</string>
+    <string name="dynamic_bar_lyrics_title">Letras</string>
+    <string name="dynamic_bar_lyrics_settings_summary">Idioma, tela e servidores de letras</string>
+    <string name="dynamic_bar_lyrics_language">Idioma da letra</string>
+    <string name="dynamic_bar_lyrics_language_original">Original</string>
+    <string name="dynamic_bar_lyrics_language_romanized">Romanizada</string>
+    <string name="dynamic_bar_lyrics_language_translated">Traduzir</string>
+    <string name="dynamic_bar_lyrics_translate_to">Traduzir para</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">Idioma do sistema (%1$s)</string>
+    <string name="dynamic_bar_lyrics_device_languages">Idiomas no dispositivo</string>
+    <string name="dynamic_bar_lyrics_device_languages_summary">Baixar os idiomas das suas músicas para traduzi-las sem enviar as letras a lugar nenhum</string>
+    <string name="dynamic_bar_lyrics_online_translation">Traduzir on-line</string>
+    <string name="dynamic_bar_lyrics_online_translation_summary">Quando nenhum tradutor no dispositivo estiver instalado, enviar as letras ao Google Tradutor</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on">Manter a tela ativa</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on_summary">Enquanto o cartão expandido mostra a letra de uma música em reprodução</string>
+    <string name="dynamic_bar_lyrics_sources">Servidores de letras personalizados</string>
+    <string name="dynamic_bar_lyrics_sources_message">Consultados antes do lrclib.net, em ordem. Informe endereços https separados por ponto e vírgula: um endereço base que responda a /v1/lyrics e /v2/lyrics, ou um endereço terminado em /lyrics. Cada servidor recebe o título, o artista, a duração e o app de cada música.</string>
+    <string name="dynamic_bar_lyrics_sources_none">Nenhum, somente lrclib.net</string>
     <string name="dynamic_bar_event_notification">Notificações</string>
     <string name="dynamic_bar_event_notification_summary">Alertas de notificações recebidas</string>
     <string name="dynamic_bar_compact_notifications">Notificações compactas</string>
@@ -1329,6 +1350,9 @@
     <string name="liquid_glass_style_coloros">ColorOS</string>
     <string name="liquid_glass_refraction_title">Refração</string>
     <string name="liquid_glass_refraction_summary">Quanto a borda do vidro distorce o que está logo atrás dela</string>
+    <string name="liquid_glass_slider_style_title">Cores dos controles deslizantes</string>
+    <string name="liquid_glass_slider_style_theme">Tema</string>
+    <string name="liquid_glass_slider_style_ios">iOS</string>
     <string name="liquid_glass_shade_category">Sombreado</string>
     <string name="liquid_glass_dual_tone_title">Sombreado em dois tons</string>
     <string name="liquid_glass_dual_tone_summary">Uma leve tonalidade atrás das notificações, para que se destaquem das Configurações rápidas</string>
@@ -1340,6 +1364,27 @@
     <string name="liquid_glass_tab_bar_mode_off">Desativado</string>
     <string name="liquid_glass_tab_bar_mode_glass">Vidro</string>
     <string name="liquid_glass_tab_bar_mode_float">Flutuante</string>
+    <!-- ColorOS experience -->
+    <string name="coloros_experience_title">Experiência ColorOS</string>
+    <string name="coloros_experience_summary">Luzes e movimento no estilo ColorOS</string>
+    <string name="coloros_experience_all_title">Usar todos os recursos do ColorOS</string>
+    <string name="coloros_experience_all_summary">Ativar ou desativar de uma só vez todas as partes abaixo</string>
+    <string name="coloros_experience_media_title">Luzes de mídia</string>
+    <string name="coloros_experience_media_summary">Halo, luz do cartão de mídia e luz da barra de progresso na ilha</string>
+    <string name="coloros_experience_shade_title">Painel</string>
+    <string name="coloros_experience_shade_summary">Painel de vidro e cartões de notificação no estilo ColorOS</string>
+    <string name="coloros_experience_volume_title">Painel de volume</string>
+    <string name="coloros_experience_volume_summary">Controles deslizantes de volume de vidro no estilo ColorOS</string>
+    <string name="coloros_experience_lockscreen_glass_title">Vidro na tela de bloqueio</string>
+    <string name="coloros_experience_lockscreen_glass_summary">Ícone de cadeado e atalhos de vidro no estilo ColorOS</string>
+    <!-- Volume panel style -->
+    <string name="volume_panel_style_title">Estilo do painel de volume</string>
+    <string name="volume_panel_style_summary">Aparência do painel de volume</string>
+    <string name="volume_panel_style_stock">Padrão</string>
+    <string name="volume_panel_style_expandable">Expansível</string>
+    <string name="volume_panel_style_oneui">One UI</string>
+    <string name="volume_panel_style_myui">MyUI</string>
+    <string name="volume_panel_style_coloros">ColorOS</string>
     <!-- Fonts -->
     <string name="font_styles_title">Estilos de fonte</string>
     <string name="font_styles_summary">Alterar o estilo da fonte do sistema</string>
@@ -1526,6 +1571,15 @@
     <string name="hardware_keys_action_notifications_panel">Alternar painel de notificações</string>
     <string name="hardware_keys_action_expand_qs_panel">Expandir Configurações rápidas</string>
     <string name="hardware_keys_action_ringer_modes">Alterar modo de toque</string>
+    <string name="hardware_keys_action_power_menu">Menu liga/desliga</string>
+    <string name="hardware_keys_action_contextual_search">Circule para pesquisar</string>
+    <string name="hardware_keys_action_silence_call">Silenciar chamada recebida</string>
+    <string name="hardware_keys_action_launch_app">Abrir app</string>
+    <string name="launch_app_summary">Abrir <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="launch_app_shortcut_summary">Abrir <xliff:g id="app" example="Chrome">%1$s</xliff:g>: <xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">Nenhum app selecionado</string>
+    <string name="launch_app_not_installed">App não instalado</string>
+    <string name="launch_app_shortcuts_a11y">Atalhos de <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
     <!-- Gestures -->
     <string name="three_fingers_swipe_title">Deslizar com três dedos</string>
     <string name="shake_gestures_enabled_title">Gestos de agitar</string>
@@ -1642,6 +1696,24 @@
     <string name="dynamic_island_live_scores_summary">Mostrar placares esportivos ao vivo na ilha para apps que enviam notificações de placar ao vivo.</string>
     <string name="dynamic_island_lyrics_title">Mostrar letra da música</string>
     <string name="dynamic_island_lyrics_summary">Mostrar letras de músicas de apps compatíveis em um cartão abaixo do cartão de música na ilha</string>
+    <string name="dynamic_island_lockscreen_title">Tela de bloqueio</string>
+    <string name="dynamic_island_lockscreen_summary">Mostrar a ilha na tela de bloqueio</string>
+    <string name="dynamic_island_unlock_title">Desbloquear</string>
+    <string name="dynamic_island_unlock_summary">Mostrar uma animação curta na ilha quando o dispositivo for desbloqueado com o rosto ou a impressão digital</string>
+    <string name="dynamic_island_notifications_title">Notificações</string>
+    <string name="dynamic_island_notifications_summary">Mostrar novas notificações na ilha</string>
+    <string name="dynamic_island_ringer_title">Modo de toque</string>
+    <string name="dynamic_island_ringer_summary">Mostrar a ilha ao alternar entre som, vibração e silencioso</string>
+    <string name="dynamic_island_clipboard_title">Área de transferência</string>
+    <string name="dynamic_island_clipboard_summary">Mostrar a ilha quando algo for copiado para a área de transferência</string>
+    <string name="dynamic_island_timer_title">Temporizador</string>
+    <string name="dynamic_island_timer_summary">Mostrar a contagem regressiva do temporizador na ilha</string>
+    <string name="dynamic_island_audio_recording_title">Gravação de áudio</string>
+    <string name="dynamic_island_audio_recording_summary">Mostrar a ilha enquanto um app grava áudio</string>
+    <string name="dynamic_island_now_playing_title">Tocando agora</string>
+    <string name="dynamic_island_now_playing_summary">Mostrar a ilha quando uma música for reconhecida pelo Tocando agora</string>
+    <string name="dynamic_island_recent_apps_title">Apps recentes</string>
+    <string name="dynamic_island_recent_apps_summary">Mostrar a ilha ao alternar entre apps recentes</string>
     <string name="dynamic_island_customization_title">Personalização da Dynamic Island</string>
     <string name="dynamic_island_width_scale_title">Escala da largura</string>
     <string name="dynamic_island_height_scale_title">Escala da altura</string>
@@ -1649,8 +1721,8 @@
     <string name="dynamic_island_offset_y_title">Deslocamento vertical</string>
     <string name="dynamic_island_landscape_top_title">Manter no topo no modo paisagem</string>
     <string name="dynamic_island_landscape_top_summary">Mostrar a ilha na parte superior da tela no modo paisagem, em vez de ao lado da câmera, na lateral</string>
-    <string name="dynamic_island_coloros_style_title">Estilo ColorOS</string>
-    <string name="dynamic_island_coloros_style_summary">Expandir a ilha a partir do furo da câmera e usar cartões no estilo ColorOS</string>
+    <string name="dynamic_island_status_glow_title">Halo de status</string>
+    <string name="dynamic_island_status_glow_summary">Passar uma luz no estilo ColorOS ao redor da ilha quando a faixa ou o evento mudar</string>
     <string name="dynamic_island_popup_color_mode_title">Fundo do pop-up</string>
     <string name="dynamic_island_popup_color_mode_summary">Escolha a aparência dos pop-ups expandidos: padrão, papel de parede desfocado ou preto sólido</string>
     <string name="dynamic_island_popup_color_mode_entry_default">Padrão</string>

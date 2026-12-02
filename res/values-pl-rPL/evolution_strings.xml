@@ -158,7 +158,7 @@
     <string name="pulse_renderer">Styl wizualizatora</string>
     <string name="pulse_renderer_solid">Linie ciągłe</string>
     <string name="pulse_renderer_fading">Zanikające bloki</string>
-    <string name="pulse_renderer_neon_glow">Neonowy blask</string>
+    <string name="pulse_renderer_neon_glow">Neonowa poświata</string>
     <string name="pulse_renderer_retro_vu_meter">Miernik głośności w stylu retro</string>
     <string name="pulse_renderer_minimal_wave">Minimalna fala</string>
     <string name="pulse_renderer_sparkle">Iskierki</string>
@@ -589,7 +589,9 @@
     <string name="dynamic_bar_lyrics_language">Język tekstów piosenek</string>
     <string name="dynamic_bar_lyrics_language_original">Oryginalny</string>
     <string name="dynamic_bar_lyrics_language_romanized">Zapisany alfabetem łacińskim</string>
-    <string name="dynamic_bar_lyrics_language_english">Przetłumacz na angielski</string>
+    <string name="dynamic_bar_lyrics_language_translated">Przetłumacz</string>
+    <string name="dynamic_bar_lyrics_translate_to">Przetłumacz na</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">Język systemu (%1$s)</string>
     <string name="dynamic_bar_lyrics_device_languages">Języki obsługiwane przez urządzenie</string>
     <string name="dynamic_bar_lyrics_device_languages_summary">Pobierz języki, w których są twoje piosenki, aby tłumaczyć je bez wysyłania tekstów piosenek gdziekolwiek</string>
     <string name="dynamic_bar_lyrics_online_translation">Tłumacz przez internet</string>
@@ -657,7 +659,7 @@
     <string name="cutout_progress_cat_geometry">Geometria pierścienia</string>
     <string name="cutout_progress_cat_labels">Etykiety</string>
     <string name="cutout_progress_cat_badge">Znacznik liczby pobrań</string>
-    <string name="cutout_progress_cat_glow">Efekt blasku</string>
+    <string name="cutout_progress_cat_glow">Efekt poświaty</string>
     <string name="cutout_progress_cat_battery">Pierścień baterii</string>
     <string name="cutout_progress_cat_music">Pierścień muzyczny</string>
     <string name="cutout_progress_ring_color_title">Kolor pierścienia</string>
@@ -710,9 +712,9 @@
     <string name="cutout_progress_ring_color_mode_accent">Akcent</string>
     <string name="cutout_progress_ring_color_mode_rainbow">Tęcza</string>
     <string name="cutout_progress_ring_color_mode_custom">Niestandardowy</string>
-    <string name="cutout_progress_glow_enabled_title">Efekt blasku</string>
+    <string name="cutout_progress_glow_enabled_title">Efekt poświaty</string>
     <string name="cutout_progress_glow_enabled_summary">Dodaj aureolę wokół pierścienia postępu</string>
-    <string name="cutout_progress_glow_radius_title">Promień blasku</string>
+    <string name="cutout_progress_glow_radius_title">Promień poświaty</string>
     <string name="cutout_progress_battery_indicator_title">Pierścień wskaźnika baterii</string>
     <string name="cutout_progress_battery_indicator_summary">Pokaż poziom baterii jako pierścień dookoła wycięcia podczas ładowania lub po pełnym naładowaniu</string>
     <string name="cutout_progress_charging_ring_title">Pierścień ładowania</string>
@@ -745,6 +747,14 @@
     <string name="qs_brightness_slider_shape_title">Kształt suwaka jasności</string>
     <string name="media_waveform_seekbar_title">Pasek fali</string>
     <string name="media_waveform_seekbar_summary">Pokaż animowany efekt fali dla postępu odtwarzania multimediów</string>
+    <!-- Media seek bar style -->
+    <string name="media_seekbar_style_title">Styl paska przewijania multimediów</string>
+    <string name="media_seekbar_style_default">Domyślny</string>
+    <string name="media_seekbar_style_waveform">Fala</string>
+    <string name="media_seekbar_style_glowing">Poświata</string>
+    <string name="media_seekbar_style_gradient_wave">Gradientowa fala</string>
+    <string name="media_seekbar_style_cos">ColorOS</string>
+    <string name="media_seekbar_style_comet_trail">Ślad komety</string>
     <string name="floating_rotation_button_title">Pływający przycisk obracania</string>
     <string name="floating_rotation_button_summary">Pokaż pływający przycisk do obracania, gdy zmieni się orientacja urządzenia</string>
     <!-- Quick settings -->
@@ -756,6 +766,18 @@
     <string name="qs_panel_style_classic">Klasyczny</string>
     <string name="qs_remix_style_title">Styl remiksu</string>
     <string name="quick_settings_layout_category_title">Układ</string>
+    <!-- Shade blur -->
+    <string name="qs_shade_blur_title">Rozmycie cienia</string>
+    <string name="qs_shade_blur_summary">Rozmycie tła szybkich ustawień i powiadomień.\nPo wyłączeniu panele mają jednolite tło.\nPozostałe efekty rozmycia pozostają bez zmian</string>
+    <!-- Shade layout -->
+    <string name="shade_layout_title">Układ cienia</string>
+    <string name="shade_layout_combined">Połączony</string>
+    <string name="shade_layout_split">Podzielony</string>
+    <string name="shade_layout_combined_summary">Przesuń palcem w dół z dowolnego miejsca u góry ekranu, aby otworzyć jednocześnie szybkie ustawienia i powiadomienia.</string>
+    <string name="shade_layout_split_summary">Przesuń palcem w dół od prawego górnego rogu, aby przejść do szybkich ustawień, lub w dowolne inne miejsce u góry, aby wyświetlić powiadomienia.\nPrzesuń palcem w bok, aby przełączać się między nimi.</string>
+    <string name="shade_layout_split_area_title">Obszar przesuwania szybkich ustawień</string>
+    <string name="shade_layout_split_area_summary">Jaka część paska stanu, od prawej krawędzi, otwiera szybkie ustawienia</string>
+    <string name="shade_layout_quick_pulldown_unavailable">Niedostępne w układzie rozdzielonego cienia</string>
     <string name="quick_settings_tile_label_hide_title">Ukryj etykietę</string>
     <string name="quick_settings_tile_label_hide_summary">Pokaż tylko ikonę w kafelku</string>
     <string name="qs_coloros_media_art_fill_title">Wypełnij kartę multimedialną grafiką</string>
@@ -984,10 +1006,10 @@
     <string name="edge_light_animation_direction_title">Kierunek animacji</string>
     <string name="edge_light_direction_normal">Normalny</string>
     <string name="edge_light_direction_reversed">Odwrócenie</string>
-    <string name="edge_light_spread_title">Rozchodzenie się blasku</string>
-    <string name="edge_light_spread_summary">Jak daleko blask rozchodzi się do wewnątrz od krawędzi</string>
-    <string name="edge_light_intensity_title">Intensywność blasku</string>
-    <string name="edge_light_intensity_summary">Maksymalna jasność efektu blasku</string>
+    <string name="edge_light_spread_title">Rozchodząca się poświata</string>
+    <string name="edge_light_spread_summary">Jak daleko poświata rozchodzi się do wewnątrz od krawędzi</string>
+    <string name="edge_light_intensity_title">Intensywność poświaty</string>
+    <string name="edge_light_intensity_summary">Maksymalna jasność efektu poświaty</string>
     <!-- Power menu -->
     <string name="power_menu_interface_category">Interfejs</string>
     <string name="power_menu_actions_title">Aktywności menu zasilania</string>
@@ -1350,6 +1372,9 @@
     <string name="liquid_glass_style_coloros">ColorOS</string>
     <string name="liquid_glass_refraction_title">Załamanie</string>
     <string name="liquid_glass_refraction_summary">Jak bardzo krawędź szkła załamuje to, co znajduje się tuż za nim</string>
+    <string name="liquid_glass_slider_style_title">Kolory suwaka</string>
+    <string name="liquid_glass_slider_style_theme">Motyw</string>
+    <string name="liquid_glass_slider_style_ios">iOS</string>
     <string name="liquid_glass_shade_category">Cieniowanie</string>
     <string name="liquid_glass_dual_tone_title">Dwutonowy odcień</string>
     <string name="liquid_glass_dual_tone_summary">Delikatne zabarwienie tła powiadomień, dzięki któremu wyróżniają się na tle szybkich ustawień</string>
@@ -1361,6 +1386,29 @@
     <string name="liquid_glass_tab_bar_mode_off">Wyłącz</string>
     <string name="liquid_glass_tab_bar_mode_glass">Szkło</string>
     <string name="liquid_glass_tab_bar_mode_float">Pływające</string>
+    <!-- ColorOS experience -->
+    <string name="coloros_experience_title">Doświadczenie ColorOS</string>
+    <string name="coloros_experience_summary">Światła i ruch w stylu ColorOS</string>
+    <string name="coloros_experience_all_title">Użyj wszystkich funkcji ColorOS</string>
+    <string name="coloros_experience_all_summary">Włącz lub wyłącz wszystkie poniższe części jednocześnie</string>
+    <string name="coloros_experience_media_title">Światła multimedialne</string>
+    <string name="coloros_experience_media_summary">Poświata, podświetlenie karty multimediów i paska przewijania na wyspie</string>
+    <string name="coloros_experience_island_title">Dynamiczna wyspa</string>
+    <string name="coloros_experience_island_summary">Szklane karty i karta multimedialna na wyspie w stylu ColorOS</string>
+    <string name="coloros_experience_shade_title">Cieniowanie</string>
+    <string name="coloros_experience_shade_summary">Szklany cień i karty powiadomień w stylu ColorOS</string>
+    <string name="coloros_experience_volume_title">Panel głośności</string>
+    <string name="coloros_experience_volume_summary">Szklane suwaki głośności w stylu ColorOS</string>
+    <string name="coloros_experience_lockscreen_glass_title">Szklany ekran blokady</string>
+    <string name="coloros_experience_lockscreen_glass_summary">Szklana ikona blokady i skróty w stylu ColorOS</string>
+    <!-- Volume panel style -->
+    <string name="volume_panel_style_title">Styl panelu głośności</string>
+    <string name="volume_panel_style_summary">Wygląd panelu głośności</string>
+    <string name="volume_panel_style_stock">Fabryczny</string>
+    <string name="volume_panel_style_expandable">Rozszerzalny</string>
+    <string name="volume_panel_style_oneui">One UI</string>
+    <string name="volume_panel_style_myui">MyUI</string>
+    <string name="volume_panel_style_coloros">ColorOS</string>
     <!-- Fonts -->
     <string name="font_styles_title">Style czcionki</string>
     <string name="font_styles_summary">Zmień styl czcionki systemowej</string>
@@ -1551,6 +1599,15 @@
     <string name="hardware_keys_action_notifications_panel">Przełącz panel powiadomień</string>
     <string name="hardware_keys_action_expand_qs_panel">Rozwiń szybkie ustawienia</string>
     <string name="hardware_keys_action_ringer_modes">Zmień tryb dzwonka</string>
+    <string name="hardware_keys_action_power_menu">Menu zasilania</string>
+    <string name="hardware_keys_action_contextual_search">Zakreśl, aby wyszukać</string>
+    <string name="hardware_keys_action_silence_call">Wycisz połączenie przychodzące</string>
+    <string name="hardware_keys_action_launch_app">Otwórz aplikację</string>
+    <string name="launch_app_summary">Otwórz <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="launch_app_shortcut_summary">Otwórz <xliff:g id="app" example="Chrome">%1$s</xliff:g>: <xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">Nie wybrano żadnych aplikacji</string>
+    <string name="launch_app_not_installed">Aplikacja nie jest zainstalowana</string>
+    <string name="launch_app_shortcuts_a11y">Skróty do <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
     <!-- Gestures -->
     <string name="three_fingers_swipe_title">Przesunięcie trzema palcami</string>
     <string name="shake_gestures_enabled_title">Gesty potrząsania</string>
@@ -1579,8 +1636,8 @@
     <string name="charging_plug_preview_label">Ładowanie</string>
     <string name="charging_ripple_opacity_title">Krycie fal</string>
     <string name="charging_ripple_opacity_summary">Dostosuj widoczność fali</string>
-    <string name="charging_glow_intensity_title">Intensywność blasku</string>
-    <string name="charging_glow_intensity_summary">Dostosuj jasność blasku i cząstek</string>
+    <string name="charging_glow_intensity_title">Intensywność poświaty</string>
+    <string name="charging_glow_intensity_summary">Dostosuj jasność poświaty i cząstek</string>
     <string name="charging_arc_count_title">Liczba słupków</string>
     <string name="charging_arc_count_summary">Ustaw liczbę pojawiających się słupków</string>
     <string name="charging_appearance_category_title">Wygląd</string>
@@ -1692,15 +1749,24 @@
     <string name="dynamic_island_offset_y_title">Przesunięcie pionowe</string>
     <string name="dynamic_island_landscape_top_title">Utrzymuj na górze w poziomie</string>
     <string name="dynamic_island_landscape_top_summary">Wyświetl wyspę na górze ekranu w orientacji poziomej, a nie obok aparatu z boku</string>
-    <string name="dynamic_island_coloros_style_title">Styl ColorOS</string>
-    <string name="dynamic_island_coloros_style_summary">Rozbuduj wyspę, wysuwając ją z otworu aparatu, i zastosuj karty w stylu ColorOS</string>
     <string name="dynamic_island_status_glow_title">Poświata stanu</string>
     <string name="dynamic_island_status_glow_summary">Wyświetlaj świetlną animację w stylu ColorOS wokół wyspy po zmianie utworu lub wydarzenia</string>
+    <string name="dynamic_island_cos_style_title">Styl ColorOS</string>
+    <string name="dynamic_island_cos_style_summary">Szklane karty i karta multimediów w stylu ColorOS. \nDoświadcz także w ColorOS</string>
     <string name="dynamic_island_popup_color_mode_title">Wyskakujące tło</string>
     <string name="dynamic_island_popup_color_mode_summary">Wybierz wygląd rozwiniętych okienek: domyślnie, rozmyta tapeta lub całkowicie czarne</string>
     <string name="dynamic_island_popup_color_mode_entry_default">Domyślny</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">Rozmycie</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">Pełny czarny</string>
+    <string name="dynamic_island_cards_title">Karty</string>
+    <string name="dynamic_island_cover_cutout_title">Zasłoń wycięcie na aparat</string>
+    <string name="dynamic_island_cover_cutout_summary">Otwieraj karty nad aparatem zamiast pod nim</string>
+    <string name="dynamic_island_card_top_offset_title">Przesunięcie od góry</string>
+    <string name="dynamic_island_card_side_margin_title">Lewy i prawy margines</string>
+    <string name="dynamic_island_card_padding_title">Wewnętrzny odstęp</string>
+    <string name="dynamic_island_card_padding_summary">Dodatkowe miejsce wewnątrz kart</string>
+    <string name="dynamic_island_redesigned_media_title">Przeprojektowana karta multimedialna</string>
+    <string name="dynamic_island_redesigned_media_summary">Pokazuj aplikację odtwarzającą multimedia i jej dodatkowe przyciski, takie jak ulubione i losowe odtwarzanie</string>
     <!-- Shade style -->
     <string name="shade_color_style_title">Styl cieniowania</string>
     <string name="shade_color_style_summary">Wybierz wygląd paska powiadomień i ekranu blokady</string>

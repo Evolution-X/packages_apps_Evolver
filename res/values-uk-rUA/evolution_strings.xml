@@ -587,7 +587,9 @@
     <string name="dynamic_bar_lyrics_language">Мова текстів</string>
     <string name="dynamic_bar_lyrics_language_original">Оригінальний</string>
     <string name="dynamic_bar_lyrics_language_romanized">У римському списку</string>
-    <string name="dynamic_bar_lyrics_language_english">Переклад англійською мовою</string>
+    <string name="dynamic_bar_lyrics_language_translated">Перекласти</string>
+    <string name="dynamic_bar_lyrics_translate_to">Перекласти на</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">Мова системи (%1$s)</string>
     <string name="dynamic_bar_lyrics_device_languages">Мови на пристрої</string>
     <string name="dynamic_bar_lyrics_device_languages_summary">Завантажте мови, якими написані ваші пісні, щоб перекладати їх, не надсилаючи тексти пісень куди-небудь.</string>
     <string name="dynamic_bar_lyrics_online_translation">Перекладати онлайн</string>
@@ -742,6 +744,14 @@
     <string name="qs_brightness_slider_shape_title">Форма повзунка яскравості</string>
     <string name="media_waveform_seekbar_title">Смуга пошуку у формі хвилі</string>
     <string name="media_waveform_seekbar_summary">Відображати анімований ефект хвилі для відтворення медіафайлів</string>
+    <!-- Media seek bar style -->
+    <string name="media_seekbar_style_title">Стиль панелі пошуку медіа</string>
+    <string name="media_seekbar_style_default">За замовчуванням</string>
+    <string name="media_seekbar_style_waveform">Форма хвилі</string>
+    <string name="media_seekbar_style_glowing">Світіння</string>
+    <string name="media_seekbar_style_gradient_wave">Градієнтні хвилі</string>
+    <string name="media_seekbar_style_cos">ColorOS</string>
+    <string name="media_seekbar_style_comet_trail">Траса комети</string>
     <string name="floating_rotation_button_title">Використовувати плаваючу кнопку обертання</string>
     <string name="floating_rotation_button_summary">Показувати плаваючу кнопку, яка буде обертатися при зміні орієнтації пристрою</string>
     <!-- Quick settings -->
@@ -753,6 +763,18 @@
     <string name="qs_panel_style_classic">Класичний</string>
     <string name="qs_remix_style_title">Стиль «ремікс»</string>
     <string name="quick_settings_layout_category_title">Макет</string>
+    <!-- Shade blur -->
+    <string name="qs_shade_blur_title">Квадратне розмиття</string>
+    <string name="qs_shade_blur_summary">Розмиття за швидкими налаштуваннями та повідомленнями. Вимкнути, панелі є суцільними. Інші розмиті залишаються такими, як вони</string>
+    <!-- Shade layout -->
+    <string name="shade_layout_title">Схема розміщення тіні</string>
+    <string name="shade_layout_combined">Об’єднаний</string>
+    <string name="shade_layout_split">Розділити</string>
+    <string name="shade_layout_combined_summary">Проведіть пальцем униз у будь-якому місці у верхній частині екрана.</string>
+    <string name="shade_layout_split_summary">Проведіть пальцем униз від верхнього правого кута, щоб відкрити швидкі налаштування, або з будь-якої іншої ділянки у верхній частині екрана — щоб переглянути сповіщення. Проведіть пальцем убік, щоб перемикатися між ними.</string>
+    <string name="shade_layout_split_area_title">Зона для відкриття швидких налаштувань</string>
+    <string name="shade_layout_split_area_summary">Яка частина рядка стану, починаючи від правого краю, відкриває швидкі налаштування</string>
+    <string name="shade_layout_quick_pulldown_unavailable">Недоступно в режимі розділеного екрана</string>
     <string name="quick_settings_tile_label_hide_title">Приховати підписи</string>
     <string name="quick_settings_tile_label_hide_summary">Показувати іконку тільки на плитці</string>
     <string name="qs_coloros_media_art_fill_title">Заповніть носій творчими роботами</string>
@@ -1347,6 +1369,9 @@
     <string name="liquid_glass_style_coloros">ColorOS</string>
     <string name="liquid_glass_refraction_title">Заломлення</string>
     <string name="liquid_glass_refraction_summary">Наскільки край келиха вигинається в те, що лежить одразу за ним</string>
+    <string name="liquid_glass_slider_style_title">Кольори повзунків</string>
+    <string name="liquid_glass_slider_style_theme">Тема</string>
+    <string name="liquid_glass_slider_style_ios">iOS</string>
     <string name="liquid_glass_shade_category">Тінь</string>
     <string name="liquid_glass_dual_tone_title">Двоколірний відтінок</string>
     <string name="liquid_glass_dual_tone_summary">Легкий відтінок позаду сповіщень, щоб вони виділялися на тлі швидких налаштувань</string>
@@ -1358,6 +1383,29 @@
     <string name="liquid_glass_tab_bar_mode_off">Вимкнути</string>
     <string name="liquid_glass_tab_bar_mode_glass">Скло</string>
     <string name="liquid_glass_tab_bar_mode_float">Плаваючий елемент</string>
+    <!-- ColorOS experience -->
+    <string name="coloros_experience_title">Досвід роботи з ColorOS</string>
+    <string name="coloros_experience_summary">Світло та рух у стилі ColorOS</string>
+    <string name="coloros_experience_all_title">Використовуйте всі функції ColorOS</string>
+    <string name="coloros_experience_all_summary">Увімкніть або вимкніть усі наведені нижче елементи одночасно</string>
+    <string name="coloros_experience_media_title">Медіа-освітлення</string>
+    <string name="coloros_experience_media_summary">Світіння, підсвічування медіакартки та індикатора відтворення на «острові»</string>
+    <string name="coloros_experience_island_title">Режим Dynamic Island</string>
+    <string name="coloros_experience_island_summary">Скляні карти та карти медіа на острові в стилі ColorOS</string>
+    <string name="coloros_experience_shade_title">Тінь</string>
+    <string name="coloros_experience_shade_summary">Скляний ефект і картки сповіщень у стилі ColorOS</string>
+    <string name="coloros_experience_volume_title">Панель гучності</string>
+    <string name="coloros_experience_volume_summary">Напівпрозорі повзунки гучності в стилі ColorOS</string>
+    <string name="coloros_experience_lockscreen_glass_title">Скло екрана блокування</string>
+    <string name="coloros_experience_lockscreen_glass_summary">Скляна піктограма замка та ярлики в стилі ColorOS</string>
+    <!-- Volume panel style -->
+    <string name="volume_panel_style_title">Стиль панелі гучності</string>
+    <string name="volume_panel_style_summary">Вигляд панелі гучності</string>
+    <string name="volume_panel_style_stock">Стандартний</string>
+    <string name="volume_panel_style_expandable">Розширювальний</string>
+    <string name="volume_panel_style_oneui">One UI</string>
+    <string name="volume_panel_style_myui">MyUI</string>
+    <string name="volume_panel_style_coloros">ColorOS</string>
     <!-- Fonts -->
     <string name="font_styles_title">Стиль шрифту</string>
     <string name="font_styles_summary">Зміна стилю системного шрифту</string>
@@ -1546,6 +1594,15 @@
     <string name="hardware_keys_action_notifications_panel">Перемикання панелі сповіщень</string>
     <string name="hardware_keys_action_expand_qs_panel">Розгорнути швидкі налаштування</string>
     <string name="hardware_keys_action_ringer_modes">Змінити режим дзвінка</string>
+    <string name="hardware_keys_action_power_menu">Меню живлення</string>
+    <string name="hardware_keys_action_contextual_search">Коло для пошуку</string>
+    <string name="hardware_keys_action_silence_call">Вимкнути звук вхідного дзвінка</string>
+    <string name="hardware_keys_action_launch_app">Відкрити додаток</string>
+    <string name="launch_app_summary">Відкрити <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="launch_app_shortcut_summary">Відкрити <xliff:g id="app" example="Chrome">%1$s</xliff:g>: <xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">Додаток не вибрано</string>
+    <string name="launch_app_not_installed">Програму не встановлено</string>
+    <string name="launch_app_shortcuts_a11y">Швидкі дії <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
     <!-- Gestures -->
     <string name="three_fingers_swipe_title">Свайп трьома пальцями</string>
     <string name="shake_gestures_enabled_title">Жести струшування</string>
@@ -1687,15 +1744,24 @@
     <string name="dynamic_island_offset_y_title">Вертикальний зсув</string>
     <string name="dynamic_island_landscape_top_title">Утримувати вгорі в альбомній орієнтації</string>
     <string name="dynamic_island_landscape_top_summary">Показувати острівець угорі екрана в альбомній орієнтації замість розміщення поруч із камерою збоку</string>
-    <string name="dynamic_island_coloros_style_title">Стиль ColorOS</string>
-    <string name="dynamic_island_coloros_style_summary">Розширюйте «острівець» із вирізу для камери та використовуйте картки в стилі ColorOS</string>
     <string name="dynamic_island_status_glow_title">Сяйво статусу</string>
     <string name="dynamic_island_status_glow_summary">Світло на стилі ColorOS навколо острова, коли змінюється трек або подія</string>
+    <string name="dynamic_island_cos_style_title">Стиль ColorOS</string>
+    <string name="dynamic_island_cos_style_summary">Картки скла та медіа карта в стилі ColorOS. Також у досвіді ColorOS</string>
     <string name="dynamic_island_popup_color_mode_title">Фон спливаючих вікон</string>
     <string name="dynamic_island_popup_color_mode_summary">Виберіть вигляд розгорнутих спливаючих вікон: стандартний, із розмитим фоном або суцільний чорний</string>
     <string name="dynamic_island_popup_color_mode_entry_default">За замовчуванням</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">Розмиття</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">Суцільний чорний</string>
+    <string name="dynamic_island_cards_title">Картки</string>
+    <string name="dynamic_island_cover_cutout_title">Перекривати виріз камери</string>
+    <string name="dynamic_island_cover_cutout_summary">Відкривати картки поверх камери замість розташування під нею</string>
+    <string name="dynamic_island_card_top_offset_title">Відступ зверху</string>
+    <string name="dynamic_island_card_side_margin_title">Відступи зліва та справа</string>
+    <string name="dynamic_island_card_padding_title">Внутрішні відступи</string>
+    <string name="dynamic_island_card_padding_summary">Додатковий простір усередині карток</string>
+    <string name="dynamic_island_redesigned_media_title">Оновлена медіакартка</string>
+    <string name="dynamic_island_redesigned_media_summary">Показувати додаток, що відтворює медіа, та його додаткові кнопки, як-от «Улюблене» й «Перемішати»</string>
     <!-- Shade style -->
     <string name="shade_color_style_title">Стиль штор</string>
     <string name="shade_color_style_summary">Виберіть, як виглядатимуть панель сповіщень та елементи на екрані блокування</string>
