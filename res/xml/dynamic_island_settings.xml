@@ -76,7 +76,7 @@
             android:persistent="false" />
 
         <!-- Same key as the media seek bar style in Quick settings -->
-        <org.evolution.settings.preferences.SystemSettingListPreference
+        <org.evolution.settings.preferences.MediaSeekBarStylePreference
             android:key="media_waveform_seekbar"
             android:title="@string/media_seekbar_style_title"
             android:summary="%s"
