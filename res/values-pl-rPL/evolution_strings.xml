@@ -764,6 +764,9 @@
     <string name="qs_style_preview_off">Wyłącz</string>
     <string name="qs_panel_style_card">Karta</string>
     <string name="qs_panel_style_classic">Klasyczny</string>
+    <string name="qs_panel_style_coloros_shade_title">Użyć również cienia ColorOS?</string>
+    <string name="qs_panel_style_coloros_shade_message">Panel ColorOS działa z każdym cieniem.\nWygląd ColorOS dodaje szkliste tło za cieniem i jego kartami powiadomień.\nMożesz to później zmienić w Motywy, doświadczenie ColorOS.</string>
+    <string name="qs_panel_style_coloros_shade_use">Użyj tego</string>
     <string name="qs_remix_style_title">Styl remiksu</string>
     <string name="quick_settings_layout_category_title">Układ</string>
     <!-- Shade blur -->
@@ -1367,9 +1370,11 @@
     <string name="liquid_glass_summary">Rysuj rozmyte powierzchnie jako szkło z oświetloną krawędzią</string>
     <string name="liquid_glass_use_title">Użyj płynnego szkła</string>
     <string name="liquid_glass_use_summary">Zmień matowe powierzchnie systemu, takie jak karty wyspy dynamicznej, na szklane</string>
+    <string name="liquid_glass_use_summary_no_blur">Potrzebne jest rozmycie cienia w szybkich ustawieniach</string>
     <string name="liquid_glass_style_title">Styl</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_style_summary">%s szuka szklanych powierzchni.\nCień ColorOS to osobny przełącznik w ramach doświadczenia ColorOS</string>
     <string name="liquid_glass_refraction_title">Załamanie</string>
     <string name="liquid_glass_refraction_summary">Jak bardzo krawędź szkła załamuje to, co znajduje się tuż za nim</string>
     <string name="liquid_glass_slider_style_title">Kolory suwaka</string>
@@ -1396,7 +1401,7 @@
     <string name="coloros_experience_island_title">Dynamiczna wyspa</string>
     <string name="coloros_experience_island_summary">Szklane karty i karta multimedialna na wyspie w stylu ColorOS</string>
     <string name="coloros_experience_shade_title">Cieniowanie</string>
-    <string name="coloros_experience_shade_summary">Szklany cień i karty powiadomień w stylu ColorOS</string>
+    <string name="coloros_experience_shade_summary">Szkliste tło ColorOS za cieniem i karty powiadomień ColorOS, niezależnie od wybranego stylu płynnego szkła</string>
     <string name="coloros_experience_volume_title">Panel głośności</string>
     <string name="coloros_experience_volume_summary">Szklane suwaki głośności w stylu ColorOS</string>
     <string name="coloros_experience_lockscreen_glass_title">Szklany ekran blokady</string>
@@ -1771,6 +1776,7 @@
     <string name="shade_color_style_title">Styl cieniowania</string>
     <string name="shade_color_style_summary">Wybierz wygląd paska powiadomień i ekranu blokady</string>
     <string name="shade_color_style_summary_coloros">Zawsze czyść, gdy wybrany jest styl panelu szybkich ustawień ColorOS</string>
+    <string name="shade_color_style_summary_liquid_glass">Zawsze czysty, gdy włączone jest płynne szkło</string>
     <string name="shade_color_style_aosp">Standardowe kolory Androida</string>
     <string name="shade_color_style_glass">Przezroczysty, matowy panel, przez który widać tapetę</string>
     <string name="shade_color_style_tinted">Panel barwiony na wybrany kolor akcentu, z rozmyciem lub bez</string>
