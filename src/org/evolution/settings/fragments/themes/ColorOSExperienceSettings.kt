@@ -4,7 +4,6 @@
  */
 package org.evolution.settings.fragments.themes
 
-import android.content.Context
 import android.os.Bundle
 import android.os.UserHandle
 import android.provider.Settings
@@ -38,8 +37,8 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
         }
         PARTS.forEach { part ->
             val pref = findPreference<SwitchPreferenceCompat>(part.key) ?: return@forEach
-            // A part that is not persisted by its preference is read and written here: one with a
-            // computed default, or one that is also switched from another page.
+            // A part that is not persisted by its preference is read and written here: one that
+            // follows the master switch until it is set, or one also switched from another page.
             if (!pref.isPersistent) pref.isChecked = readPart(part)
             pref.setOnPreferenceChangeListener { _, newValue ->
                 if (!pref.isPersistent) {
@@ -70,7 +69,7 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
         if (own != UNSET) return own == 1
         val all = Settings.Secure.getIntForUser(resolver, KEY_MASTER, UNSET, UserHandle.USER_CURRENT)
         if (all != UNSET) return all == 1
-        return part.computedDefault?.invoke(requireContext()) ?: part.defaultOn
+        return part.defaultOn
     }
 
     private fun putInt(key: String, value: Int) =
@@ -82,17 +81,12 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
     private class Part(
         val key: String,
         val defaultOn: Boolean = false,
-        val computedDefault: ((Context) -> Boolean)? = null,
     )
 
     private companion object {
         const val KEY_MASTER = "cos_experience"
         const val UNSET = -1
 
-        const val KEY_LIQUID_GLASS_STYLE = "liquid_glass_style"
-        const val STYLE_COLOROS = 1
-        const val KEY_QS_PANEL_STYLE = "qs_panel_style"
-        const val QS_PANEL_STYLE_COLOROS = 2
 
         val PARTS = listOf(
             Part("cos_media", defaultOn = true),
@@ -100,13 +94,7 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
             Part("cos_island", defaultOn = true),
             Part("cos_volume"),
             Part("cos_lockscreen_glass"),
-            // On until it is set when the ColorOS glass style or the ColorOS QS panel is picked.
-            Part("cos_shade", computedDefault = { context ->
-                Settings.Secure.getIntForUser(context.contentResolver, KEY_LIQUID_GLASS_STYLE, 0,
-                    UserHandle.USER_CURRENT) == STYLE_COLOROS ||
-                    Settings.System.getIntForUser(context.contentResolver, KEY_QS_PANEL_STYLE, 0,
-                        UserHandle.USER_CURRENT) == QS_PANEL_STYLE_COLOROS
-            }),
+            Part("cos_shade"),
         )
     }
 
