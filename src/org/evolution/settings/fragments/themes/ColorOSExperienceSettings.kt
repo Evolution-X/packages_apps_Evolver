@@ -38,10 +38,11 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
         }
         PARTS.forEach { part ->
             val pref = findPreference<SwitchPreferenceCompat>(part.key) ?: return@forEach
-            // A part with a computed default has no persisted value to show until it is set.
-            if (part.computedDefault != null) pref.isChecked = readPart(part)
+            // A part that is not persisted by its preference is read and written here: one with a
+            // computed default, or one that is also switched from another page.
+            if (!pref.isPersistent) pref.isChecked = readPart(part)
             pref.setOnPreferenceChangeListener { _, newValue ->
-                if (part.computedDefault != null) {
+                if (!pref.isPersistent) {
                     putInt(part.key, if (newValue == true) 1 else 0)
                 }
                 // Read the other parts as they are and this one as it is about to be.
@@ -49,6 +50,16 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
                 true
             }
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // The island part can be switched from the Dynamic Island page too.
+        PARTS.forEach { part ->
+            val pref = findPreference<SwitchPreferenceCompat>(part.key) ?: return@forEach
+            if (!pref.isPersistent) pref.isChecked = readPart(part)
+        }
+        master.isChecked = PARTS.any { readPart(it) }
     }
 
     // The part if it was set, else the master switch if it was set, else the default. This is
@@ -85,6 +96,8 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
 
         val PARTS = listOf(
             Part("cos_media", defaultOn = true),
+            // Also switched from the Dynamic Island page.
+            Part("cos_island", defaultOn = true),
             Part("cos_volume"),
             Part("cos_lockscreen_glass"),
             // On until it is set when the ColorOS glass style or the ColorOS QS panel is picked.
