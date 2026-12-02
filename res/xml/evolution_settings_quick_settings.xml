@@ -56,7 +56,7 @@
             android:defaultValue="2" />-->
 
         <!-- Media seek bar style -->
-        <org.evolution.settings.preferences.SystemSettingListPreference
+        <org.evolution.settings.preferences.MediaSeekBarStylePreference
             android:key="media_waveform_seekbar"
             android:title="@string/media_seekbar_style_title"
             android:summary="%s"
