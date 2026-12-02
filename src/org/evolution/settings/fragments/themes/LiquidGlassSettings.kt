@@ -65,6 +65,19 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
         bindThumbs()
     }
 
+    override fun onResume() {
+        super.onResume()
+        // Liquid Glass follows the shade blur, so it is off, and locked, while the blur is.
+        val blur = Settings.Secure.getInt(requireContext().contentResolver, KEY_SHADE_BLUR, 1) != 0
+        findPreference<Preference>(KEY_ENABLED)?.apply {
+            isEnabled = blur
+            setSummary(
+                if (blur) R.string.liquid_glass_use_summary
+                else R.string.liquid_glass_use_summary_no_blur
+            )
+        }
+    }
+
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         // The pinned header sits above the list, so the preview stays in view while the options
@@ -131,6 +144,7 @@ class LiquidGlassSettings : SettingsPreferenceFragment() {
 
     private companion object {
         const val KEY_ENABLED = "liquid_glass"
+        const val KEY_SHADE_BLUR = "qs_blur_enabled"
         const val KEY_STYLE = "liquid_glass_style"
         const val KEY_REFRACTION = "liquid_glass_refraction"
         const val KEY_DUAL_TONE = "liquid_glass_dual_tone"

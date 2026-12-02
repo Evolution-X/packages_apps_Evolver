@@ -152,20 +152,25 @@ public class Themes extends SettingsPreferenceFragment {
         pref.setSummary(summary);
     }
 
+    // Without the shade blur no glass is drawn, and the shade style owns the shade.
+    private static boolean isShadeBlurOn(ContentResolver resolver) {
+        return Settings.Secure.getInt(resolver, KEY_SHADE_BLUR, 1) != 0;
+    }
+
     private static boolean isColorOSShade(ContentResolver resolver) {
-        if (Settings.System.getIntForUser(resolver, Settings.System.QS_PANEL_STYLE, 0,
-                UserHandle.USER_CURRENT) != QS_PANEL_STYLE_COLOROS) {
+        if (!isShadeBlurOn(resolver)
+                || Settings.System.getIntForUser(resolver, Settings.System.QS_PANEL_STYLE, 0,
+                        UserHandle.USER_CURRENT) != QS_PANEL_STYLE_COLOROS) {
             return false;
         }
-        // The Shade part is on with the ColorOS panel until it or the master switch is set.
-        final int all = Settings.Secure.getInt(resolver, KEY_COS_MASTER, 1);
+        // The Shade part follows the master switch until it is set, and is off until either is.
+        final int all = Settings.Secure.getInt(resolver, KEY_COS_MASTER, 0);
         return Settings.Secure.getInt(resolver, KEY_COS_SHADE, all) == 1;
     }
 
     private static boolean isLiquidGlassShade(ContentResolver resolver) {
-        return Settings.Secure.getIntForUser(resolver, KEY_LIQUID_GLASS, 0,
-                UserHandle.USER_CURRENT) != 0
-                && Settings.Secure.getInt(resolver, KEY_SHADE_BLUR, 1) != 0;
+        return isShadeBlurOn(resolver) && Settings.Secure.getIntForUser(resolver,
+                KEY_LIQUID_GLASS, 0, UserHandle.USER_CURRENT) != 0;
     }
 
     private void updateBootAnimationSummary() {
