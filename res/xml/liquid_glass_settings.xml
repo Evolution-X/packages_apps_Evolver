@@ -29,7 +29,7 @@
         <org.evolution.settings.preferences.SecureSettingListPreference
             android:key="liquid_glass_style"
             android:title="@string/liquid_glass_style_title"
-            android:summary="%s"
+            android:summary="@string/liquid_glass_style_summary"
             android:dialogTitle="@string/liquid_glass_style_title"
             android:entries="@array/liquid_glass_style_entries"
             android:entryValues="@array/liquid_glass_style_values"
