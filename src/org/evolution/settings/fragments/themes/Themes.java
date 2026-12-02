@@ -54,17 +54,6 @@ public class Themes extends SettingsPreferenceFragment {
     private static final String KEY_UDFPS_ICON = "udfps_icon";
     private static final String KEY_UNLOCK_SOUND = "unlock_sound";
 
-    /** Value of {@link Settings.System#QS_PANEL_STYLE} for the ColorOS panel. */
-    private static final int QS_PANEL_STYLE_COLOROS = 2;
-
-    // The SystemUI settings that take the shade over from the shade style, as ShadeColors reads
-    // them: the ColorOS shade (the ColorOS panel with the Shade part of the COS experience) and
-    // Liquid Glass, which follows the shade blur.
-    private static final String KEY_COS_MASTER = "cos_experience";
-    private static final String KEY_COS_SHADE = "cos_shade";
-    private static final String KEY_LIQUID_GLASS = "liquid_glass";
-    private static final String KEY_SHADE_BLUR = "qs_blur_enabled";
-
     private Preference mNavbarIcons;
     private Preference mUdfpsAnimation;
     private Preference mUdfpsIcon;
@@ -138,39 +127,9 @@ public class Themes extends SettingsPreferenceFragment {
         Preference pref = findPreference(KEY_SHADE_COLOR_STYLE);
         if (pref == null) return;
         // The ColorOS shade and Liquid Glass draw the shade themselves, so the style is locked
-        // while either is on.
-        final ContentResolver resolver = getContext().getContentResolver();
-        final int summary;
-        if (isColorOSShade(resolver)) {
-            summary = R.string.shade_color_style_summary_coloros;
-        } else if (isLiquidGlassShade(resolver)) {
-            summary = R.string.shade_color_style_summary_liquid_glass;
-        } else {
-            summary = R.string.shade_color_style_summary;
-        }
-        pref.setEnabled(summary == R.string.shade_color_style_summary);
-        pref.setSummary(summary);
-    }
-
-    // Without the shade blur no glass is drawn, and the shade style owns the shade.
-    private static boolean isShadeBlurOn(ContentResolver resolver) {
-        return Settings.Secure.getInt(resolver, KEY_SHADE_BLUR, 1) != 0;
-    }
-
-    private static boolean isColorOSShade(ContentResolver resolver) {
-        if (!isShadeBlurOn(resolver)
-                || Settings.System.getIntForUser(resolver, Settings.System.QS_PANEL_STYLE, 0,
-                        UserHandle.USER_CURRENT) != QS_PANEL_STYLE_COLOROS) {
-            return false;
-        }
-        // The Shade part follows the master switch until it is set, and is off until either is.
-        final int all = Settings.Secure.getInt(resolver, KEY_COS_MASTER, 0);
-        return Settings.Secure.getInt(resolver, KEY_COS_SHADE, all) == 1;
-    }
-
-    private static boolean isLiquidGlassShade(ContentResolver resolver) {
-        return isShadeBlurOn(resolver) && Settings.Secure.getIntForUser(resolver,
-                KEY_LIQUID_GLASS, 0, UserHandle.USER_CURRENT) != 0;
+        // while either does.
+        ShadeStyleLock.bind(pref,
+                ShadeStyleLock.isShadeBlurOn(getContext().getContentResolver()));
     }
 
     private void updateBootAnimationSummary() {

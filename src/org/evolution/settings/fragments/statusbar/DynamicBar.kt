@@ -21,6 +21,7 @@ import androidx.preference.SwitchPreferenceCompat
 import com.android.internal.logging.nano.MetricsProto
 import com.android.settings.R
 import com.android.settings.SettingsPreferenceFragment
+import org.evolution.settings.fragments.themes.ShadeStyleLock
 import org.evolution.settings.utils.DeviceUtils
 import org.json.JSONArray
 
@@ -117,6 +118,15 @@ class DynamicBar : SettingsPreferenceFragment() {
     private fun updateShadeStyleVisibility(cardStyle: Int) {
         findPreference<Preference>(SETTINGS_KEY_SHADE_COLOR_STYLE)?.isVisible =
             cardStyle == CARD_STYLE_SHADE
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // The shade cards take the shade's colors on the blur path, so a glass look that draws the
+        // shade draws them too, and the shade style is locked as on the Themes page.
+        findPreference<Preference>(SETTINGS_KEY_SHADE_COLOR_STYLE)?.let {
+            ShadeStyleLock.bind(it, blurPath = true)
+        }
     }
 
     private fun setupEventToggles() {
