@@ -744,6 +744,14 @@
     <string name="qs_brightness_slider_shape_title">Форма повзунка яскравості</string>
     <string name="media_waveform_seekbar_title">Смуга пошуку у формі хвилі</string>
     <string name="media_waveform_seekbar_summary">Відображати анімований ефект хвилі для відтворення медіафайлів</string>
+    <!-- Media seek bar style -->
+    <string name="media_seekbar_style_title">Стиль панелі пошуку медіа</string>
+    <string name="media_seekbar_style_default">За замовчуванням</string>
+    <string name="media_seekbar_style_waveform">Форма хвилі</string>
+    <string name="media_seekbar_style_glowing">Світіння</string>
+    <string name="media_seekbar_style_gradient_wave">Градієнтні хвилі</string>
+    <string name="media_seekbar_style_cos">ColorOS</string>
+    <string name="media_seekbar_style_comet_trail">Траса комети</string>
     <string name="floating_rotation_button_title">Використовувати плаваючу кнопку обертання</string>
     <string name="floating_rotation_button_summary">Показувати плаваючу кнопку, яка буде обертатися при зміні орієнтації пристрою</string>
     <!-- Quick settings -->
@@ -755,6 +763,18 @@
     <string name="qs_panel_style_classic">Класичний</string>
     <string name="qs_remix_style_title">Стиль «ремікс»</string>
     <string name="quick_settings_layout_category_title">Макет</string>
+    <!-- Shade blur -->
+    <string name="qs_shade_blur_title">Квадратне розмиття</string>
+    <string name="qs_shade_blur_summary">Розмиття за швидкими налаштуваннями та повідомленнями. Вимкнути, панелі є суцільними. Інші розмиті залишаються такими, як вони</string>
+    <!-- Shade layout -->
+    <string name="shade_layout_title">Схема розміщення тіні</string>
+    <string name="shade_layout_combined">Об’єднаний</string>
+    <string name="shade_layout_split">Розділити</string>
+    <string name="shade_layout_combined_summary">Проведіть пальцем униз у будь-якому місці у верхній частині екрана.</string>
+    <string name="shade_layout_split_summary">Проведіть пальцем униз від верхнього правого кута, щоб відкрити швидкі налаштування, або з будь-якої іншої ділянки у верхній частині екрана — щоб переглянути сповіщення. Проведіть пальцем убік, щоб перемикатися між ними.</string>
+    <string name="shade_layout_split_area_title">Зона для відкриття швидких налаштувань</string>
+    <string name="shade_layout_split_area_summary">Яка частина рядка стану, починаючи від правого краю, відкриває швидкі налаштування</string>
+    <string name="shade_layout_quick_pulldown_unavailable">Недоступно в режимі розділеного екрана</string>
     <string name="quick_settings_tile_label_hide_title">Приховати підписи</string>
     <string name="quick_settings_tile_label_hide_summary">Показувати іконку тільки на плитці</string>
     <string name="qs_coloros_media_art_fill_title">Заповніть носій творчими роботами</string>
@@ -1370,6 +1390,10 @@
     <string name="coloros_experience_all_summary">Увімкніть або вимкніть усі наведені нижче елементи одночасно</string>
     <string name="coloros_experience_media_title">Медіа-освітлення</string>
     <string name="coloros_experience_media_summary">Світіння, підсвічування медіакартки та індикатора відтворення на «острові»</string>
+    <string name="coloros_experience_island_title">Режим Dynamic Island</string>
+    <string name="coloros_experience_island_summary">Скляні карти та карти медіа на острові в стилі ColorOS</string>
+    <string name="coloros_experience_data_icon_title">Іконка передачі даних</string>
+    <string name="coloros_experience_data_icon_summary">Ярлик типу мережі зі стрілками активності під ним у рядку стану, як на ColorOS</string>
     <string name="coloros_experience_shade_title">Тінь</string>
     <string name="coloros_experience_shade_summary">Скляний ефект і картки сповіщень у стилі ColorOS</string>
     <string name="coloros_experience_volume_title">Панель гучності</string>
@@ -1724,11 +1748,22 @@
     <string name="dynamic_island_landscape_top_summary">Показувати острівець угорі екрана в альбомній орієнтації замість розміщення поруч із камерою збоку</string>
     <string name="dynamic_island_status_glow_title">Сяйво статусу</string>
     <string name="dynamic_island_status_glow_summary">Світло на стилі ColorOS навколо острова, коли змінюється трек або подія</string>
+    <string name="dynamic_island_cos_style_title">Стиль ColorOS</string>
+    <string name="dynamic_island_cos_style_summary">Картки скла та медіа карта в стилі ColorOS. Також у досвіді ColorOS</string>
     <string name="dynamic_island_popup_color_mode_title">Фон спливаючих вікон</string>
     <string name="dynamic_island_popup_color_mode_summary">Виберіть вигляд розгорнутих спливаючих вікон: стандартний, із розмитим фоном або суцільний чорний</string>
     <string name="dynamic_island_popup_color_mode_entry_default">За замовчуванням</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">Розмиття</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">Суцільний чорний</string>
+    <string name="dynamic_island_cards_title">Картки</string>
+    <string name="dynamic_island_cover_cutout_title">Перекривати виріз камери</string>
+    <string name="dynamic_island_cover_cutout_summary">Відкривати картки поверх камери замість розташування під нею</string>
+    <string name="dynamic_island_card_top_offset_title">Відступ зверху</string>
+    <string name="dynamic_island_card_side_margin_title">Відступи зліва та справа</string>
+    <string name="dynamic_island_card_padding_title">Внутрішні відступи</string>
+    <string name="dynamic_island_card_padding_summary">Додатковий простір усередині карток</string>
+    <string name="dynamic_island_redesigned_media_title">Оновлена медіакартка</string>
+    <string name="dynamic_island_redesigned_media_summary">Показувати додаток, що відтворює медіа, та його додаткові кнопки, як-от «Улюблене» й «Перемішати»</string>
     <!-- Shade style -->
     <string name="shade_color_style_title">Стиль штор</string>
     <string name="shade_color_style_summary">Виберіть, як виглядатимуть панель сповіщень та елементи на екрані блокування</string>
