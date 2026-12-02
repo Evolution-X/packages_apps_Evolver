@@ -160,6 +160,13 @@
             android:title="@string/qs_panel_style_title"
             android:fragment="org.evolution.settings.fragments.quicksettings.QsPanelStyleSettings" />
 
+        <!-- Shade blur -->
+        <org.evolution.settings.preferences.SecureSettingSwitchPreference
+            android:key="qs_blur_enabled"
+            android:title="@string/qs_shade_blur_title"
+            android:summary="@string/qs_shade_blur_summary"
+            android:defaultValue="true" />
+
         <!-- Shade layout -->
         <Preference
             android:key="shade_layout"
