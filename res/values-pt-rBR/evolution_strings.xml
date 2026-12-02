@@ -745,6 +745,14 @@
     <string name="qs_brightness_slider_shape_title">Forma do controle deslizante de brilho</string>
     <string name="media_waveform_seekbar_title">Barra de busca de forma de onda</string>
     <string name="media_waveform_seekbar_summary">Mostrar um efeito de forma de onda animado para o progresso da reprodução de mídia</string>
+    <!-- Media seek bar style -->
+    <string name="media_seekbar_style_title">Estilo da barra de busca de mídia</string>
+    <string name="media_seekbar_style_default">Padrão</string>
+    <string name="media_seekbar_style_waveform">Forma de onda</string>
+    <string name="media_seekbar_style_glowing">Com halo</string>
+    <string name="media_seekbar_style_gradient_wave">Onda em gradiente</string>
+    <string name="media_seekbar_style_cos">ColorOS</string>
+    <string name="media_seekbar_style_comet_trail">Rastro de cometa</string>
     <string name="floating_rotation_button_title">Botão de rotação flutuante</string>
     <string name="floating_rotation_button_summary">Mostrar um botão flutuante para girar quando a orientação do dispositivo mudar</string>
     <!-- Quick settings -->
@@ -754,8 +762,23 @@
     <string name="qs_style_preview_off">Desativado</string>
     <string name="qs_panel_style_card">Cartão</string>
     <string name="qs_panel_style_classic">Clássico</string>
+    <string name="qs_panel_style_coloros_shade_title">Usar também o painel de notificações do ColorOS?</string>
+    <string name="qs_panel_style_coloros_shade_message">O painel de Configurações rápidas do ColorOS funciona com qualquer painel de notificações. O painel de notificações do ColorOS adiciona o vidro atrás dele e dos cartões de notificação. Você pode mudar isso depois em Temas, Experiência ColorOS.</string>
+    <string name="qs_panel_style_coloros_shade_use">Usar</string>
     <string name="qs_remix_style_title">Estilo Remix</string>
     <string name="quick_settings_layout_category_title">Layout</string>
+    <!-- Shade blur -->
+    <string name="qs_shade_blur_title">Desfoque do painel</string>
+    <string name="qs_shade_blur_summary">Desfoque atrás das Configurações rápidas e das notificações. Desativado, os painéis ficam sólidos. Os outros desfoques continuam como estão</string>
+    <!-- Shade layout -->
+    <string name="shade_layout_title">Layout do painel</string>
+    <string name="shade_layout_combined">Combinado</string>
+    <string name="shade_layout_split">Dividido</string>
+    <string name="shade_layout_combined_summary">Deslize para baixo a partir de qualquer ponto no topo da tela para abrir as Configurações rápidas e as notificações juntas.</string>
+    <string name="shade_layout_split_summary">Deslize para baixo a partir do canto superior direito para abrir as Configurações rápidas, ou de qualquer outro ponto no topo para abrir as notificações. Deslize para o lado para alternar entre os dois painéis.</string>
+    <string name="shade_layout_split_area_title">Área de deslize das Configurações rápidas</string>
+    <string name="shade_layout_split_area_summary">Quanta parte da barra de status, a partir da borda direita, abre as Configurações rápidas</string>
+    <string name="shade_layout_quick_pulldown_unavailable">Indisponível com o layout de painel dividido</string>
     <string name="quick_settings_tile_label_hide_title">Ocultar rótulo</string>
     <string name="quick_settings_tile_label_hide_summary">Mostrar ícone apenas no bloco</string>
     <string name="qs_coloros_media_art_fill_title">Preencher o cartão de mídia com a arte</string>
@@ -1345,9 +1368,11 @@
     <string name="liquid_glass_summary">Desenha superfícies desfocadas como vidro, com uma borda iluminada</string>
     <string name="liquid_glass_use_title">Usar Liquid Glass</string>
     <string name="liquid_glass_use_summary">Transforma as superfícies foscas do sistema, como os cartões da Dynamic Island, em vidro</string>
+    <string name="liquid_glass_use_summary_no_blur">Requer o desfoque do painel, em Configurações rápidas</string>
     <string name="liquid_glass_style_title">Estilo</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_style_summary">Visual %s para as superfícies de vidro. O painel de notificações do ColorOS é uma opção separada, em Experiência ColorOS</string>
     <string name="liquid_glass_refraction_title">Refração</string>
     <string name="liquid_glass_refraction_summary">Quanto a borda do vidro distorce o que está logo atrás dela</string>
     <string name="liquid_glass_slider_style_title">Cores dos controles deslizantes</string>
@@ -1370,9 +1395,11 @@
     <string name="coloros_experience_all_title">Usar todos os recursos do ColorOS</string>
     <string name="coloros_experience_all_summary">Ativar ou desativar de uma só vez todas as partes abaixo</string>
     <string name="coloros_experience_media_title">Luzes de mídia</string>
-    <string name="coloros_experience_media_summary">Halo, luz do cartão de mídia e luz da barra de progresso na ilha</string>
+    <string name="coloros_experience_media_summary">Halo, luz do cartão de mídia e luz da barra de busca na ilha</string>
+    <string name="coloros_experience_island_title">Dynamic Island</string>
+    <string name="coloros_experience_island_summary">Cartões de vidro e o cartão de mídia na ilha no estilo ColorOS</string>
     <string name="coloros_experience_shade_title">Painel</string>
-    <string name="coloros_experience_shade_summary">Painel de vidro e cartões de notificação no estilo ColorOS</string>
+    <string name="coloros_experience_shade_summary">Vidro do ColorOS atrás do painel e cartões de notificação do ColorOS, seja qual for o estilo do Liquid Glass</string>
     <string name="coloros_experience_volume_title">Painel de volume</string>
     <string name="coloros_experience_volume_summary">Controles deslizantes de volume de vidro no estilo ColorOS</string>
     <string name="coloros_experience_lockscreen_glass_title">Vidro na tela de bloqueio</string>
@@ -1723,15 +1750,27 @@
     <string name="dynamic_island_landscape_top_summary">Mostrar a ilha na parte superior da tela no modo paisagem, em vez de ao lado da câmera, na lateral</string>
     <string name="dynamic_island_status_glow_title">Halo de status</string>
     <string name="dynamic_island_status_glow_summary">Passar uma luz no estilo ColorOS ao redor da ilha quando a faixa ou o evento mudar</string>
+    <string name="dynamic_island_cos_style_title">Estilo ColorOS</string>
+    <string name="dynamic_island_cos_style_summary">Cartões de vidro e o cartão de mídia no estilo ColorOS. Também em Experiência ColorOS</string>
     <string name="dynamic_island_popup_color_mode_title">Fundo do pop-up</string>
     <string name="dynamic_island_popup_color_mode_summary">Escolha a aparência dos pop-ups expandidos: padrão, papel de parede desfocado ou preto sólido</string>
     <string name="dynamic_island_popup_color_mode_entry_default">Padrão</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">Desfoque</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">Preto sólido</string>
+    <string name="dynamic_island_cards_title">Cartões</string>
+    <string name="dynamic_island_cover_cutout_title">Cobrir o recorte da câmera</string>
+    <string name="dynamic_island_cover_cutout_summary">Abrir os cartões sobre a câmera em vez de abaixo dela</string>
+    <string name="dynamic_island_card_top_offset_title">Deslocamento superior</string>
+    <string name="dynamic_island_card_side_margin_title">Margem esquerda e direita</string>
+    <string name="dynamic_island_card_padding_title">Espaçamento interno</string>
+    <string name="dynamic_island_card_padding_summary">Espaço extra dentro dos cartões</string>
+    <string name="dynamic_island_redesigned_media_title">Cartão de mídia redesenhado</string>
+    <string name="dynamic_island_redesigned_media_summary">Mostrar o app em reprodução e seus botões extras, como favoritar e aleatório</string>
     <!-- Shade style -->
     <string name="shade_color_style_title">Estilo do painel</string>
     <string name="shade_color_style_summary">Escolha a aparência do painel de notificações e da tela de desbloqueio</string>
     <string name="shade_color_style_summary_coloros">Sempre translúcido enquanto o estilo ColorOS do painel de Configurações rápidas estiver selecionado</string>
+    <string name="shade_color_style_summary_liquid_glass">Sempre translúcido enquanto o Liquid Glass estiver ativado</string>
     <string name="shade_color_style_aosp">Cores padrão do Android</string>
     <string name="shade_color_style_glass">Painel translúcido e fosco que deixa o papel de parede aparecer</string>
     <string name="shade_color_style_tinted">Painel com tom da cor de destaque, com ou sem desfoque</string>
