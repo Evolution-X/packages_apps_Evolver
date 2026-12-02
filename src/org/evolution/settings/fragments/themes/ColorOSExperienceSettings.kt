@@ -93,6 +93,7 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
             // Also switched from the Dynamic Island page.
             Part("cos_island", defaultOn = true),
             Part("cos_volume"),
+            Part("cos_mobile_icons"),
             Part("cos_lockscreen_glass"),
             Part("cos_shade"),
         )
