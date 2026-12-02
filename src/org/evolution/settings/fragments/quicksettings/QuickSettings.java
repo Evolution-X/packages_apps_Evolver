@@ -77,7 +77,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
     private SwitchPreferenceCompat mShowRingerMode;
     private SystemSettingListPreference mQsHeaderClockStyle;
     private SystemSettingSwitchPreference mCompactMediaPlayer;
-    private SystemSettingSwitchPreference mMediaWaveformSeekBar;
+    private Preference mMediaWaveformSeekBar;
 //    private SystemSettingSwitchPreference mQsWidgetIosMusic;
 //    private SystemSettingSwitchPreference mQsWidgetPanel;
 //    private SystemSettingSwitchPreference mQsWidgetSliderCorner;
@@ -94,7 +94,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
         final PreferenceCategory brightnessCategory = findPreference(QS_BRIGHTNESS_CATEGORY);
         final PreferenceCategory tileCategory = findPreference(QS_LAYOUT_CATEGORY);
 
-        mMediaWaveformSeekBar = (SystemSettingSwitchPreference) findPreference(KEY_MEDIA_WAVEFORM_SEEKBAR);
+        mMediaWaveformSeekBar = findPreference(KEY_MEDIA_WAVEFORM_SEEKBAR);
         if (mMediaWaveformSeekBar != null) {
             mMediaWaveformSeekBar.setOnPreferenceChangeListener(this);
         }
