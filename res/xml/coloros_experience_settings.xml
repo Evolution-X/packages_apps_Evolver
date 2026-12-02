@@ -46,6 +46,13 @@
             android:summary="@string/coloros_experience_volume_summary"
             android:defaultValue="false" />
 
+        <!-- Mobile icons -->
+        <org.evolution.settings.preferences.SecureSettingSwitchPreference
+            android:key="cos_mobile_icons"
+            android:title="@string/coloros_experience_mobile_icons_title"
+            android:summary="@string/coloros_experience_mobile_icons_summary"
+            android:defaultValue="false" />
+
         <!-- Lock screen glass -->
         <org.evolution.settings.preferences.SecureSettingSwitchPreference
             android:key="cos_lockscreen_glass"
