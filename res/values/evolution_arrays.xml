@@ -1796,4 +1796,23 @@
         <item>Extra Bold</item>
         <item>Black</item>
     </string-array>
+
+    <!-- Media seek bar style (Settings.System.MEDIA_WAVEFORM_SEEKBAR) -->
+    <string-array name="media_seekbar_style_entries" translatable="false">
+        <item>@string/media_seekbar_style_default</item>
+        <item>@string/media_seekbar_style_waveform</item>
+        <item>@string/media_seekbar_style_glowing</item>
+        <item>@string/media_seekbar_style_gradient_wave</item>
+        <item>@string/media_seekbar_style_cos</item>
+        <item>@string/media_seekbar_style_comet_trail</item>
+    </string-array>
+
+    <string-array name="media_seekbar_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
 </resources>
