@@ -761,6 +761,9 @@
     <string name="qs_style_preview_off">Вимкнути</string>
     <string name="qs_panel_style_card">Картка</string>
     <string name="qs_panel_style_classic">Класичний</string>
+    <string name="qs_panel_style_coloros_shade_title">Використовувати також шторку ColorOS?</string>
+    <string name="qs_panel_style_coloros_shade_message">Панель ColorOS працює з будь-якою темою оформлення. Вона додає ефект скла під панеллю та картками сповіщень. Згодом це можна змінити в розділі «Теми» — «ColorOS experience».</string>
+    <string name="qs_panel_style_coloros_shade_use">Використовуй це</string>
     <string name="qs_remix_style_title">Стиль «ремікс»</string>
     <string name="quick_settings_layout_category_title">Макет</string>
     <!-- Shade blur -->
@@ -1364,9 +1367,11 @@
     <string name="liquid_glass_summary">Відображайте розмиті поверхні як скло з підсвіченим краєм</string>
     <string name="liquid_glass_use_title">Використовуйте рідке скло</string>
     <string name="liquid_glass_use_summary">Перетворіть матові поверхні в системі — наприклад картки в Dynamic Island — на скляні.</string>
+    <string name="liquid_glass_use_summary_no_blur">Потрібне розмиття шторки — у розділі «Швидкі налаштування»</string>
     <string name="liquid_glass_style_title">Стиль</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_style_summary">Вигляд «%s» для скляних поверхонь. Шторка ColorOS має власний перемикач у розділі «ColorOS Experience»</string>
     <string name="liquid_glass_refraction_title">Заломлення</string>
     <string name="liquid_glass_refraction_summary">Наскільки край келиха вигинається в те, що лежить одразу за ним</string>
     <string name="liquid_glass_slider_style_title">Кольори повзунків</string>
@@ -1393,9 +1398,11 @@
     <string name="coloros_experience_island_title">Режим Dynamic Island</string>
     <string name="coloros_experience_island_summary">Скляні карти та карти медіа на острові в стилі ColorOS</string>
     <string name="coloros_experience_shade_title">Тінь</string>
-    <string name="coloros_experience_shade_summary">Скляний ефект і картки сповіщень у стилі ColorOS</string>
+    <string name="coloros_experience_shade_summary">Скло ColorOS для фону шторки та карток сповіщень ColorOS незалежно від вибраного стилю Liquid Glass</string>
     <string name="coloros_experience_volume_title">Панель гучності</string>
     <string name="coloros_experience_volume_summary">Напівпрозорі повзунки гучності в стилі ColorOS</string>
+    <string name="coloros_experience_mobile_icons_title">Значки мобільної мережі</string>
+    <string name="coloros_experience_mobile_icons_summary">Індикатор рівня сигналу та позначка типу мережі в рядку стану в стилі ColorOS</string>
     <string name="coloros_experience_lockscreen_glass_title">Скло екрана блокування</string>
     <string name="coloros_experience_lockscreen_glass_summary">Скляна піктограма замка та ярлики в стилі ColorOS</string>
     <!-- Volume panel style -->
@@ -1766,6 +1773,7 @@
     <string name="shade_color_style_title">Стиль штор</string>
     <string name="shade_color_style_summary">Виберіть, як виглядатимуть панель сповіщень та елементи на екрані блокування</string>
     <string name="shade_color_style_summary_coloros">Завжди прозорий, коли вибрано стиль панелі швидких налаштувань ColorOS</string>
+    <string name="shade_color_style_summary_liquid_glass">Завжди прозоре, поки нанесено «рідке скло»</string>
     <string name="shade_color_style_aosp">Кольори стандартного Android</string>
     <string name="shade_color_style_glass">Прозора матова панель, крізь яку видно шпалери</string>
     <string name="shade_color_style_tinted">Панель, тонована вашим акцентним кольором, — з розмиттям або без нього</string>
