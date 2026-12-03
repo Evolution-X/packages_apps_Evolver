@@ -30,7 +30,6 @@ import java.util.List;
 import lineageos.providers.LineageSettings;
 
 import org.evolution.settings.preferences.SecureSettingListPreference;
-import org.evolution.settings.preferences.SystemSettingListPreference;
 import org.evolution.settings.preferences.SystemSettingSwitchPreference;
 import org.evolution.settings.utils.DeviceUtils;
 import org.evolution.settings.utils.PreferenceUtils;
@@ -49,7 +48,6 @@ public class QuickSettings extends SettingsPreferenceFragment implements
     private static final String KEY_BRIGHTNESS_SLIDER_POSITION = "qs_brightness_slider_position";
     private static final String KEY_COMPACT_MEDIA_PLAYER_ENABLED = "qs_compact_media_player_mode";
     private static final String KEY_MEDIA_WAVEFORM_SEEKBAR = "media_waveform_seekbar";
-    private static final String KEY_QS_HEADER_CLOCK_STYLE = "qs_header_clock_style";
     private static final String KEY_QS_PANEL_STYLE_PAGE = "qs_panel_style_page";
     private static final String KEY_SHADE_LAYOUT = "shade_layout";
 //    private static final String KEY_QS_SHOW_MEDIA_PLAYER = "qs_show_media_player";
@@ -75,7 +73,6 @@ public class QuickSettings extends SettingsPreferenceFragment implements
     private SwitchPreferenceCompat mQsTileHaptic;
     private SwitchPreferenceCompat mShowAutoBrightness;
     private SwitchPreferenceCompat mShowRingerMode;
-    private SystemSettingListPreference mQsHeaderClockStyle;
     private SystemSettingSwitchPreference mCompactMediaPlayer;
     private Preference mMediaWaveformSeekBar;
 //    private SystemSettingSwitchPreference mQsWidgetIosMusic;
@@ -154,8 +151,6 @@ public class QuickSettings extends SettingsPreferenceFragment implements
 
         mQsPanelStylePage = findPreference(KEY_QS_PANEL_STYLE_PAGE);
         mShadeLayout = findPreference(KEY_SHADE_LAYOUT);
-        mQsHeaderClockStyle = findPreference(KEY_QS_HEADER_CLOCK_STYLE);
-        mQsHeaderClockStyle.setOnPreferenceChangeListener(this);
     }
 
     @Override
@@ -208,8 +203,7 @@ public class QuickSettings extends SettingsPreferenceFragment implements
             return true;
         } else if (preference == mCompactMediaPlayer
                 || preference == mBrightnessSliderHaptic
-                || preference == mMediaWaveformSeekBar
-                || preference == mQsHeaderClockStyle) {
+                || preference == mMediaWaveformSeekBar) {
             SystemUtils.showSystemUiRestartDialog(getActivity());
             return true;
         }
