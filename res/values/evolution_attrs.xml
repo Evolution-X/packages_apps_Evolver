@@ -22,13 +22,6 @@
         <attr name="continuousUpdates" format="boolean" />
     </declare-styleable>
 
-    <!-- Base attributes available to DeviceConfigSwitchPreference. -->
-    <declare-styleable name="DeviceConfigSwitchPreference">
-        <attr name="deviceConfigNamespace" format="string" />
-        <attr name="deviceConfigFlag" format="string" />
-        <attr name="deviceConfigDefault" format="boolean" />
-    </declare-styleable>
-
     <!-- What a PreviewStage draws behind its content. -->
     <declare-styleable name="PreviewStage">
         <attr name="previewBackdrop" format="enum">
