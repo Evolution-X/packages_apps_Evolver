@@ -25,13 +25,6 @@
             android:summary="@string/coloros_experience_media_summary"
             android:defaultValue="true" />
 
-        <!-- Dynamic Island -->
-        <androidx.preference.SwitchPreferenceCompat
-            android:key="cos_island"
-            android:title="@string/coloros_experience_island_title"
-            android:summary="@string/coloros_experience_island_summary"
-            android:persistent="false" />
-
         <!-- Shade -->
         <androidx.preference.SwitchPreferenceCompat
             android:key="cos_shade"

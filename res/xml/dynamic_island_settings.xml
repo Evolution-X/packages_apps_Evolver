@@ -67,14 +67,6 @@
             android:dependency="status_bar_show_dynamic_island"
             android:defaultValue="false" />
 
-        <!-- Same key as the Dynamic Island part of ColorOS experience -->
-        <androidx.preference.SwitchPreferenceCompat
-            android:key="cos_island"
-            android:title="@string/dynamic_island_cos_style_title"
-            android:summary="@string/dynamic_island_cos_style_summary"
-            android:dependency="status_bar_show_dynamic_island"
-            android:persistent="false" />
-
         <!-- Same key as the media seek bar style in Quick settings -->
         <org.evolution.settings.preferences.MediaSeekBarStylePreference
             android:key="media_waveform_seekbar"

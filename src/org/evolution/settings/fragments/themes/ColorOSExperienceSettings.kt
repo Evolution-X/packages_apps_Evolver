@@ -90,8 +90,6 @@ class ColorOSExperienceSettings : SettingsPreferenceFragment() {
 
         val PARTS = listOf(
             Part("cos_media", defaultOn = true),
-            // Also switched from the Dynamic Island page.
-            Part("cos_island", defaultOn = true),
             Part("cos_volume"),
             Part("cos_mobile_icons"),
             Part("cos_lockscreen_glass"),
