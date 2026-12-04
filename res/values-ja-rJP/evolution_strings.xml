@@ -761,6 +761,9 @@
     <string name="qs_style_preview_off">OFF</string>
     <string name="qs_panel_style_card">カード</string>
     <string name="qs_panel_style_classic">Android 11</string>
+    <string name="qs_panel_style_coloros_shade_title">ColorOS シェードも使用しますか？</string>
+    <string name="qs_panel_style_coloros_shade_message">ColorOS パネルはどのシェードでも動作します。ColorOS シェードを有効にすると、シェードの背景と通知カードにガラス効果が追加されます。この設定は後から「テーマ」＞「ColorOS エクスペリエンス」で変更できます。</string>
+    <string name="qs_panel_style_coloros_shade_use">使用する</string>
     <string name="qs_remix_style_title">リミックススタイル</string>
     <string name="quick_settings_layout_category_title">レイアウト</string>
     <!-- Shade blur -->
@@ -1359,9 +1362,11 @@
     <string name="liquid_glass_summary">ぼかし背景を、縁に光沢のあるガラス質感で描画します</string>
     <string name="liquid_glass_use_title">Liquid Glassを使用</string>
     <string name="liquid_glass_use_summary">Dynamic Islandのカードなど、システムのすりガラス状の表面を、ガラスの質感に変更</string>
+    <string name="liquid_glass_use_summary_no_blur">「クイック設定」の「シェードのぼかし」を有効にする必要があります</string>
     <string name="liquid_glass_style_title">スタイル</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_style_summary">グラスサーフェスの外観（%s）。ColorOS シェードは「ColorOS エクスペリエンス」に独立したスイッチがあります</string>
     <string name="liquid_glass_refraction_title">屈折</string>
     <string name="liquid_glass_refraction_summary">ガラスの縁で背景がどの程度屈折して見えるかを調整します</string>
     <string name="liquid_glass_slider_style_title">スライダーの色</string>
@@ -1385,12 +1390,12 @@
     <string name="coloros_experience_all_summary">以下のすべての項目をまとめて ON / OFF にします</string>
     <string name="coloros_experience_media_title">メディアライト</string>
     <string name="coloros_experience_media_summary">アイランドのグロー、メディアカードライト、シークバーライト</string>
-    <string name="coloros_experience_island_title">Dynamic Island</string>
-    <string name="coloros_experience_island_summary">ColorOS スタイルのガラスカードとアイランド上のメディアカード</string>
     <string name="coloros_experience_shade_title">シェード</string>
-    <string name="coloros_experience_shade_summary">ColorOS スタイルのガラスシェードと通知カード</string>
+    <string name="coloros_experience_shade_summary">Liquid Glass のスタイルにかかわらず、シェードの背景と通知カードに ColorOS グラスを適用します</string>
     <string name="coloros_experience_volume_title">音量パネル</string>
     <string name="coloros_experience_volume_summary">ColorOS スタイルのガラス音量スライダー</string>
+    <string name="coloros_experience_mobile_icons_title">モバイルアイコン</string>
+    <string name="coloros_experience_mobile_icons_summary">ColorOS スタイルのステータスバーの電波強度バーとネットワーク種別ラベルを使用します</string>
     <string name="coloros_experience_lockscreen_glass_title">ロック画面のガラス</string>
     <string name="coloros_experience_lockscreen_glass_summary">ColorOS スタイルのガラスロックアイコンとショートカット</string>
     <!-- Volume panel style -->
@@ -1737,8 +1742,6 @@
     <string name="dynamic_island_landscape_top_summary">横向き時に、カメラの横ではなく画面上部にアイランドを表示します</string>
     <string name="dynamic_island_status_glow_title">光のステータス</string>
     <string name="dynamic_island_status_glow_summary">トラックやイベントが変わったときに、アイランドの周囲にColorOS風の光を流します</string>
-    <string name="dynamic_island_cos_style_title">ColorOS スタイル</string>
-    <string name="dynamic_island_cos_style_summary">ColorOS スタイルのガラス調カードとメディアカード。ColorOS エクスペリエンスにもあります</string>
     <string name="dynamic_island_popup_color_mode_title">ポップアップの背景</string>
     <string name="dynamic_island_popup_color_mode_summary">展開時のポップアップの外観を選択：デフォルト、壁紙のぼかし、または単色ブラック</string>
     <string name="dynamic_island_popup_color_mode_entry_default">既定</string>
@@ -1757,6 +1760,7 @@
     <string name="shade_color_style_title">通知シェードのスタイル</string>
     <string name="shade_color_style_summary">通知シェードとロック画面の通知表示の見た目を選択します</string>
     <string name="shade_color_style_summary_coloros">ColorOS のクイック設定スタイルを選択している場合、常にクリアスタイルが適用されます</string>
+    <string name="shade_color_style_summary_liquid_glass">Liquid Glass が オンの間は常に「クリア」になります</string>
     <string name="shade_color_style_aosp">Android のストックカラー</string>
     <string name="shade_color_style_glass">壁紙が透けて見える、すりガラス風のクリアパネル</string>
     <string name="shade_color_style_tinted">アクセントカラーで色付けされたパネル（ぼかしの有無を選択可能）</string>
