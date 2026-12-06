@@ -1197,6 +1197,9 @@
     <string name="pif_fetch_pixel_beta">Fetch Pixel fingerprint</string>
     <string name="pif_fetched_model">Fetched fingerprint for %s</string>
     <string name="pif_imported_as">Imported as %s</string>
+    <string name="pif_file_too_large">Config file is too large</string>
+    <string name="pif_not_a_config">Not a valid PIF config</string>
+    <string name="pif_write_failed">Could not save config</string>
     <string name="pif_delete_title">Delete %s?</string>
     <string name="pif_delete_message">This configuration file will be permanently removed.</string>
     <string name="pif_wipe_playstore_title">Clear Play Store data?</string>
@@ -1296,6 +1299,8 @@
     <string name="ts_target_list_imported">Target list imported</string>
     <string name="ts_target_list_invalid">Target list rejected near: %s</string>
     <string name="ts_failed">Failed: %s</string>
+    <string name="ts_file_too_large">File is too large</string>
+    <string name="ts_write_failed">Could not save to settings</string>
     <string name="ts_footer_body">A keybox is fetched and kept valid automatically. The revocation status is checked every 24 hours, and a new keybox is fetched from the official source if the current one is revoked or suspended.\n\nFor manual setup:\n1. Tap \"Fetch latest keybox\" to download one automatically, or import your own from a trusted source.\n2. Open \"Manage target apps\" and select the apps that require integrity checks.\n3. Set target mode to \"Leaf\" if your device has a working TEE; otherwise leave it as Auto.\n4. Recheck your Play Integrity status.\n\nNote: If no valid latest keybox is available, auto-fetch is paused for 24 hours before retrying. Always delete the existing keybox before importing a new one.</string>
     <string name="ts_patch_date_hint" translatable="false">e.g. 2026-07-05, YYYY-MM-05, YYYY-MM-DD, today, or per-package blocks</string>
     <string name="ts_patch_resolves_to" translatable="false">Resolves to %1$s</string>
