@@ -10,7 +10,7 @@
     <!-- Categories -->
     <string name="themes_title">السمات</string>
     <string name="themes_summary">محرك Monet والخطوط والأيقونات والحركات</string>
-    <string name="lock_screen_title">شاشه القفل</string>
+    <string name="lock_screen_title">شاشة القفل</string>
     <string name="lock_screen_summary">الواجهة وميزة «قيد التشغيل الآن» وبصمة الإصبع</string>
     <string name="status_bar_title">شريط الحالة</string>
     <string name="status_bar_summary">الإيماءات والأيقونات والشعار والحواف</string>
@@ -53,6 +53,7 @@
     <string name="screen_off_animation_iris">Iris</string>
     <string name="screen_off_animation_desaturate">إزالة التشبع</string>
     <string name="screen_off_animation_shutter">مصراع</string>
+    <string name="screen_off_animation_blackhole">الثقب الأسود</string>
     <string name="themes_udfps_animation_title">الرسوم المتحركة الخصيصة بحساس بصمة اصبع اليد تحت الشاشة</string>
     <string name="themes_udfps_animation_summary">تعيين نمط حركة بصمة الإصبع تحت الشاشة</string>
     <string name="dialog_blur_title">ضبابية مربعات الحوار والتنبيهات المنبثقة</string>
@@ -563,6 +564,12 @@
     <string name="dynamic_bar_haptics_summary">اهتزاز خفيف عند النقر على الشريحة</string>
     <string name="dynamic_bar_chip_morph">حركة التحوّل</string>
     <string name="dynamic_bar_chip_morph_summary">توسيع الشريحة إلى لوحتها وطيّها عند الإغلاق</string>
+    <string name="dynamic_bar_center_island">وضع الجزيرة الديناميكية</string>
+    <string name="dynamic_bar_center_island_summary">لفّ الشريحة حول الكاميرا الأمامية على شكل كبسولة سوداء، مع محتوى حي على الجانبين</string>
+    <string name="dynamic_bar_card_style">نمط البطاقة</string>
+    <string name="dynamic_bar_card_style_frosted">زجاج مصنفر</string>
+    <string name="dynamic_bar_card_style_shade">مطابقة لوحة الإشعارات</string>
+    <string name="dynamic_bar_card_style_black">أسود خالص</string>
     <string name="dynamic_bar_keyguard_battery_chip_disabled">لا تُظهر أبداً</string>
     <string name="dynamic_bar_keyguard_battery_chip_charging">أثناء الشحن فقط</string>
     <string name="dynamic_bar_keyguard_battery_chip_always">الإظهار دائمًا</string>
@@ -573,6 +580,25 @@
     <string name="dynamic_bar_event_call_summary">المكالمات الواردة والنشطة</string>
     <string name="dynamic_bar_event_media">تشغيل الوسائط</string>
     <string name="dynamic_bar_event_media_summary">الموسيقى قيد التشغيل وعناصر التحكم بالصوت</string>
+    <string name="dynamic_bar_event_lyrics">كلمات الأغاني</string>
+    <string name="dynamic_bar_event_lyrics_summary">كلمات أغانٍ متزامنة في بطاقة الوسائط الموسعة</string>
+    <string name="dynamic_bar_lyrics_title">كلمات الأغاني</string>
+    <string name="dynamic_bar_lyrics_settings_summary">اللغة والشاشة وخوادم كلمات الأغاني</string>
+    <string name="dynamic_bar_lyrics_language">لغة كلمات الأغاني</string>
+    <string name="dynamic_bar_lyrics_language_original">الأصلية</string>
+    <string name="dynamic_bar_lyrics_language_romanized">بالأحرف اللاتينية</string>
+    <string name="dynamic_bar_lyrics_language_translated">ترجمة</string>
+    <string name="dynamic_bar_lyrics_translate_to">ترجمة إلى</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">لغة النظام (%1$s)</string>
+    <string name="dynamic_bar_lyrics_device_languages">لغات الجهاز</string>
+    <string name="dynamic_bar_lyrics_device_languages_summary">نزّل لغات أغانيك لترجمة كلماتها دون إرسال الكلمات إلى أي مكان</string>
+    <string name="dynamic_bar_lyrics_online_translation">ترجمة عبر الإنترنت</string>
+    <string name="dynamic_bar_lyrics_online_translation_summary">عند عدم تثبيت مترجم على الجهاز، أرسل كلمات الأغاني إلى Google Translate</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on">إبقاء الشاشة قيد التشغيل</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on_summary">أثناء عرض البطاقة الموسعة كلمات أغنية قيد التشغيل</string>
+    <string name="dynamic_bar_lyrics_sources">خوادم كلمات أغانٍ مخصصة</string>
+    <string name="dynamic_bar_lyrics_sources_message">تُسأل قبل lrclib.net وبالترتيب. أدخل عناوين https مفصولة بفواصل منقوطة: عنوان أساسي يستجيب لـ/v1/lyrics و/v2/lyrics، أو عنوان ينتهي بـ/lyrics. يتلقى كل خادم اسم الأغنية والفنان ومدتها والتطبيق لكل أغنية.</string>
+    <string name="dynamic_bar_lyrics_sources_none">لا شيء، lrclib.net فقط</string>
     <string name="dynamic_bar_event_notification">الإشعارات</string>
     <string name="dynamic_bar_event_notification_summary">تنبيهات الإشعارات الواردة</string>
     <string name="dynamic_bar_compact_notifications">إشعارات مضغوطة</string>
@@ -718,6 +744,14 @@
     <string name="qs_brightness_slider_shape_title">شكل شريط السطوع</string>
     <string name="media_waveform_seekbar_title">شريط تقدم بشكل موجي</string>
     <string name="media_waveform_seekbar_summary">إظهار تأثير موجي متحرك لتقدم تشغيل الوسائط</string>
+    <!-- Media seek bar style -->
+    <string name="media_seekbar_style_title">نمط شريط التقدّم في الوسائط</string>
+    <string name="media_seekbar_style_default">الإفتراضي</string>
+    <string name="media_seekbar_style_waveform">موجة صوتية</string>
+    <string name="media_seekbar_style_glowing">متوهّج</string>
+    <string name="media_seekbar_style_gradient_wave">موجة متدرّجة</string>
+    <string name="media_seekbar_style_cos">ColorOS</string>
+    <string name="media_seekbar_style_comet_trail">أثر المذنّب</string>
     <string name="floating_rotation_button_title">زر تدوير عائم</string>
     <string name="floating_rotation_button_summary">إظهار زر عائم للتدوير عند تغير اتجاه الجهاز</string>
     <!-- Quick settings -->
@@ -727,8 +761,23 @@
     <string name="qs_style_preview_off">متوقف</string>
     <string name="qs_panel_style_card">بطاقة</string>
     <string name="qs_panel_style_classic">كلاسيكي</string>
+    <string name="qs_panel_style_coloros_shade_title">هل تريد استخدام لوحة إشعارات ColorOS أيضًا؟</string>
+    <string name="qs_panel_style_coloros_shade_message">تعمل لوحة ColorOS مع أي لوحة إشعارات. تضيف لوحة ColorOS زجاجها خلف لوحة الإشعارات وبطاقات إشعاراتها. يمكنك تغيير ذلك لاحقًا ضمن السمات، تجربة ColorOS.</string>
+    <string name="qs_panel_style_coloros_shade_use">استخدامها</string>
     <string name="qs_remix_style_title">نمط Remix</string>
     <string name="quick_settings_layout_category_title">تخطيط</string>
+    <!-- Shade blur -->
+    <string name="qs_shade_blur_title">تمويه لوحة الإشعارات</string>
+    <string name="qs_shade_blur_summary">تمويه خلف الإعدادات السريعة والإشعارات. عند إيقافه تصبح اللوحات صلبة. تبقى التمويهات الأخرى كما هي</string>
+    <!-- Shade layout -->
+    <string name="shade_layout_title">تخطيط لوحة الإشعارات</string>
+    <string name="shade_layout_combined">مدمج</string>
+    <string name="shade_layout_split">مقسّم</string>
+    <string name="shade_layout_combined_summary">اسحب لأسفل من أي مكان في أعلى الشاشة لفتح الإعدادات السريعة والإشعارات معًا.</string>
+    <string name="shade_layout_split_summary">اسحب لأسفل من الزاوية العلوية اليمنى لفتح الإعدادات السريعة، أو من أي مكان آخر في أعلى الشاشة لفتح الإشعارات. اسحب جانبيًا للتبديل بينهما.</string>
+    <string name="shade_layout_split_area_title">منطقة سحب الإعدادات السريعة</string>
+    <string name="shade_layout_split_area_summary">مقدار شريط الحالة، من الحافة اليمنى، الذي يفتح الإعدادات السريعة</string>
+    <string name="shade_layout_quick_pulldown_unavailable">غير متاح مع تخطيط لوحة الإشعارات المقسّمة</string>
     <string name="quick_settings_tile_label_hide_title">إخفاء التسمية</string>
     <string name="quick_settings_tile_label_hide_summary">إظهار الأيقونة فقط في البلاطة</string>
     <string name="qs_coloros_media_art_fill_title">تعبئة بطاقة الوسائط بصورة الغلاف</string>
@@ -840,7 +889,7 @@
     <string name="quick_settings_data_usage_title">استخدام البيانات</string>
     <string name="quick_settings_data_usage_summary">عرض استخدام البيانات في تذييل الإعدادات السريعة</string>
     <string name="quick_settings_data_usage_window_title">فترة استخدام البيانات</string>
-    <string name="quick_settings_lock_screen_category">شاشه القفل</string>
+    <string name="quick_settings_lock_screen_category">شاشة القفل</string>
     <string name="quick_settings_secure_lock_screen_title">سحب الإعدادات السريعة على شاشة القفل الآمنة</string>
     <string name="quick_settings_secure_lock_screen_summary">السماح بالسحب لأسفل على شاشة القفل لفتح الإعدادات السريعة</string>
     <string name="quick_settings_require_unlock_title">تتطلب البلاطات الآمنة فتح القفل</string>
@@ -1116,6 +1165,32 @@
     <string name="ts_keybox_installed">Keybox مثبت</string>
     <string name="ts_keybox_imported">تم استيراد Keybox بنجاح</string>
     <string name="ts_keybox_exported">تم حفظ الـkeybox</string>
+    <!-- TrickyStore: keybox details -->
+    <string name="ts_kb_details_title">تفاصيل Keybox</string>
+    <string name="ts_kb_manufacturer">صادر لـ</string>
+    <string name="ts_kb_manufacturer_unknown">غير مذكور في الشهادات</string>
+    <string name="ts_kb_source_rkp">من معلومات تزويد RKP الموقّعة من Google</string>
+    <string name="ts_kb_source_subject">من موضوع الشهادة</string>
+    <string name="ts_kb_source_subject_org">من موضوع الشهادة (O=%1$s)</string>
+    <string name="ts_kb_source_org_only">تشير الشهادات إلى المؤسسة %1$s</string>
+    <string name="ts_kb_source_none">عادةً لا تذكر صناديق مفاتيح Keybox الصادرة من Google الشركة المصنّعة للجهاز</string>
+    <string name="ts_kb_tee_vendor">مورّد TEE</string>
+    <string name="ts_kb_security_level">مستوى الأمان</string>
+    <string name="ts_kb_level_strongbox">StrongBox</string>
+    <string name="ts_kb_level_tee">TEE</string>
+    <string name="ts_kb_level_software">برمجي (AOSP)</string>
+    <string name="ts_kb_level_unknown">غير مذكور</string>
+    <string name="ts_kb_level_note">من موضوع الشهادة الوسيطة</string>
+    <string name="ts_kb_level_software_note">لا يمكن لصندوق مفاتيح التصديق البرمجي Keybox اجتياز التحقق القوي</string>
+    <string name="ts_kb_root">جذر التصديق</string>
+    <string name="ts_kb_root_unknown">ليس جذر تصديق معروفًا من Google</string>
+    <string name="ts_kb_rkp_title">%1$s · معلومات تزويد RKP</string>
+    <string name="ts_kb_rkp_certs">صدر نحو %1$d من الشهادات خلال آخر 30 يومًا</string>
+    <string name="ts_kb_rkp_issue">غير مقروء جزئيًا: %1$s</string>
+    <string name="ts_kb_cert_attest_key">%1$s · مفتاح التصديق (%2$s)</string>
+    <string name="ts_kb_cert_intermediate">%1$s · شهادة وسيطة (%2$s)</string>
+    <string name="ts_kb_cert_root">%1$s · شهادة جذر (%2$s)</string>
+    <string name="ts_kb_cert_note">الرقم التسلسلي %1$s · صالح من %2$s إلى %3$s</string>
     <string name="ts_keybox_extract_failed">تعذّرت قراءة keybox من هذا الملف: %s</string>
     <string name="ts_wipe_playstore_message">يخزن متجر Play أحكام السلامة مؤقتًا. هل تريد محو بياناته الآن لتفعيل المفتاح الجديد فورًا؟ سيؤدي ذلك إلى تسجيل خروجك ومحو ذاكرته المؤقتة وقائمة التنزيلات.</string>
     <string name="ts_delete_keybox_title">حذف Keybox؟</string>
@@ -1254,7 +1329,7 @@
     <string name="lock_glymps_footer_text">📁 المجلد المحلي: /sdcard/Glymps\n\n⚠ قد تلاحظ الأجهزة منخفضة المواصفات بعض البطء.\n\n🎨 نصيحة: استخدم لون تمييز مخصصًا في إعدادات Monet للحصول على ألوان مستقرة.</string>
     <string name="lock_glymps_preview_title">معاينة الخلفية</string>
     <string name="lock_glymps_preview_summary">خلفيتا شاشة القفل والشاشة الرئيسية الحاليتان</string>
-    <string name="lock_glymps_lock_screen">شاشه القفل</string>
+    <string name="lock_glymps_lock_screen">شاشة القفل</string>
     <string name="lock_glymps_home_screen">شاشة الرئيسية</string>
     <string name="lock_glymps_apply_now">تطبيق خلفية جديدة</string>
     <string name="lock_glymps_applying">جارٍ التطبيق…</string>
@@ -1287,11 +1362,16 @@
     <string name="liquid_glass_summary">عرض الأسطح الضبابية كزجاج بحافة مضيئة</string>
     <string name="liquid_glass_use_title">استخدام Liquid Glass</string>
     <string name="liquid_glass_use_summary">حوّل أسطح النظام الضبابية، مثل بطاقات الجزيرة الديناميكية، إلى زجاج</string>
+    <string name="liquid_glass_use_summary_no_blur">يتطلب تمويه لوحة الإشعارات، ضمن الإعدادات السريعة</string>
     <string name="liquid_glass_style_title">النمط</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_style_summary">مظهر %s للأسطح الزجاجية. لوحة إشعارات ColorOS مفتاح مستقل ضمن تجربة ColorOS</string>
     <string name="liquid_glass_refraction_title">الانكسار</string>
     <string name="liquid_glass_refraction_summary">مدى انحناء حافة الزجاج فيما يقع خلفها مباشرةً</string>
+    <string name="liquid_glass_slider_style_title">ألوان أشرطة التمرير</string>
+    <string name="liquid_glass_slider_style_theme">السمة</string>
+    <string name="liquid_glass_slider_style_ios">iOS</string>
     <string name="liquid_glass_shade_category">لوحة الإشعارات</string>
     <string name="liquid_glass_dual_tone_title">تظليل ثنائي اللون</string>
     <string name="liquid_glass_dual_tone_summary">تلوين خفيف خلف الإشعارات لتمييزها عن الإعدادات السريعة</string>
@@ -1303,6 +1383,29 @@
     <string name="liquid_glass_tab_bar_mode_off">متوقف</string>
     <string name="liquid_glass_tab_bar_mode_glass">زجاجي</string>
     <string name="liquid_glass_tab_bar_mode_float">عائم</string>
+    <!-- ColorOS experience -->
+    <string name="coloros_experience_title">تجربة ColorOS</string>
+    <string name="coloros_experience_summary">أضواء وحركات بأسلوب ColorOS</string>
+    <string name="coloros_experience_all_title">استخدام جميع ميزات ColorOS</string>
+    <string name="coloros_experience_all_summary">تفعيل أو إيقاف كل قسم أدناه دفعة واحدة</string>
+    <string name="coloros_experience_media_title">أضواء الوسائط</string>
+    <string name="coloros_experience_media_summary">توهّج وإضاءة بطاقة الوسائط وإضاءة شريط التقدّم في الجزيرة</string>
+    <string name="coloros_experience_shade_title">لوحة الإشعارات</string>
+    <string name="coloros_experience_shade_summary">زجاج ColorOS خلف لوحة الإشعارات وبطاقات إشعارات ColorOS، أيًا كان نمط الزجاج السائل</string>
+    <string name="coloros_experience_volume_title">لوحة التحكم بالصوت</string>
+    <string name="coloros_experience_volume_summary">أشرطة تمرير مستوى الصوت الزجاجية بأسلوب ColorOS</string>
+    <string name="coloros_experience_mobile_icons_title">أيقونات الشبكة</string>
+    <string name="coloros_experience_mobile_icons_summary">أشرطة الإشارة وملصق نوع الشبكة في شريط الحالة بأسلوب ColorOS</string>
+    <string name="coloros_experience_lockscreen_glass_title">زجاج شاشة القفل</string>
+    <string name="coloros_experience_lockscreen_glass_summary">أيقونة القفل الزجاجية والاختصارات بأسلوب ColorOS</string>
+    <!-- Volume panel style -->
+    <string name="volume_panel_style_title">نمط لوحة مستوى الصوت</string>
+    <string name="volume_panel_style_summary">مظهر لوحة مستوى الصوت</string>
+    <string name="volume_panel_style_stock">الأصلي</string>
+    <string name="volume_panel_style_expandable">قابلة للتوسيع</string>
+    <string name="volume_panel_style_oneui">One UI</string>
+    <string name="volume_panel_style_myui">MyUI</string>
+    <string name="volume_panel_style_coloros">ColorOS</string>
     <!-- Fonts -->
     <string name="font_styles_title">أنماط الخطوط</string>
     <string name="font_styles_summary">تغيير نمط خط النظام</string>
@@ -1492,6 +1595,15 @@
     <string name="hardware_keys_action_notifications_panel">تبديل لوحة الإشعارات</string>
     <string name="hardware_keys_action_expand_qs_panel">توسيع الإعدادات السريعة</string>
     <string name="hardware_keys_action_ringer_modes">تغيير وضع الرنين</string>
+    <string name="hardware_keys_action_power_menu">قـائمة التشغيل</string>
+    <string name="hardware_keys_action_contextual_search">الدائرة للبحث</string>
+    <string name="hardware_keys_action_silence_call">كتم صوت المكالمة الواردة</string>
+    <string name="hardware_keys_action_launch_app">فتح تطبيق</string>
+    <string name="launch_app_summary">فتح <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="launch_app_shortcut_summary">فتح <xliff:g id="app" example="Chrome">%1$s</xliff:g>: <xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">لم يتم اختيار تطبيق</string>
+    <string name="launch_app_not_installed">التطبيق غير مثبّت</string>
+    <string name="launch_app_shortcuts_a11y">اختصارات <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
     <!-- Gestures -->
     <string name="three_fingers_swipe_title">سحب بثلاثة أصابع</string>
     <string name="shake_gestures_enabled_title">إيماءات الهز</string>
@@ -1514,7 +1626,7 @@
     <string name="charging_animation_style_title">نوع التأثير</string>
     <string name="charging_plug_animation_category_title">حركة التوصيل بالشاحن</string>
     <string name="charging_plug_animation_title">حركة التوصيل بالشاحن</string>
-    <string name="charging_preview_mode_lock">شاشه القفل</string>
+    <string name="charging_preview_mode_lock">شاشة القفل</string>
     <string name="charging_preview_mode_plug">التوصيل</string>
     <string name="charging_plug_default_hint">تُعرض حركة التوصيل الافتراضية على شاشة القفل ولا تتم معاينتها هنا.</string>
     <string name="charging_plug_preview_label">قيد الشحن</string>
@@ -1608,6 +1720,24 @@
     <string name="dynamic_island_live_scores_summary">عرض نتائج الرياضة المباشرة في الجزيرة للتطبيقات التي ترسل إشعارات النتائج المباشرة.</string>
     <string name="dynamic_island_lyrics_title">عرض كلمات الأغاني</string>
     <string name="dynamic_island_lyrics_summary">عرض كلمات الأغاني للتطبيقات المدعومة في بطاقة أسفل بطاقة الموسيقى في الجزيرة</string>
+    <string name="dynamic_island_lockscreen_title">شاشة القفل</string>
+    <string name="dynamic_island_lockscreen_summary">إظهار الجزيرة على شاشة القفل</string>
+    <string name="dynamic_island_unlock_title">فتح القُفْل</string>
+    <string name="dynamic_island_unlock_summary">عرض حركة قصيرة في الجزيرة عند فتح الجهاز بالوجه أو بصمة الإصبع</string>
+    <string name="dynamic_island_notifications_title">الإشعارات</string>
+    <string name="dynamic_island_notifications_summary">إظهار الإشعارات الجديدة في الجزيرة</string>
+    <string name="dynamic_island_ringer_title">وضع الرنين</string>
+    <string name="dynamic_island_ringer_summary">إظهار الجزيرة عند التبديل بين الصوت والاهتزاز والصامت</string>
+    <string name="dynamic_island_clipboard_title">الحافظة</string>
+    <string name="dynamic_island_clipboard_summary">إظهار الجزيرة عند نسخ شيء إلى الحافظة</string>
+    <string name="dynamic_island_timer_title">المؤقّت</string>
+    <string name="dynamic_island_timer_summary">إظهار العد التنازلي للمؤقت في الجزيرة</string>
+    <string name="dynamic_island_audio_recording_title">تسجيل الصوت</string>
+    <string name="dynamic_island_audio_recording_summary">إظهار الجزيرة أثناء تسجيل تطبيق للصوت</string>
+    <string name="dynamic_island_now_playing_title">قيد التشغيل الآن</string>
+    <string name="dynamic_island_now_playing_summary">إظهار الجزيرة عند تعرّف ميزة «قيد التشغيل الآن» على أغنية</string>
+    <string name="dynamic_island_recent_apps_title">التطبيقات الأخيرة</string>
+    <string name="dynamic_island_recent_apps_summary">إظهار الجزيرة عند التبديل بين التطبيقات الأخيرة</string>
     <string name="dynamic_island_customization_title">تخصيص الجزيرة الديناميكية</string>
     <string name="dynamic_island_width_scale_title">مقياس العرض</string>
     <string name="dynamic_island_height_scale_title">مقياس الارتفاع</string>
@@ -1615,17 +1745,27 @@
     <string name="dynamic_island_offset_y_title">الإزاحة الرأسية</string>
     <string name="dynamic_island_landscape_top_title">الإبقاء في الأعلى في الوضع الأفقي</string>
     <string name="dynamic_island_landscape_top_summary">عرض الجزيرة في أعلى الشاشة في الوضع الأفقي بدلاً من جانب الكاميرا</string>
-    <string name="dynamic_island_coloros_style_title">نمط ColorOS</string>
-    <string name="dynamic_island_coloros_style_summary">توسّع الجزيرة من فتحة الكاميرا واستخدام بطاقات بنمط ColorOS</string>
+    <string name="dynamic_island_status_glow_title">توهّج الحالة</string>
+    <string name="dynamic_island_status_glow_summary">تمرير ضوء بأسلوب ColorOS حول الجزيرة عند تغيّر المقطع أو الحدث</string>
     <string name="dynamic_island_popup_color_mode_title">خلفية النوافذ المنبثقة</string>
     <string name="dynamic_island_popup_color_mode_summary">اختيار مظهر النوافذ المنبثقة الموسعة: تلقائي، أو خلفية ضبابية، أو أسود صلب</string>
     <string name="dynamic_island_popup_color_mode_entry_default">الإفتراضي</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">الضبابية</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">أسود صلب</string>
+    <string name="dynamic_island_cards_title">البطاقات</string>
+    <string name="dynamic_island_cover_cutout_title">تغطية فتحة الكاميرا</string>
+    <string name="dynamic_island_cover_cutout_summary">فتح البطاقات فوق الكاميرا بدلًا من أسفلها</string>
+    <string name="dynamic_island_card_top_offset_title">الإزاحة العلوية</string>
+    <string name="dynamic_island_card_side_margin_title">الهامش الأيسر والأيمن</string>
+    <string name="dynamic_island_card_padding_title">الحشو الداخلي</string>
+    <string name="dynamic_island_card_padding_summary">مساحة إضافية داخل البطاقات</string>
+    <string name="dynamic_island_redesigned_media_title">بطاقة وسائط مُعاد تصميمها</string>
+    <string name="dynamic_island_redesigned_media_summary">إظهار التطبيق قيد التشغيل وأزراره الإضافية، مثل المفضلة والخلط العشوائي</string>
     <!-- Shade style -->
     <string name="shade_color_style_title">نمط الستارة</string>
     <string name="shade_color_style_summary">اختيار مظهر ستارة الإشعارات وواجهة فتح شاشة القفل</string>
     <string name="shade_color_style_summary_coloros">شبه شفاف دائمًا أثناء اختيار نمط لوحة الإعدادات السريعة ColorOS</string>
+    <string name="shade_color_style_summary_liquid_glass">دائمًا شفاف أثناء تفعيل الزجاج السائل</string>
     <string name="shade_color_style_aosp">ألوان Android الأصلية</string>
     <string name="shade_color_style_glass">لوحة شبه شفافة سترتها تسمح بظهور خلفيتك من خلالها</string>
     <string name="shade_color_style_tinted">لوحة مظللة بلون التمييز لديك، مع ضبابية أو بدونها</string>
