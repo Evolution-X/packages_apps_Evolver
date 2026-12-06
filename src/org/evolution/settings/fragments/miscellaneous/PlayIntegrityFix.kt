@@ -24,6 +24,8 @@ import com.android.internal.logging.nano.MetricsProto
 import com.android.internal.util.evolution.PixelDeviceRepository
 import com.android.settings.R
 import com.android.settings.SettingsPreferenceFragment
+import java.nio.ByteBuffer
+import java.nio.charset.CharacterCodingException
 import java.nio.charset.StandardCharsets
 import kotlin.math.abs
 import kotlinx.coroutines.CancellationException
@@ -62,24 +64,30 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         if (result.resultCode == Activity.RESULT_OK) {
             result.data?.data?.let { uri ->
                 try {
-                    val content = requireContext().contentResolver.openInputStream(uri)?.use { input ->
-                        input.readBytes().toString(StandardCharsets.UTF_8)
-                    } ?: ""
+                    val bytes = requireContext().contentResolver.openInputStream(uri)?.use { input ->
+                        input.readNBytes(MAX_IMPORT_BYTES + 1)
+                    } ?: ByteArray(0)
+                    require(bytes.size <= MAX_IMPORT_BYTES) { getString(R.string.pif_file_too_large) }
+                    // Strict decode so binary files are refused.
+                    val content = try {
+                        StandardCharsets.UTF_8.newDecoder().decode(ByteBuffer.wrap(bytes)).toString()
+                    } catch (_: CharacterCodingException) {
+                        throw IllegalArgumentException(getString(R.string.pif_not_a_config))
+                    }
                     val normalized = normalizePifPayload(content)
-                    // Validate fingerprint before saving imported config
-                    val fp = try { JSONObject(normalized).optString("FINGERPRINT", "") } catch (_: Exception) { "" }
-                    if (fp.isNotEmpty() && !PixelDeviceRepository.isValidFingerprint(fp)) {
-                        toast(getString(R.string.pif_failed, getString(R.string.pif_invalid_fingerprint)))
-                        return@let
+                    val fp = JSONObject(normalized).optString("FINGERPRINT", "")
+                    require(fp.isNotEmpty()) { getString(R.string.pif_not_a_config) }
+                    require(PixelDeviceRepository.isValidFingerprint(fp)) {
+                        getString(R.string.pif_invalid_fingerprint)
                     }
                     val stamped = JSONObject(normalized).apply {
                         put("manually_imported", true)
                     }.toString(2)
-                    Settings.Secure.putString(
+                    check(Settings.Secure.putString(
                         requireContext().contentResolver,
                         PIF_CONFIG_KEY,
                         stamped
-                    )
+                    )) { getString(R.string.pif_write_failed) }
                     try {
                         val patch = JSONObject(normalized).optString("SECURITY_PATCH")
                         if (patch.isNotEmpty()) {
@@ -518,6 +526,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
     companion object {
         private const val TAG = "PlayIntegrityFix"
+        private const val MAX_IMPORT_BYTES = 64 * 1024
         internal const val PIF_CONFIG_KEY = "spoof_pif_config"
         private const val PIF_CONFIG_NAME = "pif.json"
         private const val VENDING_PACKAGE           = "com.android.vending"
