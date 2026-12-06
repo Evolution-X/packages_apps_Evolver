@@ -124,6 +124,7 @@ class TrickyStore : SettingsPreferenceFragment() {
         private const val KEYBOX_SOURCE_OFFICIAL     = "official"
         private const val KEYBOX_SOURCE_USER         = "user"
         private const val TARGET_KEY                 = TrickyStoreAppSettings.TARGET_KEY
+        private const val MAX_TARGETS_BYTES          = 256 * 1024
         internal const val PATCH_KEY                 = "spoof_trickystore_patch"
         // The patch level keys the framework reads, in both the text and the JSON format.
         private val PATCH_KEYS = setOf("system", "vendor", "boot", "all")
@@ -267,7 +268,7 @@ class TrickyStore : SettingsPreferenceFragment() {
                 }
                 val encoded = Base64.encodeToString(
                     xml.toByteArray(Charsets.UTF_8), Base64.NO_WRAP)
-                Settings.Secure.putString(ctx.contentResolver, KEYBOX_KEY, encoded)
+                putSecure(KEYBOX_KEY, encoded)
                 Settings.Secure.putString(
                     ctx.contentResolver, KEYBOX_SOURCE_KEY, KEYBOX_SOURCE_USER)
                 saveLastFetchedTimestamp()
@@ -307,15 +308,25 @@ class TrickyStore : SettingsPreferenceFragment() {
         return ByteArray(0)
     }
 
+    private fun readImport(uri: Uri, maxBytes: Int): String {
+        val bytes = requireContext().contentResolver.openInputStream(uri)
+            ?.use { it.readNBytes(maxBytes + 1) } ?: ByteArray(0)
+        require(bytes.size <= maxBytes) { getString(R.string.ts_file_too_large) }
+        return bytes.toString(StandardCharsets.UTF_8)
+    }
+
+    private fun putSecure(key: String, value: String) =
+        check(Settings.Secure.putString(requireContext().contentResolver, key, value)) {
+            getString(R.string.ts_write_failed)
+        }
+
     private val targetPicker = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
     ) { result ->
         if (result.resultCode != Activity.RESULT_OK) return@registerForActivityResult
         result.data?.data?.let { uri ->
             try {
-                val text = requireContext().contentResolver.openInputStream(uri)
-                    ?.use { it.readBytes().toString(StandardCharsets.UTF_8) } ?: ""
-                importTargets(text)
+                importTargets(readImport(uri, MAX_TARGETS_BYTES))
             } catch (e: Exception) {
                 toast(getString(R.string.ts_failed, e.message ?: ""))
             }
@@ -356,7 +367,7 @@ class TrickyStore : SettingsPreferenceFragment() {
                 return
             }
         }
-        Settings.Secure.putString(requireContext().contentResolver, TARGET_KEY, text)
+        putSecure(TARGET_KEY, text)
         toast(getString(R.string.ts_target_list_imported))
         refreshStatus()
     }
