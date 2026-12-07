@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.DeleteOutline
@@ -41,8 +42,20 @@ internal sealed interface PifDialog {
     object ResetAdvanced : PifDialog
     class Delete(val configName: String) : PifDialog
 
-    /** Pixel profile picker; [names] are display labels and [selected] is the preselected row. */
-    class DevicePicker(val names: List<String>, val selected: Int) : PifDialog
+    /** Fetch channel picker (Canary, Beta); [selected] is the preselected row. */
+    class Channel(val selected: Int) : PifDialog
+
+    /**
+     * Pixel profile picker; [names] are display labels, [selected] is the preselected row,
+     * [summaries] an optional second line per row and [subtitle] the Android release the
+     * list comes from, when known.
+     */
+    class DevicePicker(
+        val names: List<String>,
+        val selected: Int,
+        val summaries: List<String?>,
+        val subtitle: String?,
+    ) : PifDialog
 
     /** Offer to clear Play Store data after a new fingerprint was applied. */
     object WipePlayStore : PifDialog
@@ -61,6 +74,12 @@ internal class PifUiState {
 
     /** Security-patch age in days, null when unknown. */
     var patchAgeDays by mutableStateOf<Long?>(null)
+
+    /** True when the active config came from the Beta channel. */
+    var beta by mutableStateOf(false)
+
+    /** Android release of the active config, e.g. "Android 17 QPR1", null when unknown. */
+    var release by mutableStateOf<String?>(null)
 }
 
 internal interface PifActions {
@@ -75,6 +94,9 @@ internal interface PifActions {
 
     fun onConfirmResetAdvanced()
     fun onConfirmDelete()
+
+    /** The user picked row [index] of the [PifDialog.Channel] picker. */
+    fun onPickChannel(index: Int)
 
     /** The user picked row [index] of the [PifDialog.DevicePicker]. */
     fun onPickDevice(index: Int)
@@ -170,6 +192,13 @@ internal fun PlayIntegrityFixContent(state: PifUiState, actions: PifActions) {
                     ),
                 )
 
+                val patch = config["SECURITY_PATCH"].orEmpty()
+                val patchSummary = state.patchAgeDays?.let {
+                    stringResource(R.string.pif_patch_age, patch, it)
+                } ?: patch
+                val summary = listOfNotNull(state.release, patchSummary.ifEmpty { null })
+                    .joinToString(" \u00b7 ")
+
                 ExpressiveGroup(
                     title = stringResource(R.string.pif_active_config),
                     collapsible = true,
@@ -178,14 +207,11 @@ internal fun PlayIntegrityFixContent(state: PifUiState, actions: PifActions) {
                         item { ExpressiveRow(title = stringResource(R.string.pif_no_config)) }
                     } else {
                         val days = state.daysLeft
-                        val patch = config["SECURITY_PATCH"].orEmpty()
                         if (days != null) {
                             item {
                                 ExpressiveNavRow(
                                     title = stringResource(R.string.pif_canary_fingerprint),
-                                    summary = state.patchAgeDays?.let {
-                                        stringResource(R.string.pif_patch_age, patch, it)
-                                    } ?: patch,
+                                    summary = summary,
                                     chip = if (days < 0) stringResource(R.string.pif_expired)
                                     else stringResource(R.string.pif_days_left, days),
                                     chipTone = when {
@@ -193,6 +219,13 @@ internal fun PlayIntegrityFixContent(state: PifUiState, actions: PifActions) {
                                         days <= 7 -> ExpressiveTone.Warning
                                         else -> ExpressiveTone.Positive
                                     },
+                                )
+                            }
+                        } else if (state.beta) {
+                            item {
+                                ExpressiveNavRow(
+                                    title = stringResource(R.string.pif_beta_fingerprint),
+                                    summary = summary,
                                 )
                             }
                         }
@@ -333,8 +366,25 @@ private fun PifDialogs(state: PifUiState, actions: PifActions) {
             onDismiss = dismiss,
             destructive = true,
         )
-        is PifDialog.DevicePicker -> PifDevicePickerDialog(
+        is PifDialog.Channel -> PifChoiceDialog(
+            title = stringResource(R.string.pif_select_channel),
+            names = listOf(
+                stringResource(R.string.pif_channel_canary),
+                stringResource(R.string.pif_channel_beta),
+            ),
+            summaries = listOf(
+                stringResource(R.string.pif_channel_canary_summary),
+                stringResource(R.string.pif_channel_beta_summary),
+            ),
+            selected = dialog.selected,
+            onPick = actions::onPickChannel,
+            onDismiss = dismiss,
+        )
+        is PifDialog.DevicePicker -> PifChoiceDialog(
+            title = stringResource(R.string.pif_select_device),
+            subtitle = dialog.subtitle,
             names = dialog.names,
+            summaries = dialog.summaries,
             selected = dialog.selected,
             onPick = actions::onPickDevice,
             onDismiss = dismiss,
@@ -375,23 +425,27 @@ private fun PifDialogs(state: PifUiState, actions: PifActions) {
 }
 
 /**
- * Single-choice device list. Tapping a row only moves the selection; Select dismisses the
- * dialog and calls [onPick] with it, and stays disabled until a row is selected.
- * [selected] is the initial selection (-1 for none).
+ * Single-choice list (channels, devices). Tapping a row only moves the selection; Select
+ * dismisses the dialog and calls [onPick] with it, and stays disabled until a row is
+ * selected. [selected] is the initial selection (-1 for none), [summaries] an optional
+ * second line per row and [subtitle] a line above the list.
  */
 @Composable
-private fun PifDevicePickerDialog(
+private fun PifChoiceDialog(
+    title: String,
     names: List<String>,
     selected: Int,
     onPick: (Int) -> Unit,
     onDismiss: () -> Unit,
+    summaries: List<String?> = emptyList(),
+    subtitle: String? = null,
 ) {
     var current by rememberSaveable(names, selected) { mutableStateOf(selected) }
     ExpressiveDialog(
         onDismissRequest = onDismiss,
         title = {
             Text(
-                text = stringResource(R.string.pif_select_device),
+                text = title,
                 style = MaterialTheme.typography.headlineSmall,
             )
         },
@@ -402,11 +456,20 @@ private fun PifDevicePickerDialog(
                     .heightIn(max = 360.dp)
                     .expressiveVerticalScroll(),
             ) {
+                subtitle?.let {
+                    Text(
+                        text = it,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(start = 4.dp, end = 4.dp, bottom = 8.dp),
+                    )
+                }
                 ExpressiveGroup(title = "", horizontalInset = 0.dp) {
                     names.forEachIndexed { index, name ->
                         item {
                             ExpressiveChoiceRow(
                                 title = name,
+                                summary = summaries.getOrNull(index),
                                 selected = index == current,
                                 onClick = { current = index },
                             )
