@@ -1120,6 +1120,9 @@
     <string name="pif_fetch_pixel_beta">Отримання відбитка пальця Pixel Canary</string>
     <string name="pif_fetched_model">Отримано відбиток для %s</string>
     <string name="pif_imported_as">Імпортовано: %s</string>
+    <string name="pif_file_too_large">Файл конфігурації занадто великий</string>
+    <string name="pif_not_a_config">Недійсний файл конфігурації PIF</string>
+    <string name="pif_write_failed">Не вдалося зберегти конфігурацію</string>
     <string name="pif_delete_title">Видалити %s?</string>
     <string name="pif_delete_message">Цей файл конфігурації буде остаточно видалено.</string>
     <string name="pif_wipe_playstore_title">Очистити дані Play Store?</string>
@@ -1131,6 +1134,14 @@
     <string name="pif_select_device">Обрати пристрій</string>
     <string name="pif_recommended_suffix">Рекомендовано</string>
     <string name="pif_device_suggested">%1$s · Запропоновано</string>
+    <string name="pif_select_channel">Виберіть канал</string>
+    <string name="pif_channel_canary">Canary</string>
+    <string name="pif_channel_canary_summary">Найновіші збірки Flash Tool каналу Canary. Автоматично замінюються до закінчення терміну дії</string>
+    <string name="pif_channel_beta">Beta</string>
+    <string name="pif_channel_beta_summary">Бета-збірки OTA для розробників, зокрема для пристроїв, виключених із Canary. Автоматично оновлюються після виходу новішої бета-версії</string>
+    <string name="pif_android_version">Android %1$d</string>
+    <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
+    <string name="pif_stable_build">Стабільна збірка</string>
     <string name="pif_footer_body">Канарський відбиток перевіряється щонайбільше раз на день і замінюється автоматично після закінчення протягом двох тижнів його дії. Термін дії канарських конфігурацій закінчується приблизно за 6 тижнів з дати їх релізу - термін дії відображається в активній резюме конфігурації.\n\nДля ручного налаштування:\n1. Натисніть \"Завантажити піксельний відбиток\" і виберіть пристрій.\n2. Якщо пристрої не знайдено, імпортуйте робочу конфігурацію PIF з довіреного джерела. Конфігураційні файли не передбачені.\n3. Перевірити статус Play Цілісності.\n\nЗавжди видаляти активну конфігурацію перед імпортом нового. Завантаження простроченого налаштування PIF призведе до сильної цілісності TrickyStore навіть до кінця ключа.\n\nРозширені перекодовані:\n• Play Store ідентифікатор, залишити вимкненим доки не радимо інакше. Програма Spoofing FINGERPRINT у Play Store рідко необхідна і може спричинити проблеми.\n• Споживання SDK в Play Store — презентує SDK 32 в Play Store, щоб змусити застарілий перед Android 13 вердиктний шлях. Порушення поведінки Play Store - припиніть роботу над тестом, якщо не буде перевірено.\n• СпоСпосіб будівництва полів та властивостей системи - залиште усередину. Вони представляють собою відбитки пальців DroidGuard.\n• Споживання постачальника ключів - не видаляйте якщо використовується клавіатура, оскільки вона ігнорує атестацію клавіш.\n• Підпис Spoof ROM - експериментальний.</string>
     <string name="pif_invalid_fingerprint">Недійсний формат відбитка пальця</string>
     <string name="pif_no_devices_found">Пристроїв не знайдено</string>
@@ -1154,6 +1165,7 @@
     <string name="pif_fingerprint_spoofing">Підміна</string>
     <string name="pif_active_model">Активно: %1$s</string>
     <string name="pif_canary_fingerprint">Користувацький відбиток</string>
+    <string name="pif_beta_fingerprint">Відбиток бета-версії</string>
     <string name="pif_patch_age">Пропатчено днем пізніше</string>
     <string name="pif_days_left">Залишилось %1$d дн</string>
     <string name="pif_expired">Термін дії закінчився</string>
@@ -1198,6 +1210,8 @@
     <string name="ts_keybox_deleted">Keybox видалено</string>
     <string name="ts_target_configuration">Цільова конфігурація</string>
     <string name="ts_manage_target_apps">Керувати цільовими програмами</string>
+    <string name="ts_keybox_alerts">Сповіщення про keybox</string>
+    <string name="ts_keybox_alerts_summary">Сповіщати, коли Google відкликає keybox, закінчується термін його дії або він уже сплив</string>
     <string name="ts_auto_target">Автоматично додавати нові додатки</string>
     <string name="ts_auto_target_summary">Автоматично додавати щойно встановлені додатки до цільового списку. Магазини додатків, root- та системні інструменти, а також проксі-клієнти завжди пропускаються.</string>
     <string name="ts_no_targets">Немає налаштованих цільових додатків</string>
@@ -1209,6 +1223,8 @@
     <string name="ts_target_list_imported">Цільовий список імпортовано</string>
     <string name="ts_target_list_invalid">Список цілей відхилено біля: %s</string>
     <string name="ts_failed">Не вдалося: %s</string>
+    <string name="ts_file_too_large">Файл занадто великий</string>
+    <string name="ts_write_failed">Не вдалося зберегти в налаштуваннях</string>
     <string name="ts_footer_body">Keybox завантажується та підтримується дійсним автоматично. Статус відкликання перевіряється кожні 24 години, і новий keybox завантажується з офіційного джерела, якщо поточний відкликано або призупинено.\n\nДля налаштування вручну:\n1. Натисніть \"Fetch latest keybox\", щоб завантажити його автоматично, або імпортуйте власний із надійного джерела.\n2. Відкрийте \"Manage target apps\" та виберіть додатки, які вимагають перевірки цілісності.\n3. Встановіть цільовий режим на \"Leaf\", якщо ваш пристрій має робочий TEE; інакше залиште значення Auto.\n4. Повторно перевірте статус Play Integrity.\n\nПримітка: якщо дійсний останній keybox недоступний, автозавантаження призупиняється на 24 години перед повторною спробою. Завжди видаляйте наявний keybox перед імпортом нового.</string>
     <string name="ts_patch_stale_warning">%1$s (несвіжий, більше 12 місяців)</string>
     <string name="ts_security_patch">Дата виправлення системи безпеки</string>
