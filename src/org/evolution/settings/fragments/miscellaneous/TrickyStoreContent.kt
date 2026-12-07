@@ -51,6 +51,9 @@ internal class TsUiState {
     var targetCount by mutableStateOf(0)
     var autoTarget by mutableStateOf(true)
 
+    /** Notifications when the keybox is revoked, about to expire or expired (frameworks KeyboxAlerts). */
+    var keyboxAlerts by mutableStateOf(true)
+
     var fetchEnabled by mutableStateOf(true)
     var fetchSummary by mutableStateOf("")
     var fetching by mutableStateOf(false)
@@ -87,6 +90,7 @@ internal interface TsActions {
     fun onCheckRevocation()
     fun onManageTargets()
     fun onAutoTargetChange(enabled: Boolean)
+    fun onKeyboxAlertsChange(enabled: Boolean)
     fun onImportTargets()
     fun onEditPatch()
 
@@ -229,6 +233,14 @@ internal fun TrickyStoreContent(state: TsUiState, actions: TsActions) {
                                 chipTone = state.revocationTone,
                                 enabled = !state.revocationChecking,
                                 onClick = actions::onCheckRevocation,
+                            )
+                        }
+                        item {
+                            ExpressiveSwitchRow(
+                                titleText = stringResource(R.string.ts_keybox_alerts),
+                                summaryText = stringResource(R.string.ts_keybox_alerts_summary),
+                                isChecked = state.keyboxAlerts,
+                                onChange = actions::onKeyboxAlertsChange,
                             )
                         }
                     }
