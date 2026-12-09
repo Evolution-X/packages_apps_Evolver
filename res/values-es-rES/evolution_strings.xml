@@ -20,7 +20,7 @@
     <string name="power_menu_title">Menú de apagado</string>
     <string name="power_menu_summary">Acciones, pantalla de bloqueo</string>
     <string name="miscellaneous_title">Varios</string>
-    <string name="miscellaneous_summary">Opciones de desarrollador, spoofing</string>
+    <string name="miscellaneous_summary">Centro de Suplantación, opciones de desarrollador</string>
     <string name="about_title">Evolution X</string>
     <string name="about_summary">Acerca de nuestra ROM</string>
     <string name="gestures_category_title">Gestos</string>
@@ -47,7 +47,7 @@
     <string name="themes_udfps_icon_title">Icono UDFPS</string>
     <string name="themes_udfps_icon_summary">Establece el estilo del icono de UDFPS</string>
     <string name="screen_off_animation_title">Animación al apagar pantalla</string>
-    <string name="screen_off_animation_colorfade">ColorFade</string>
+    <string name="screen_off_animation_colorfade">Desvanecimiento de color</string>
     <string name="screen_off_animation_crt">CRT</string>
     <string name="screen_off_animation_scale">Escala</string>
     <string name="screen_off_animation_iris">Iris</string>
@@ -1544,18 +1544,18 @@ Suplantación avanzada (spoofing):
     <string name="about_founders_title">Fundadores</string>
     <string name="about_team_members_title">Recordando</string>
     <string name="about_remembering_title">Mantenedores actuales</string>
-    <string name="about_current_maintainers_title">Obteniendo los mantenedores actuales desde OTA</string>
-    <string name="about_current_maintainers_loading_summary">No se encontraron mantenedores activos</string>
-    <string name="about_current_maintainers_empty_title">Toca para ver los mantenedores activos</string>
-    <string name="about_current_maintainers_tap_to_view">%1$d mantenedores activos</string>
-    <string name="about_current_maintainers_sheet_subtitle">Buscar mantenedores o dispositivos…</string>
-    <string name="about_current_maintainers_search_hint">Ningún mantenedor coincide con tu búsqueda</string>
-    <string name="about_current_maintainers_no_results">Ver los cambios en la ROM</string>
+    <string name="about_current_maintainers_title">Mantenedores actuales</string>
+    <string name="about_current_maintainers_loading_summary">Obteniendo los mantenedores actuales desde OTA</string>
+    <string name="about_current_maintainers_empty_title">No se encontraron mantenedores activos</string>
+    <string name="about_current_maintainers_tap_to_view">Toca para ver los mantenedores activos</string>
+    <string name="about_current_maintainers_sheet_subtitle">%1$d mantenedores activos</string>
+    <string name="about_current_maintainers_search_hint">Buscar mantenedores o dispositivos…</string>
+    <string name="about_current_maintainers_no_results">Ningún mantenedor coincide con tu búsqueda</string>
     <string name="maintainer_link_forum">Foro</string>
     <!-- Changelog -->
     <string name="changelog_title">Registro de cambios</string>
-    <string name="changelog_summary">No hay un registro de cambios oficial para este dispositivo o compilación. Visita %1$s para más información.</string>
-    <string name="changelog_error_no_official">Restablecer valores predeterminados</string>
+    <string name="changelog_summary">Ver los cambios en la ROM</string>
+    <string name="changelog_error_no_official">No hay un registro de cambios oficial para este dispositivo o compilación. Visita %1$s para más información.</string>
     <!-- Color picker -->
     <string name="color_picker_reset">Aplicar</string>
     <string name="color_picker_apply">Color del reloj</string>
@@ -1576,30 +1576,30 @@ Suplantación avanzada (spoofing):
     <string name="wallpaper_color">Color del fondo de pantalla</string>
     <string name="rainbow_color">Color arcoíris</string>
     <string name="custom_color">Color personalizado</string>
-    <string name="custom_color_summary">Reiniciando SystemUI…</string>
+    <string name="custom_color_summary">Color personalizado en algunos estilos de reloj</string>
     <!-- SystemUI restart dialog -->
-    <string name="systemui_restart_title">Es necesario reiniciar la interfaz de usuario del sistema</string>
+    <string name="systemui_restart_title">Reiniciar la interfaz del sistema</string>
     <string name="systemui_restart_message">Para que los cambios surtan efecto, es necesario reiniciar la interfaz de usuario del sistema. ¿Reiniciar ahora?</string>
     <string name="systemui_restart_not_now">Ahora no</string>
-    <string name="systemui_restart_process">Hz</string>
+    <string name="systemui_restart_process">Reiniciando la interfaz del sistema…</string>
     <!-- Units -->
-    <string name="unit_hz">Aplicar</string>
+    <string name="unit_hz">Hz</string>
     <string name="unit_seconds">segundos</string>
     <!-- Generic actions & labels -->
     <string name="action_enable">Habilitar</string>
-    <string name="action_apply">Importar</string>
+    <string name="action_apply">Aplicar</string>
     <string name="action_delete">Eliminar</string>
     <string name="action_import">Exportar</string>
     <string name="action_export">Sí</string>
-    <string name="action_yes">Seleccionar todo</string>
+    <string name="action_yes">Sí</string>
     <string name="action_reset">Restablecer</string>
     <string name="action_search_apps">Buscar aplicaciones</string>
-    <string name="action_select_all">Desmarcar las innecesarias</string>
+    <string name="action_select_all">Seleccionar todo</string>
     <string name="action_deselect_unnecessary">Reiniciar ahora</string>
-    <string name="action_reboot_now">Añadir las instaladas</string>
-    <string name="action_add_installed">Mostrar apps del sistema</string>
-    <string name="show_system_apps">Ocultar apps del sistema</string>
-    <string name="hide_system_apps">Más tarde</string>
+    <string name="action_reboot_now">Reiniciar ahora</string>
+    <string name="action_add_installed">Añadir las instaladas</string>
+    <string name="show_system_apps">Mostrar apps del sistema</string>
+    <string name="hide_system_apps">Ocultar apps del sistema</string>
     <string name="default_value">Por defecto</string>
     <string name="never">Nunca</string>
     <string name="boot_animation_applied">Animación de inicio aplicada</string>
