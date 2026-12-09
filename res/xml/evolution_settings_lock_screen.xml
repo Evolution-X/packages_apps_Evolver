@@ -22,6 +22,23 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="lock_screen_widgets_category"
+        android:title="@string/lock_screen_widgets_category">
+
+        <!-- Create My Widget (Google), hidden while only the stub is installed -->
+        <Preference
+            android:key="create_my_widget"
+            android:title="@string/create_my_widget_title"
+            android:summary="@string/create_my_widget_summary">
+            <intent
+                android:action="android.intent.action.MAIN"
+                android:targetPackage="com.google.android.apps.yourwidget"
+                android:targetClass="com.google.android.apps.ai.llmwidgets.widgetconfighome.LlmWidgetConfigActivity" />
+        </Preference>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="lock_screen_media_category"
         android:title="@string/lock_screen_media_category">
 
