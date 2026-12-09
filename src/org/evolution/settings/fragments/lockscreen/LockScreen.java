@@ -7,6 +7,7 @@ package org.evolution.settings.fragments.lockscreen;
 
 import android.content.ContentResolver;
 import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.provider.Settings;
@@ -46,6 +47,12 @@ public class LockScreen extends SettingsPreferenceFragment implements
     private static final String KEY_SMARTSPACE = "lockscreen_smartspace_enabled";
     private static final String KEY_WEATHER = "lockscreen_weather_enabled";
     private static final String LOCKSCREEN_GESTURES_CATEGORY = "lockscreen_gestures_category";
+    private static final String KEY_WIDGETS_CATEGORY = "lock_screen_widgets_category";
+    private static final String KEY_CREATE_MY_WIDGET = "create_my_widget";
+
+    private static final String CREATE_MY_WIDGET_PACKAGE = "com.google.android.apps.yourwidget";
+    private static final String CREATE_MY_WIDGET_ACTIVITY =
+            "com.google.android.apps.ai.llmwidgets.widgetconfighome.LlmWidgetConfigActivity";
 
     private SwitchPreferenceCompat mFpErrorVib;
     private SwitchPreferenceCompat mFpSuccessVib;
@@ -92,6 +99,8 @@ public class LockScreen extends SettingsPreferenceFragment implements
             }
         }
 
+        updateCreateMyWidget();
+
         mSmartspace = findPreference(KEY_SMARTSPACE);
         mSmartspace.setOnPreferenceChangeListener(this);
 
@@ -108,6 +117,24 @@ public class LockScreen extends SettingsPreferenceFragment implements
             return true;
         }
         return false;
+    }
+
+    /**
+     * The system image only ships a code-less stub of Create My Widget; the config
+     * activity exists once the real app is installed from Play. Show the entry only
+     * when that activity resolves, so stubbed or disabled installs stay hidden.
+     */
+    private static boolean isCreateMyWidgetAvailable(Context context) {
+        final Intent intent = new Intent(Intent.ACTION_MAIN)
+                .setClassName(CREATE_MY_WIDGET_PACKAGE, CREATE_MY_WIDGET_ACTIVITY);
+        return context.getPackageManager().resolveActivity(intent, 0) != null;
+    }
+
+    private void updateCreateMyWidget() {
+        final PreferenceCategory category = findPreference(KEY_WIDGETS_CATEGORY);
+        if (category != null) {
+            category.setVisible(isCreateMyWidgetAvailable(getContext()));
+        }
     }
 
     private void updateWeatherSettings() {
@@ -132,6 +159,7 @@ public class LockScreen extends SettingsPreferenceFragment implements
     public void onResume() {
         super.onResume();
         updateWeatherSettings();
+        updateCreateMyWidget();
         PreferenceUtils.reloadCustomPrimarySwitches(getPreferenceScreen());
     }
 
@@ -161,6 +189,10 @@ public class LockScreen extends SettingsPreferenceFragment implements
 
                     if (!DeviceUtils.hasFace(context)) {
                         keys.add(KEY_FACE_ANIMATION);
+                    }
+
+                    if (!isCreateMyWidgetAvailable(context)) {
+                        keys.add(KEY_CREATE_MY_WIDGET);
                     }
 
                     return keys;
