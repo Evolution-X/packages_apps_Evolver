@@ -125,6 +125,9 @@
     <string name="secondary_seed_color_title">Kolor drugorzędny</string>
     <!-- Lock screen -->
     <string name="lock_screen_interface_category">Interfejs</string>
+    <string name="lock_screen_widgets_category">Widżety</string>
+    <string name="create_my_widget_title">Utwórz mój widżet</string>
+    <string name="create_my_widget_summary">Opisz niestandardowy widżet i pozwól Gemini go zbudować</string>
     <string name="face_unlock_animation_title">Animacja odblokowywania twarzą</string>
     <string name="face_unlock_animation_summary">Wyświetlaj animację skanowania, powodzenia lub niepowodzenia na ekranie blokady podczas odblokowywania za pomocą rozpoznawania twarzy</string>
     <string name="lock_screen_charging_stats_title">Statystyki ładowania</string>
@@ -1120,9 +1123,12 @@
     <string name="play_integrity_fix_summary">Zarządzaj konfiguracją poprawki integralności Google Play i odciskami palców urządzenia</string>
     <string name="pif_active_config">Aktywna konfiguracja</string>
     <string name="pif_no_config">Nie załadowano konfiguracji</string>
-    <string name="pif_fetch_pixel_beta">Pobierz odcisk palca Pixel canary</string>
+    <string name="pif_fetch_pixel_beta">Pobierz testowy odcisk palca Pixel</string>
     <string name="pif_fetched_model">Pobrano odcisk palca dla %s</string>
     <string name="pif_imported_as">Zaimportowano jako %s</string>
+    <string name="pif_file_too_large">Plik konfiguracyjny jest zbyt duży</string>
+    <string name="pif_not_a_config">Nieprawidłowa konfiguracja poprawki integralności Google Play</string>
+    <string name="pif_write_failed">Nie można zapisać konfiguracji</string>
     <string name="pif_delete_title">Usunąć %s?</string>
     <string name="pif_delete_message">Ten plik konfiguracyjny zostanie trwale usunięty.</string>
     <string name="pif_wipe_playstore_title">Wyczyścić dane Sklepu Google Play?</string>
@@ -1134,7 +1140,15 @@
     <string name="pif_select_device">Wybierz telefon</string>
     <string name="pif_recommended_suffix">Zalecane</string>
     <string name="pif_device_suggested">%1$s · Sugerowane</string>
-    <string name="pif_footer_body">Testowy odcisk palca jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy upłynie około dwa tygodnie od daty jego wygaśnięcia. Konfiguracje testowe wygasają po około 6 tygodniach od daty wydania — data wygaśnięcia jest wyświetlana w podsumowaniu aktywnej konfiguracji.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz odcisk palca Pixel Canary i wybierz telefon.\n2. Jeśli nie znaleziono żadnych urządzeń, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła. Pliki konfiguracyjne nie są dostarczane.\n3. Sprawdź ponownie stan integralności Google Play.\n\nZawsze usuwaj aktywną konfigurację przed zaimportowaniem nowej. Wczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje awarię silnej integralności TrickyStore, nawet z prawidłowym kluczem.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw wyłączone, chyba że zalecono inaczej. Fałszowanie odcisku palca w Sklepie Google Play jest rzadko potrzebne i może powodować problemy.\n• Fałszowanie SDK w Sklepie Google Play — wprowadza SDK 32 do Sklepu Google Play, aby wymusić ścieżkę werdyktu starszej wersji sprzed Androida 13. Może to zakłócić działanie Sklepu Google Play, więc wyłącz tę opcję, chyba że jest to testowane.\n• Fałszowanie pól kompilacji i właściwości systemu — pozostaw włączone. Przekazują one odcisk palca do DroidGuard.\n• Fałszowanie dostawcy zestawu kluczy — wyłącz, gdy używany jest zestaw kluczy, ponieważ omija to atestację zestawu kluczy.\n• Fałszowanie podpisu ROM — eksperymentalne.</string>
+    <string name="pif_select_channel">Wybierz kanał</string>
+    <string name="pif_channel_canary">Testowy</string>
+    <string name="pif_channel_canary_summary">Narzędzie do wgrywania najnowszych kompilacji testowych.\nAutomatycznie zastępuje przed wygaśnięciem</string>
+    <string name="pif_channel_beta">Beta</string>
+    <string name="pif_channel_beta_summary">Testowe kompilacje OTA dla programistów, w tym dla telefonów wycofanych z programu testowego. \nAktualizowane automatycznie po opublikowaniu nowszej wersji testowej</string>
+    <string name="pif_android_version">Android %1$d</string>
+    <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
+    <string name="pif_stable_build">Kompilacja stabilna</string>
+    <string name="pif_footer_body">Testowy odcisk palca jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy upłynie około dwa tygodnie od daty jego wygaśnięcia. Konfiguracje testowe wygasają po około 6 tygodniach od daty wydania — data wygaśnięcia jest wyświetlana w podsumowaniu aktywnej konfiguracji.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz testowy odcisk palca Pixel i wybierz telefon.\n2. Jeśli nie znaleziono żadnych telefonów, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła.\nPliki konfiguracyjne nie są dostarczane.\n3. Sprawdź ponownie stan integralności Google Play.\n\nZawsze usuwaj aktywną konfigurację przed zaimportowaniem nowej. \nWczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje awarię silnej integralności TrickyStore, nawet z prawidłowym kluczem.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw wyłączone, chyba że zalecono inaczej. Fałszowanie odcisku palca w Sklepie Google Play jest rzadko potrzebne i może powodować problemy.\n• Fałszowanie SDK w Sklepie Google Play — wprowadza SDK 32 do Sklepu Google Play, aby wymusić ścieżkę werdyktu starszej wersji sprzed Androida 13.\nMoże to zakłócić działanie Sklepu Google Play, więc wyłącz tę opcję, chyba że jest to testowane.\n• Fałszowanie pól kompilacji i właściwości systemu — pozostaw włączone. Przekazują one odcisk palca do DroidGuard.\n• Fałszowanie dostawcy zestawu kluczy — wyłącz, gdy używany jest zestaw kluczy, ponieważ omija to atestację zestawu kluczy.\n• Fałszowanie podpisu ROM — eksperymentalne.</string>
     <string name="pif_invalid_fingerprint">Nieprawidłowy format odcisku palca</string>
     <string name="pif_no_devices_found">Nie znaleziono urządzeń</string>
     <string name="pif_advanced_settings">Zaawansowane fałszowanie</string>
@@ -1157,6 +1171,7 @@
     <string name="pif_fingerprint_spoofing">Fałszowanie</string>
     <string name="pif_active_model">Aktywny: %1$s</string>
     <string name="pif_canary_fingerprint">Testowy odcisk palca</string>
+    <string name="pif_beta_fingerprint">Odcisk palca beta</string>
     <string name="pif_patch_age">Poprawka %1$s \u00b7 %2$dd stara</string>
     <string name="pif_days_left">Pozostało %1$dd</string>
     <string name="pif_expired">Wygasła</string>
@@ -1201,6 +1216,8 @@
     <string name="ts_keybox_deleted">Usunięto zestaw kluczy</string>
     <string name="ts_target_configuration">Konfiguracja docelowa</string>
     <string name="ts_manage_target_apps">Zarządzaj aplikacjami docelowymi</string>
+    <string name="ts_keybox_alerts">Powiadomienia zestawu kluczy</string>
+    <string name="ts_keybox_alerts_summary">Powiadom, gdy Google unieważni zestaw kluczy lub gdy jego ważność wkrótce wygaśnie lub już wygasła</string>
     <string name="ts_auto_target">Autododawanie nowych aplikacji</string>
     <string name="ts_auto_target_summary">Automatycznie dodawaj nowo zainstalowane aplikacje do listy docelowej.\nSklepy, menedżery roota, systemowe oraz klienci proxy są zawsze pomijane.</string>
     <string name="ts_no_targets">Nie skonfigurowano aplikacji docelowych</string>
@@ -1212,6 +1229,8 @@
     <string name="ts_target_list_imported">Zaimportowano listę docelową</string>
     <string name="ts_target_list_invalid">Odrzucono listę celów w pobliżu: %s</string>
     <string name="ts_failed">Niepowodzenie: %s</string>
+    <string name="ts_file_too_large">Plik jest zbyt duży</string>
+    <string name="ts_write_failed">Nie można zapisać do ustawień</string>
     <string name="ts_footer_body">Zestaw kluczy jest pobierany i utrzymywany automatycznie. Stan unieważnienia jest sprawdzany co 24 godziny, a nowy zestaws kluczy jest pobierany z oficjalnego źródła, jeśli obecn został unieważniony lub zawieszony.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz najnowszy zestaw kluczy, aby pobrać go automatycznie, lub zaimportuj własny z zaufanego źródła.\n2. Otwórz Zarządzaj aplikacjami docelowymi i wybierz aplikacje wymagające sprawdzenia integralności.\n3. Ustaw tryb docelowy na Podmiana certyfikatu, jeśli telefon ma działający moduł TEE; w przeciwnym razie pozostaw opcję Automatycznie.\n4. Sprawdź ponownie stan integralności Google Play.\n\nUwaga: Jeśli nie jest dostępny żaden prawidłowy najnowszy zestaw kluczy, automatyczne pobieranie zostanie wstrzymane na 24 godziny przed ponowną próbą. Zawsze usuwaj istniejący zestaw kluczy przed zaimportowaniem nowego.</string>
     <string name="ts_patch_stale_warning">%1$s (nieaktualne, starsze niż 12 miesięcy)</string>
     <string name="ts_security_patch">Data poprawki bezpieczeństwa</string>
@@ -1616,7 +1635,7 @@
     <string name="shake_gestures_intensity_title">Czułość potrząsania</string>
     <string name="shake_gestures_intensity_summary">Dostosuj czułość wykrywania potrząsania</string>
     <string name="flashlight_on_call_title">Migaj latarką podczas połączenia przychodzącego</string>
-    <string name="flashlight_on_call_disabled">Wyłączone</string>
+    <string name="flashlight_on_call_disabled">Wyłączony</string>
     <string name="flashlight_on_call_ringer">Podczas dzwonienia</string>
     <string name="flashlight_on_call_no_ringer">Gdy dzwonek jest wyciszony</string>
     <string name="flashlight_on_call_silent">W stanie całkowitej ciszy (bez dzwonka i wibracji)</string>
