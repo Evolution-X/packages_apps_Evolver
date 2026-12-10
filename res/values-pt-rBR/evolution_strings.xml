@@ -124,6 +124,9 @@
     <string name="secondary_seed_color_title">Cor de origem secundária</string>
     <!-- Lock screen -->
     <string name="lock_screen_interface_category">Interface</string>
+    <string name="lock_screen_widgets_category">Widgets</string>
+    <string name="create_my_widget_title">Criar Meu Widget</string>
+    <string name="create_my_widget_summary">Descreva um widget personalizado e deixe o Gemini criá-lo para você</string>
     <string name="face_unlock_animation_title">Animação de desbloqueio facial</string>
     <string name="face_unlock_animation_summary">Mostrar a animação de leitura, sucesso e falha na tela de bloqueio ao desbloquear com o rosto</string>
     <string name="lock_screen_charging_stats_title">Estatísticas de carregamento</string>
@@ -486,7 +489,7 @@
     <string name="clock_chip_gradient_mask_text_default">Padrão</string>
     <string name="clock_chip_gradient_mask_text_mask">Transparente (máscara)</string>
     <!-- Status bar/Logo -->
-    <string name="status_bar_logo_title">Logo</string>
+    <string name="status_bar_logo_title">Logotipo</string>
     <string name="status_bar_logo_summary">Mostrar um logo personalizado na barra de status</string>
     <string name="status_bar_logo_position_title">Posição do logo</string>
     <string name="status_bar_logo_position_left">Esquerda</string>
@@ -555,7 +558,7 @@
     <string name="network_traffic_hidearrow">Ocultar setas</string>
     <string name="network_traffic_hidearrow_summary">Ocultar as setas do indicador de tráfego de rede</string>
     <!-- Status bar/Dynamic Bar -->
-    <string name="dynamic_bar">Dynamic Bar</string>
+    <string name="dynamic_bar">Barra dinâmica</string>
     <string name="dynamic_bar_summary">Chip inteligente na barra de status para eventos ativos como gravação, mídia, temporizadores e mais</string>
     <string name="dynamic_bar_enable_summary">Mostrar um chip dinâmico na barra de status para eventos ao vivo</string>
     <string name="dynamic_bar_keyguard_enable">Dynamic Bar na tela de bloqueio</string>
@@ -1121,6 +1124,9 @@
     <string name="pif_fetch_pixel_beta">Obter fingerprint do Pixel Canary</string>
     <string name="pif_fetched_model">Fingerprint obtido para %s</string>
     <string name="pif_imported_as">Importado como %s</string>
+    <string name="pif_file_too_large">O arquivo de configuração é muito grande</string>
+    <string name="pif_not_a_config">O arquivo não é uma configuração PIF válida</string>
+    <string name="pif_write_failed">Não foi possível salvar a configuração</string>
     <string name="pif_delete_title">Excluir %s?</string>
     <string name="pif_delete_message">Este arquivo de configuração será removido permanentemente.</string>
     <string name="pif_wipe_playstore_title">Limpar dados da Play Store?</string>
@@ -1132,6 +1138,14 @@
     <string name="pif_select_device">Selecione o dispositivo</string>
     <string name="pif_recommended_suffix">Recomendado</string>
     <string name="pif_device_suggested">%1$s · Sugerido</string>
+    <string name="pif_select_channel">Selecionar canal</string>
+    <string name="pif_channel_canary">Canary</string>
+    <string name="pif_channel_canary_summary">Versões Canary mais recentes do Flash Tool. São substituídas automaticamente antes de expirarem</string>
+    <string name="pif_channel_beta">Beta</string>
+    <string name="pif_channel_beta_summary">Versões beta OTA para desenvolvedores, incluindo dispositivos removidos do canal Canary. Atualizadas automaticamente quando uma versão beta mais recente é publicada</string>
+    <string name="pif_android_version">Android %1$d</string>
+    <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
+    <string name="pif_stable_build">Versão estável</string>
     <string name="pif_footer_body">O fingerprint do Canary é verificado no máximo uma vez por dia e substituído automaticamente quando faltam cerca de duas semanas para expirar. As configurações do Canary expiram aproximadamente 6 semanas após a data de lançamento; a data de expiração é mostrada no resumo da configuração ativa.\n\nPara configuração manual:\n1. Toque em \"Obter fingerprint do Pixel Canary\" e selecione um dispositivo.\n2. Se nenhum dispositivo for encontrado, importe uma configuração PIF funcional de uma fonte confiável. Arquivos de configuração não são fornecidos.\n3. Verifique novamente o status do Play Integrity.\n\nSempre exclua a configuração ativa antes de importar uma nova. Carregar uma configuração PIF expirada fará com que a integridade forte (strong integrity) do TrickyStore falhe, mesmo com uma keybox válida.\n\nFalsificação avançada:\n• Falsificação de fingerprint na Play Store — mantenha desativado, a menos que seja instruído de outra forma. A falsificação do fingerprint na Play Store raramente é necessária e pode causar problemas.\n• Falsificação de SDK para a Play Store — apresenta o SDK 32 à Play Store para forçar o caminho de verificação legado (anterior ao Android 13). Isso pode afetar o comportamento da Play Store, portanto, mantenha desativado, a menos que esteja realizando testes.\n• Falsificação de campos de build e propriedades do sistema — mantenha ativado. Eles apresentam o fingerprint ao DroidGuard.\n• Falsificação do provedor de keystore — mantenha desativado quando uma keybox estiver em uso, pois isso contorna a atestação da keybox.\n• Falsificação de assinatura da ROM — experimental.</string>
     <string name="pif_invalid_fingerprint">Formato de fingerprint inválido</string>
     <string name="pif_no_devices_found">Nenhum dispositivo encontrado</string>
@@ -1155,6 +1169,7 @@
     <string name="pif_fingerprint_spoofing">Falsificação</string>
     <string name="pif_active_model">Ativo: %1$s</string>
     <string name="pif_canary_fingerprint">Fingerprint Canary</string>
+    <string name="pif_beta_fingerprint">Fingerprint beta</string>
     <string name="pif_patch_age">Patch %1$s \u00b7 %2$dd de idade</string>
     <string name="pif_days_left">%1$dd restante</string>
     <string name="pif_expired">Expirado</string>
@@ -1199,6 +1214,8 @@
     <string name="ts_keybox_deleted">Keybox excluída</string>
     <string name="ts_target_configuration">Configuração de alvo</string>
     <string name="ts_manage_target_apps">Gerenciar apps de destino</string>
+    <string name="ts_keybox_alerts">Alertas da keybox</string>
+    <string name="ts_keybox_alerts_summary">Notificar quando o Google revogar a keybox ou quando ela estiver prestes a expirar ou já tiver expirado</string>
     <string name="ts_auto_target">Adicionar novos aplicativos automaticamente</string>
     <string name="ts_auto_target_summary">Adicione automaticamente à lista de destino os aplicativos recém-instalados. Lojas, ferramentas de root e de sistema, bem como clientes de proxy, são sempre ignorados.</string>
     <string name="ts_no_targets">Nenhum app de destino configurado</string>
@@ -1210,19 +1227,21 @@
     <string name="ts_target_list_imported">Lista de destino importada</string>
     <string name="ts_target_list_invalid">Lista de destino rejeitada perto de: %s</string>
     <string name="ts_failed">Falha: %s</string>
+    <string name="ts_file_too_large">O arquivo é muito grande</string>
+    <string name="ts_write_failed">Não foi possível salvar nas configurações</string>
     <string name="ts_footer_body">Uma keybox é obtida e mantida válida automaticamente. O status de revogação é verificado a cada 24 horas e uma nova keybox é obtida da fonte oficial se a atual for revogada ou suspensa.\n\nPara configuração manual:\n1. Toque em \"Buscar a última keybox\" para baixar uma automaticamente ou importe a sua própria de uma fonte confiável.\n2. Abra \"Gerenciar apps de destino\" e selecione os apps que exigem verificações de integridade.\n3. Defina o modo de destino como \"Leaf\" se o seu dispositivo tiver um TEE funcionando; caso contrário, deixe como \"Automático\".\n4. Verifique novamente o status de integridade do Play.\n\nObservação: se nenhuma keybox válida estiver disponível, a busca automática será pausada por 24 horas antes de tentar novamente. Sempre exclua a keybox existente antes de importar uma nova.</string>
     <string name="ts_patch_stale_warning">%1$s (obsoleto, com mais de 12 meses)</string>
     <string name="ts_security_patch">Data do patch de segurança</string>
     <string name="ts_no_patch">Não definido (usando o padrão do dispositivo)</string>
     <string name="ts_mode_auto">Automático</string>
-    <string name="ts_mode_leaf">Leaf</string>
+    <string name="ts_mode_leaf">Folha</string>
     <string name="ts_mode_cert">Certificado</string>
     <string name="ts_mode_skip">Pular</string>
     <string name="ts_verification_mode">Modo de verificação</string>
     <string name="ts_verification_mode_auto">Automático</string>
     <string name="ts_verification_auto_count">%1$d automático</string>
     <string name="ts_verification_cert_count">%1$d certificado</string>
-    <string name="ts_verification_leaf_count">%1$d leaf</string>
+    <string name="ts_verification_leaf_count">%1$d folha(s)</string>
     <string name="ts_verification_skip_count">%1$d pulado(s)</string>
     <string name="ts_fetch_keybox">Buscar a última keybox</string>
     <string name="ts_fetch_keybox_summary">Baixar a keybox dos servidores da Evolution X</string>
@@ -1359,7 +1378,7 @@
     <string name="custom_gradient_angle_title">Ângulo do gradiente</string>
     <string name="custom_gradient_angle_summary">Gira o gradiente no sentido anti-horário. Em 0° ele flui do início ao fim, na direção de preenchimento dos controles deslizantes</string>
     <!-- Liquid Glass -->
-    <string name="liquid_glass_title">Liquid Glass</string>
+    <string name="liquid_glass_title">Vidro líquido</string>
     <string name="liquid_glass_summary">Desenha superfícies desfocadas como vidro, com uma borda iluminada</string>
     <string name="liquid_glass_use_title">Usar Liquid Glass</string>
     <string name="liquid_glass_use_summary">Transforma as superfícies foscas do sistema, como os cartões da Dynamic Island, em vidro</string>
