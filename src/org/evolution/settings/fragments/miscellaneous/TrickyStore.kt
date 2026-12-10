@@ -465,6 +465,17 @@ class TrickyStore : SettingsPreferenceFragment() {
         override fun onRkpProvision() =
             changeDuckRkp { ActivityManager.getService().provisionDuckRkp() }
 
+        override fun onRkpDiagnostics() {
+            val report = ui.rkpDiagnostics ?: return
+            val intent = Intent(Intent.ACTION_SEND).apply {
+                type = "application/json"
+                putExtra(Intent.EXTRA_TEXT, report)
+            }
+            runCatching {
+                startActivity(Intent.createChooser(intent, getString(R.string.ts_rkp_diagnostics)))
+            }.onFailure { toast(getString(R.string.ts_rkp_action_failed)) }
+        }
+
         override fun onDeletePatch() {
             Settings.Secure.putString(requireContext().contentResolver, PATCH_KEY, "")
             refreshStatus()
@@ -1558,8 +1569,63 @@ class TrickyStore : SettingsPreferenceFragment() {
         ui.rkpBusy = state?.getBoolean("busy") == true
         ui.rkpActive = state?.getBoolean("active") == true
         ui.rkpCanProvision = ui.rkpAvailable && ui.rkpEnabled && !ui.rkpImported &&
-            !ui.rkpBusy && (state?.getLong("retry_after_ms") ?: 0L) == 0L
+            !ui.rkpBusy && state?.getBoolean("provisioning_blocked") != true &&
+            (state?.getLong("retry_after_ms") ?: 0L) == 0L
         ui.rkpStatus = duckRkpStatus(state, owner)
+        ui.rkpCertificates = duckRkpCertificates(state, owner)
+        ui.rkpConflicts = when {
+            !owner -> getString(R.string.ts_rkp_owner_only)
+            state == null -> getString(R.string.ts_rkp_conflict_unavailable)
+            else -> when (state.getString("conflict_scan")) {
+                "detected" -> getString(R.string.ts_rkp_conflict_detected,
+                    state.getStringArray("conflicting_modules")?.joinToString(", ") ?: "")
+                "none_detected" -> getString(R.string.ts_rkp_conflict_none)
+                else -> getString(R.string.ts_rkp_conflict_unavailable)
+            }
+        }
+        ui.rkpDiagnostics = if (owner) state?.getString("diagnostics") else null
+    }
+
+    private fun duckRkpCertificates(state: Bundle?, owner: Boolean): String {
+        if (!owner) return getString(R.string.ts_rkp_owner_only)
+        if (state == null) return getString(R.string.ts_rkp_unavailable)
+        val source = getString(when (state.getString("key_source")) {
+            "generated" -> R.string.ts_rkp_source_generated
+            "imported" -> R.string.ts_rkp_source_imported
+            else -> R.string.ts_rkp_source_none
+        })
+        val validation = getString(when (state.getString("certificate_state")) {
+            "valid" -> R.string.ts_rkp_chain_valid
+            "expired" -> R.string.ts_rkp_chain_expired
+            "not_yet_valid" -> R.string.ts_rkp_chain_not_yet_valid
+            "invalid" -> R.string.ts_rkp_chain_invalid
+            "checking" -> R.string.ts_rkp_chain_checking
+            "imported_unverified" -> R.string.ts_rkp_chain_imported
+            else -> R.string.ts_rkp_source_none
+        })
+        val revocation = getString(when (state.getString("revocation_status")) {
+            "good" -> R.string.ts_rkp_revocation_good
+            "revoked" -> R.string.ts_rkp_revocation_revoked
+            "suspended" -> R.string.ts_rkp_revocation_suspended
+            "stale" -> R.string.ts_rkp_revocation_stale
+            else -> R.string.ts_rkp_revocation_unknown
+        })
+        return buildList {
+            add(source)
+            if (state.getBoolean("has_keybox")) {
+                add(validation)
+                add(revocation)
+                val checkedAt = state.getLong("revocation_checked_at")
+                if (checkedAt > 0) add(getString(
+                    if (state.getBoolean("revocation_stale")) R.string.ts_rkp_revocation_old
+                    else R.string.ts_rkp_revocation_checked,
+                    formatTime(checkedAt)))
+                val expiresAt = state.getLong("expires_at")
+                if (state.getString("key_source") == "generated" && expiresAt > 0) {
+                    add(getString(R.string.ts_rkp_chain_expiry, formatTime(expiresAt)))
+                }
+            }
+        }.joinToString("\n")
     }
 
     private fun duckRkpStatus(state: Bundle?, owner: Boolean): String {
@@ -1569,6 +1635,16 @@ class TrickyStore : SettingsPreferenceFragment() {
         }
         if (state.getBoolean("imported")) return getString(R.string.ts_rkp_imported)
         if (!state.getBoolean("enabled")) return getString(R.string.ts_rkp_disabled)
+        when (state.getString("request_state")) {
+            "timed_out_worker_running" -> return getString(R.string.ts_rkp_worker_timed_out)
+            "canceling_worker_running" -> return getString(R.string.ts_rkp_worker_canceling)
+        }
+        if (state.getBoolean("provisioning_blocked")) {
+            val status = state.getInt("rejection_status")
+            return getString(
+                if (status == 444) R.string.ts_rkp_not_registered
+                else R.string.ts_rkp_request_refused, status)
+        }
         if (!state.getString("error").isNullOrEmpty()) {
             val error = duckRkpError(state)
             return when {
@@ -1588,13 +1664,10 @@ class TrickyStore : SettingsPreferenceFragment() {
                 else -> R.string.ts_rkp_hardware
             })
         }
-        if (state.getBoolean("active")) {
-            val expires = state.getLong("expires_at")
-            val renewAt = state.getLong("renew_at")
-            return getString(R.string.ts_rkp_ready,
-                formatTime(expires),
-                formatTime(if (renewAt > 0) renewAt else expires))
+        if (state.getString("request_state") == "complete") {
+            return getString(R.string.ts_rkp_provision_complete)
         }
+        if (state.getBoolean("active")) return getString(R.string.ts_rkp_stored)
         if (state.getBoolean("waiting_for_network")) {
             return getString(R.string.ts_rkp_waiting_network)
         }
@@ -1615,7 +1688,9 @@ class TrickyStore : SettingsPreferenceFragment() {
         "network_error" -> getString(R.string.ts_rkp_network_error)
         "submission_unknown" -> getString(R.string.ts_rkp_submission_unknown)
         "certificate_invalid", "stored_key_invalid" -> getString(R.string.ts_rkp_invalid_chain)
-        "timeout", "native_timeout" -> getString(R.string.ts_rkp_timeout)
+        "certificate_expired" -> getString(R.string.ts_rkp_certificate_expired)
+        "certificate_not_yet_valid" -> getString(R.string.ts_rkp_certificate_not_yet_valid)
+        "timeout", "native_timeout" -> getString(R.string.ts_rkp_timeout_finished)
         "canceled" -> getString(R.string.ts_rkp_canceled)
         "save_failed" -> getString(R.string.ts_rkp_save_failed)
         else -> getString(R.string.ts_rkp_action_failed)
