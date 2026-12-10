@@ -1894,7 +1894,7 @@
     <string name="dynamic_island_status_glow_title">Status glow</string>
     <string name="dynamic_island_status_glow_summary">Sweep a ColorOS style light around the island when the track or event changes</string>
     <string name="dynamic_island_popup_color_mode_title">Popup background</string>
-    <string name="dynamic_island_popup_color_mode_summary">Choose how expanded popups look: default, blurred wallpaper, or solid black</string>
+    <string name="dynamic_island_popup_color_mode_summary">%s. Blur needs window blur, so with Battery Saver on or blur turned off both glass options draw the same solid card</string>
     <string name="dynamic_island_popup_color_mode_entry_default">Default</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">Blur</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">Solid black</string>
@@ -1905,6 +1905,7 @@
     <string name="dynamic_island_fluid_motion_summary">Cards stretch out of the island and back into it with a springy, blurred morph</string>
     <string name="dynamic_island_card_top_offset_title">Top offset</string>
     <string name="dynamic_island_card_side_margin_title">Left and right margin</string>
+    <string name="dynamic_island_card_side_margin_summary">Space kept between a card and the screen edges. Narrow cards only move once they reach the edge</string>
     <string name="dynamic_island_card_padding_title">Inner padding</string>
     <string name="dynamic_island_card_padding_summary">Extra space inside the cards</string>
     <string name="dynamic_island_redesigned_media_title">Redesigned media card</string>
