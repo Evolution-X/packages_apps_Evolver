@@ -79,6 +79,11 @@ internal class TsUiState {
     var rkpChanging by mutableStateOf(false)
     var rkpCanProvision by mutableStateOf(false)
     var rkpStatus by mutableStateOf("")
+    var rkpCertificates by mutableStateOf("")
+    var rkpConflicts by mutableStateOf("")
+
+    /** Redacted request health report from the framework, null when there is none to share. */
+    var rkpDiagnostics by mutableStateOf<String?>(null)
 }
 
 internal interface TsActions {
@@ -110,6 +115,7 @@ internal interface TsActions {
 
     fun onRkpEnabledChange(enabled: Boolean)
     fun onRkpProvision()
+    fun onRkpDiagnostics()
 }
 
 @Composable
@@ -218,6 +224,32 @@ internal fun TrickyStoreContent(state: TsUiState, actions: TsActions) {
                             ExpressiveNavRow(
                                 title = stringResource(R.string.ts_rkp_status),
                                 summary = state.rkpStatus,
+                            )
+                        }
+                        item {
+                            ExpressiveNavRow(
+                                title = stringResource(R.string.ts_rkp_certificates),
+                                summary = state.rkpCertificates,
+                            )
+                        }
+                        item {
+                            ExpressiveNavRow(
+                                title = stringResource(R.string.ts_rkp_integrity),
+                                summary = stringResource(R.string.ts_rkp_integrity_not_checked),
+                            )
+                        }
+                        item {
+                            ExpressiveNavRow(
+                                title = stringResource(R.string.ts_rkp_conflicts),
+                                summary = state.rkpConflicts,
+                            )
+                        }
+                        item {
+                            ExpressiveNavRow(
+                                title = stringResource(R.string.ts_rkp_diagnostics),
+                                summary = stringResource(R.string.ts_rkp_diagnostics_summary),
+                                enabled = state.rkpDiagnostics != null,
+                                onClick = actions::onRkpDiagnostics,
                             )
                         }
                     }
