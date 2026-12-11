@@ -549,7 +549,7 @@ class TrickyStore : SettingsPreferenceFragment() {
             TrickyStoreAppSettings.parseTargetList(Settings.Secure.getString(resolver, TARGET_KEY)),
         )
         ui.enabled = isTrickyStoreEnabled
-        ui.autoTarget = Settings.System.getInt(resolver, AUTO_TARGET_KEY, 1) != 0
+        ui.autoTarget = Settings.System.getInt(resolver, AUTO_TARGET_KEY, 0) != 0
         ui.keyboxAlerts = Settings.Secure.getInt(resolver, KEYBOX_ALERTS_KEY, 1) != 0
         ui.keyboxExists = keyboxExists
         ui.targetCount = targets.size
