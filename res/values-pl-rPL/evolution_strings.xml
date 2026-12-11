@@ -125,6 +125,9 @@
     <string name="secondary_seed_color_title">Kolor drugorzędny</string>
     <!-- Lock screen -->
     <string name="lock_screen_interface_category">Interfejs</string>
+    <string name="lock_screen_widgets_category">Widżety</string>
+    <string name="create_my_widget_title">Utwórz mój widżet</string>
+    <string name="create_my_widget_summary">Opisz niestandardowy widżet i pozwól Gemini go zbudować</string>
     <string name="face_unlock_animation_title">Animacja odblokowywania twarzą</string>
     <string name="face_unlock_animation_summary">Wyświetlaj animację skanowania, powodzenia lub niepowodzenia na ekranie blokady podczas odblokowywania za pomocą rozpoznawania twarzy</string>
     <string name="lock_screen_charging_stats_title">Statystyki ładowania</string>
@@ -374,6 +377,12 @@
     <string name="status_bar_icons_category">Ikony</string>
     <string name="status_bar_tuner_title">Edytor paska stanu</string>
     <string name="status_bar_tuner_summary">Wybierz, które ikony mogą być wyświetlane na pasku stanu</string>
+    <string name="status_bar_hd_calling_indicator_title">Wskaźnik połączenia HD</string>
+    <string name="status_bar_hd_calling_indicator_hidden">Ukryty</string>
+    <string name="status_bar_hd_calling_indicator_signal">Ikona sygnału wewnątrz</string>
+    <string name="status_bar_hd_calling_indicator_badge">Oddzielna plakietka</string>
+    <string name="status_bar_hd_calling_indicator_signal_stacked">Wewnątrz ikony sygnału. 
+\nWyświetlana jako plakietka, gdy aktywne są dwie karty SIM</string>
     <string name="status_bar_colored_icons_title">Kolorowe ikony</string>
     <string name="status_bar_colored_icons_summary">Użyj ikon launchera dla powiadomień aplikacji</string>
     <string name="status_bar_notif_count_title">Licznik powiadomień</string>
@@ -658,7 +667,7 @@
     <string name="cutout_progress_cat_finish">Animacja końcowa</string>
     <string name="cutout_progress_cat_geometry">Geometria pierścienia</string>
     <string name="cutout_progress_cat_labels">Etykiety</string>
-    <string name="cutout_progress_cat_badge">Znacznik liczby pobrań</string>
+    <string name="cutout_progress_cat_badge">Plakietka liczby pobrań</string>
     <string name="cutout_progress_cat_glow">Efekt poświaty</string>
     <string name="cutout_progress_cat_battery">Pierścień baterii</string>
     <string name="cutout_progress_cat_music">Pierścień muzyczny</string>
@@ -703,11 +712,11 @@
     <string name="cutout_progress_filename_position_title">Pozycja nazwy pliku</string>
     <string name="cutout_progress_filename_max_chars_title">Maksymalna długość nazwy pliku</string>
     <string name="cutout_progress_filename_truncate_title">Ucinaj nazwę pliku</string>
-    <string name="cutout_progress_badge_title">Pokaż znacznik liczby pobrań</string>
-    <string name="cutout_progress_badge_summary">Pokaż odznakę z liczbą aktywnych pobrań</string>
-    <string name="cutout_progress_badge_size_title">Rozmiar tekstu znacznika</string>
-    <string name="cutout_progress_badge_offset_x_title">Poziome przesunięcie znacznika</string>
-    <string name="cutout_progress_badge_offset_y_title">Pionowe przesunięcie znacznika</string>
+    <string name="cutout_progress_badge_title">Pokaż plakietkę liczby pobrań</string>
+    <string name="cutout_progress_badge_summary">Pokaż plakietkę z liczbą aktywnych pobrań</string>
+    <string name="cutout_progress_badge_size_title">Rozmiar tekstu plakietki</string>
+    <string name="cutout_progress_badge_offset_x_title">Poziome przesunięcie plakietki</string>
+    <string name="cutout_progress_badge_offset_y_title">Pionowe przesunięcie plakietki</string>
     <string name="cutout_progress_ring_color_mode_title">Tryb koloru pierścienia</string>
     <string name="cutout_progress_ring_color_mode_accent">Akcent</string>
     <string name="cutout_progress_ring_color_mode_rainbow">Tęcza</string>
@@ -1120,9 +1129,12 @@
     <string name="play_integrity_fix_summary">Zarządzaj konfiguracją poprawki integralności Google Play i odciskami palców urządzenia</string>
     <string name="pif_active_config">Aktywna konfiguracja</string>
     <string name="pif_no_config">Nie załadowano konfiguracji</string>
-    <string name="pif_fetch_pixel_beta">Pobierz odcisk palca Pixel canary</string>
+    <string name="pif_fetch_pixel_beta">Pobierz testowy odcisk palca Pixel</string>
     <string name="pif_fetched_model">Pobrano odcisk palca dla %s</string>
     <string name="pif_imported_as">Zaimportowano jako %s</string>
+    <string name="pif_file_too_large">Plik konfiguracyjny jest zbyt duży</string>
+    <string name="pif_not_a_config">Nieprawidłowa konfiguracja poprawki integralności Google Play</string>
+    <string name="pif_write_failed">Nie można zapisać konfiguracji</string>
     <string name="pif_delete_title">Usunąć %s?</string>
     <string name="pif_delete_message">Ten plik konfiguracyjny zostanie trwale usunięty.</string>
     <string name="pif_wipe_playstore_title">Wyczyścić dane Sklepu Google Play?</string>
@@ -1134,7 +1146,15 @@
     <string name="pif_select_device">Wybierz telefon</string>
     <string name="pif_recommended_suffix">Zalecane</string>
     <string name="pif_device_suggested">%1$s · Sugerowane</string>
-    <string name="pif_footer_body">Testowy odcisk palca jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy upłynie około dwa tygodnie od daty jego wygaśnięcia. Konfiguracje testowe wygasają po około 6 tygodniach od daty wydania — data wygaśnięcia jest wyświetlana w podsumowaniu aktywnej konfiguracji.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz odcisk palca Pixel Canary i wybierz telefon.\n2. Jeśli nie znaleziono żadnych urządzeń, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła. Pliki konfiguracyjne nie są dostarczane.\n3. Sprawdź ponownie stan integralności Google Play.\n\nZawsze usuwaj aktywną konfigurację przed zaimportowaniem nowej. Wczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje awarię silnej integralności TrickyStore, nawet z prawidłowym kluczem.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw wyłączone, chyba że zalecono inaczej. Fałszowanie odcisku palca w Sklepie Google Play jest rzadko potrzebne i może powodować problemy.\n• Fałszowanie SDK w Sklepie Google Play — wprowadza SDK 32 do Sklepu Google Play, aby wymusić ścieżkę werdyktu starszej wersji sprzed Androida 13. Może to zakłócić działanie Sklepu Google Play, więc wyłącz tę opcję, chyba że jest to testowane.\n• Fałszowanie pól kompilacji i właściwości systemu — pozostaw włączone. Przekazują one odcisk palca do DroidGuard.\n• Fałszowanie dostawcy zestawu kluczy — wyłącz, gdy używany jest zestaw kluczy, ponieważ omija to atestację zestawu kluczy.\n• Fałszowanie podpisu ROM — eksperymentalne.</string>
+    <string name="pif_select_channel">Wybierz kanał</string>
+    <string name="pif_channel_canary">Testowy</string>
+    <string name="pif_channel_canary_summary">Narzędzie do wgrywania najnowszych kompilacji testowych.\nAutomatycznie zastępuje przed wygaśnięciem</string>
+    <string name="pif_channel_beta">Beta</string>
+    <string name="pif_channel_beta_summary">Testowe kompilacje OTA dla programistów, w tym dla telefonów wycofanych z programu testowego. \nAktualizowane automatycznie po opublikowaniu nowszej wersji testowej</string>
+    <string name="pif_android_version">Android %1$d</string>
+    <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
+    <string name="pif_stable_build">Kompilacja stabilna</string>
+    <string name="pif_footer_body">Testowy odcisk palca jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy upłynie około dwa tygodnie od daty jego wygaśnięcia. Konfiguracje testowe wygasają po około 6 tygodniach od daty wydania — data wygaśnięcia jest wyświetlana w podsumowaniu aktywnej konfiguracji.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz testowy odcisk palca Pixel i wybierz telefon.\n2. Jeśli nie znaleziono żadnych telefonów, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła.\nPliki konfiguracyjne nie są dostarczane.\n3. Sprawdź ponownie stan integralności Google Play.\n\nZawsze usuwaj aktywną konfigurację przed zaimportowaniem nowej. \nWczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje awarię silnej integralności TrickyStore, nawet z prawidłowym kluczem.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw wyłączone, chyba że zalecono inaczej. Fałszowanie odcisku palca w Sklepie Google Play jest rzadko potrzebne i może powodować problemy.\n• Fałszowanie SDK w Sklepie Google Play — wprowadza SDK 32 do Sklepu Google Play, aby wymusić ścieżkę werdyktu starszej wersji sprzed Androida 13.\nMoże to zakłócić działanie Sklepu Google Play, więc wyłącz tę opcję, chyba że jest to testowane.\n• Fałszowanie pól kompilacji i właściwości systemu — pozostaw włączone. Przekazują one odcisk palca do DroidGuard.\n• Fałszowanie dostawcy zestawu kluczy — wyłącz, gdy używany jest zestaw kluczy, ponieważ omija to atestację zestawu kluczy.\n• Fałszowanie podpisu ROM — eksperymentalne.</string>
     <string name="pif_invalid_fingerprint">Nieprawidłowy format odcisku palca</string>
     <string name="pif_no_devices_found">Nie znaleziono urządzeń</string>
     <string name="pif_advanced_settings">Zaawansowane fałszowanie</string>
@@ -1157,6 +1177,7 @@
     <string name="pif_fingerprint_spoofing">Fałszowanie</string>
     <string name="pif_active_model">Aktywny: %1$s</string>
     <string name="pif_canary_fingerprint">Testowy odcisk palca</string>
+    <string name="pif_beta_fingerprint">Odcisk palca beta</string>
     <string name="pif_patch_age">Poprawka %1$s \u00b7 %2$dd stara</string>
     <string name="pif_days_left">Pozostało %1$dd</string>
     <string name="pif_expired">Wygasła</string>
@@ -1201,6 +1222,8 @@
     <string name="ts_keybox_deleted">Usunięto zestaw kluczy</string>
     <string name="ts_target_configuration">Konfiguracja docelowa</string>
     <string name="ts_manage_target_apps">Zarządzaj aplikacjami docelowymi</string>
+    <string name="ts_keybox_alerts">Powiadomienia zestawu kluczy</string>
+    <string name="ts_keybox_alerts_summary">Powiadom, gdy Google unieważni zestaw kluczy lub gdy jego ważność wkrótce wygaśnie lub już wygasła</string>
     <string name="ts_auto_target">Autododawanie nowych aplikacji</string>
     <string name="ts_auto_target_summary">Automatycznie dodawaj nowo zainstalowane aplikacje do listy docelowej.\nSklepy, menedżery roota, systemowe oraz klienci proxy są zawsze pomijane.</string>
     <string name="ts_no_targets">Nie skonfigurowano aplikacji docelowych</string>
@@ -1212,6 +1235,8 @@
     <string name="ts_target_list_imported">Zaimportowano listę docelową</string>
     <string name="ts_target_list_invalid">Odrzucono listę celów w pobliżu: %s</string>
     <string name="ts_failed">Niepowodzenie: %s</string>
+    <string name="ts_file_too_large">Plik jest zbyt duży</string>
+    <string name="ts_write_failed">Nie można zapisać do ustawień</string>
     <string name="ts_footer_body">Zestaw kluczy jest pobierany i utrzymywany automatycznie. Stan unieważnienia jest sprawdzany co 24 godziny, a nowy zestaws kluczy jest pobierany z oficjalnego źródła, jeśli obecn został unieważniony lub zawieszony.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz najnowszy zestaw kluczy, aby pobrać go automatycznie, lub zaimportuj własny z zaufanego źródła.\n2. Otwórz Zarządzaj aplikacjami docelowymi i wybierz aplikacje wymagające sprawdzenia integralności.\n3. Ustaw tryb docelowy na Podmiana certyfikatu, jeśli telefon ma działający moduł TEE; w przeciwnym razie pozostaw opcję Automatycznie.\n4. Sprawdź ponownie stan integralności Google Play.\n\nUwaga: Jeśli nie jest dostępny żaden prawidłowy najnowszy zestaw kluczy, automatyczne pobieranie zostanie wstrzymane na 24 godziny przed ponowną próbą. Zawsze usuwaj istniejący zestaw kluczy przed zaimportowaniem nowego.</string>
     <string name="ts_patch_stale_warning">%1$s (nieaktualne, starsze niż 12 miesięcy)</string>
     <string name="ts_security_patch">Data poprawki bezpieczeństwa</string>
@@ -1616,7 +1641,7 @@
     <string name="shake_gestures_intensity_title">Czułość potrząsania</string>
     <string name="shake_gestures_intensity_summary">Dostosuj czułość wykrywania potrząsania</string>
     <string name="flashlight_on_call_title">Migaj latarką podczas połączenia przychodzącego</string>
-    <string name="flashlight_on_call_disabled">Wyłączone</string>
+    <string name="flashlight_on_call_disabled">Wyłączony</string>
     <string name="flashlight_on_call_ringer">Podczas dzwonienia</string>
     <string name="flashlight_on_call_no_ringer">Gdy dzwonek jest wyciszony</string>
     <string name="flashlight_on_call_silent">W stanie całkowitej ciszy (bez dzwonka i wibracji)</string>
@@ -1752,15 +1777,18 @@
     <string name="dynamic_island_status_glow_title">Poświata stanu</string>
     <string name="dynamic_island_status_glow_summary">Wyświetlaj świetlną animację w stylu ColorOS wokół wyspy po zmianie utworu lub wydarzenia</string>
     <string name="dynamic_island_popup_color_mode_title">Wyskakujące tło</string>
-    <string name="dynamic_island_popup_color_mode_summary">Wybierz wygląd rozwiniętych okienek: domyślnie, rozmyta tapeta lub całkowicie czarne</string>
+    <string name="dynamic_island_popup_color_mode_summary">%s. Rozmycie wymaga rozmycia okna, więc przy włączonym oszczędzaniu baterii lub wyłączonym rozmyciu obie opcje szkła rysują tę samą pełną kartę</string>
     <string name="dynamic_island_popup_color_mode_entry_default">Domyślny</string>
     <string name="dynamic_island_popup_color_mode_entry_blur">Rozmycie</string>
     <string name="dynamic_island_popup_color_mode_entry_solid_black">Pełny czarny</string>
     <string name="dynamic_island_cards_title">Karty</string>
     <string name="dynamic_island_cover_cutout_title">Zasłoń wycięcie na aparat</string>
     <string name="dynamic_island_cover_cutout_summary">Otwieraj karty nad aparatem zamiast pod nim</string>
+    <string name="dynamic_island_fluid_motion_title">Płynne animacje wyspy</string>
+    <string name="dynamic_island_fluid_motion_summary">Karty wysuwają się z wyspy i chowają z powrotem, płynnie zmieniając kształt z efektem sprężystości i rozmycia</string>
     <string name="dynamic_island_card_top_offset_title">Przesunięcie od góry</string>
     <string name="dynamic_island_card_side_margin_title">Lewy i prawy margines</string>
+    <string name="dynamic_island_card_side_margin_summary">Odstęp między kartą a krawędziami ekranu. Wąskie karty przesuwają się dopiero po dotarciu do krawędzi</string>
     <string name="dynamic_island_card_padding_title">Wewnętrzny odstęp</string>
     <string name="dynamic_island_card_padding_summary">Dodatkowe miejsce wewnątrz kart</string>
     <string name="dynamic_island_redesigned_media_title">Przeprojektowana karta multimedialna</string>
@@ -1779,8 +1807,7 @@
     <string name="ts_rkp_enabled_summary">Autogenerowanie zestawu kluczy i odnawianie przed wygaśnięciem.
 \nImport zestawu kluczy wyłącza tę opcję.</string>
     <string name="ts_rkp_provision">Generuj zestaw kluczy</string>
-    <string name="ts_rkp_provision_summary">Zażądaj teraz wymiany lub ponów wstrzymane autoprzydzielanie. 
-\nWymagane jest zgodne oprogramowanie Qualcomm.</string>
+    <string name="ts_rkp_provision_summary">Prześlij ponowne żądanie po upływie czasu oczekiwania na kolejną próbę lub wznów wstrzymane automatyczne przydzielanie.\nOdmowy serwera nie można ponowić w tym miejscu.\nWymaga zgodnego oprogramowania Qualcomm.</string>
     <string name="ts_rkp_status">Stan przydzielania</string>
     <string name="ts_rkp_owner_only">Zarządzaj zdalnym przydzielaniem klucza telefonu z profilu właściciela telefonu</string>
     <string name="ts_rkp_unavailable">Zdalne przydzielanie klucza telefonu jest niedostępne</string>
@@ -1815,14 +1842,48 @@
     <string name="ts_rkp_save_failed">Nie udało się zapisać wygenerowanego zestawu kluczy</string>
     <string name="ts_rkp_action_failed">Nie udało się dokończyć operacji zestawu kluczy</string>
     <string name="ts_rkp_waiting_network">Oczekiwanie na połączenie internetowe w celu wygenerowania lub odnowienia zestawu kluczy</string>
-    <string name="ts_rkp_auto_paused">%1$s autodostarczanie jest wstrzymane. 
-\nUżyj opcji Generuj zestaw kluczy, aby spróbować ponownie.</string>
+    <string name="ts_rkp_auto_paused">%1$s Autoprzydzielanie jest wstrzymane.\nSprawdź przyczynę, a następnie użyj opcji Wygeneruj zestaw kluczy po upływie czasu oczekiwania na ponowną próbę.</string>
     <string name="ts_rkp_auto_retry">%1$s Następna automatyczna próba: %2$s.</string>
     <string name="ts_rkp_native_unavailable">Pomocnik przydzielania jest niedostępny lub niezgodny z tym oprogramowaniem</string>
     <string name="ts_rkp_native_transport">Usługa przydzielania została nieoczekiwanie zatrzymana.
 \nAutodostarczanie jest wstrzymane.</string>
     <string name="ts_rkp_invalid_response">Telefon zwrócił nieprawidłową odpowiedź dotyczącą przydzielania.
 \nIstniejący zestaw kluczy został zachowany.</string>
+    <string name="ts_rkp_not_registered">Serwer przydzielania zgłasza, że ten telefon nie jest zarejestrowany (HTTP %1$d). \nŻądania są blokowane. \nSkontaktuj się z producentem telefonu lub dostawcą usługi przydzielania. \nWielokrotne próby nie rozwiążą tego problemu.</string>
+    <string name="ts_rkp_request_refused">Serwer przydzielania odmówił realizacji tego żądania (HTTP %1$d).\nŻądania są blokowane.\nSkontaktuj się z dostawcą usługi przydzielania, aby rozwiązać problem odmowy.</string>
+    <string name="ts_rkp_certificate_expired">Zwrócone certyfikaty utraciły ważność.\nSprawdź datę i godzinę urządzenia.\nDotychczasowy zestaw kluczy został zachowany.</string>
+    <string name="ts_rkp_certificate_not_yet_valid">Zwrócone certyfikaty nie są jeszcze ważne.\nSprawdź datę i godzinę telefonu.\nDotychczasowy zestaw kluczy został zachowany.</string>
+    <string name="ts_rkp_certificates">Stan certyfikatów</string>
+    <string name="ts_rkp_integrity">Integralność Google Play</string>
+    <string name="ts_rkp_integrity_not_checked">Nie sprawdzono w tym miejscu.\nPrzydzielanie i sprawdzanie certyfikatów nie potwierdza wyniku weryfikacji integralności Google Play.</string>
+    <string name="ts_rkp_conflicts">Zakłócenie modułu zewnętrznego</string>
+    <string name="ts_rkp_conflict_detected">Możliwe zakłócenia: %1$s. \nTe moduły mogą przechwytywać te same operacje magazynu kluczy lub weryfikacji integralności. \nNic nie zostało wyłączone.</string>
+    <string name="ts_rkp_conflict_none">Nie znaleziono włączonych modułów z obsługiwanej listy.\nNie wyklucza to innych form przechwytywania.</string>
+    <string name="ts_rkp_conflict_unavailable">Nie udało się sprawdzić folderów modułów zewnętrznych.\nNie można wykluczyć zakłóceń.</string>
+    <string name="ts_rkp_diagnostics">Udostępnij diagnostykę</string>
+    <string name="ts_rkp_diagnostics_summary">Udostępnij stan żądania i czasy bez kluczy, certyfikatów, identyfikatorów telefonu ani danych żądania</string>
+    <string name="ts_rkp_worker_timed_out">Upłynął limit czasu żądania, ale jego proces nadal działa.\nNie można jeszcze rozpocząć kolejnego żądania.\nJeśli ten stan się utrzyma, zrestartuj telefon.\nŻądanie podpisania mogło już zostać przetworzone.</string>
+    <string name="ts_rkp_worker_canceling">Oczekiwanie na zakończenie poprzedniego procesu. \nNie można jeszcze rozpocząć kolejnego żądania.</string>
+    <string name="ts_rkp_timeout_finished">Upłynął limit czasu żądania, a jego proces został zakończony.\nSprawdź przyczynę przed ręcznym ponowieniem próby.</string>
+    <string name="ts_rkp_provision_complete">Ostatnie żądanie przydzielenia zostało zrealizowane. \nOsobne kontrole znajdziesz w sekcji Stan certyfikatów.</string>
+    <string name="ts_rkp_stored">Wygenerowany zestaw kluczy jest zapisany i wybrany. \nOsobne kontrole znajdziesz w sekcji Stan certyfikatów.</string>
+    <string name="ts_rkp_source_generated">Źródło: wygenerowany zestaw kluczy</string>
+    <string name="ts_rkp_source_imported">Źródło: zaimportowany zestaw kluczy</string>
+    <string name="ts_rkp_source_none">Brak dostępnego zestawu kluczy</string>
+    <string name="ts_rkp_chain_valid">Ścieżka i daty wygenerowanego certyfikatu przeszły lokalną weryfikację.</string>
+    <string name="ts_rkp_chain_expired">Wygenerowane certyfikaty wygasły.</string>
+    <string name="ts_rkp_chain_not_yet_valid">Wygenerowane certyfikaty nie są jeszcze ważne. Sprawdź datę i czas telefonu.</string>
+    <string name="ts_rkp_chain_invalid">Weryfikacja certyfikatu nieudana.</string>
+    <string name="ts_rkp_chain_checking">Sprawdzanie stanu certyfikatu…</string>
+    <string name="ts_rkp_chain_imported">Zaimportowany zestaw kluczy. \nKontrole zaufania wygenerowanego zestawu kluczy nie mają zastosowania.</string>
+    <string name="ts_rkp_chain_expiry">Najwcześniejsza data wygaśnięcia łańcucha: %1$s</string>
+    <string name="ts_rkp_revocation_good">Żaden z certyfikatów w sprawdzonych łańcuchach nie znajduje się na liście stanu.</string>
+    <string name="ts_rkp_revocation_revoked">Certyfikat w sprawdzonym łańcuchu znajduje się na liście unieważnionych certyfikatów.</string>
+    <string name="ts_rkp_revocation_suspended">Certyfikat w sprawdzonym łańcuchu znajduje się na liście zawieszonych certyfikatów.</string>
+    <string name="ts_rkp_revocation_unknown">Status unieważnienia jest nieznany.\nNie udało się zweryfikować aktualnej listy stanu.</string>
+    <string name="ts_rkp_revocation_stale">Lista stanów z pamięci podręcznej jest nieaktualna. \nAktualny stan unieważnienia jest nieznany.</string>
+    <string name="ts_rkp_revocation_checked">Pobrano listę stanów: %1$s</string>
+    <string name="ts_rkp_revocation_old">Pobrano starą listę stanów z pamięci podręcznej: %1$s. \nWymagane jest odświeżenie.</string>
     <!-- Lockscreen lock icon -->
     <string name="lockscreen_hide_lock_icon_title">Ukryj ikonę kłódki</string>
     <string name="lockscreen_hide_lock_icon_summary">Ukryj ikony blokady i odblokowania na ekranie blokady, zachowując jednocześnie widoczność ikony odcisku palca</string>
