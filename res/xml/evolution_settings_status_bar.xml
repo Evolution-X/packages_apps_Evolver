@@ -97,6 +97,16 @@
                 <intent android:action="com.android.settings.action.STATUS_BAR_TUNER" />
         </Preference>
 
+        <!-- HD calling (VoLTE/VoNR) indicator, written to the tuner keys by StatusBar -->
+        <org.evolution.settings.preferences.SecureSettingListPreference
+            android:key="status_bar_hd_calling_indicator"
+            android:title="@string/status_bar_hd_calling_indicator_title"
+            android:summary="%s"
+            android:dialogTitle="@string/status_bar_hd_calling_indicator_title"
+            android:entries="@array/status_bar_hd_calling_indicator_entries"
+            android:entryValues="@array/status_bar_hd_calling_indicator_values"
+            android:persistent="false" />
+
         <org.evolution.settings.preferences.LineageSystemSettingPickerListPreference
             android:key="status_bar_clock"
             android:title="@string/status_bar_clock_position_title"
