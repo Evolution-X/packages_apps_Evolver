@@ -35,6 +35,7 @@ import lineageos.preference.LineageSystemSettingListPreference;
 
 import org.evolution.settings.preferences.SystemSettingListPreference;
 import org.evolution.settings.preferences.ExpressiveDialogs;
+import org.evolution.settings.preferences.SecureSettingListPreference;
 import org.evolution.settings.preferences.SystemSettingSeekBarPreference;
 import org.evolution.settings.preferences.SystemSettingSwitchPreference;
 import org.evolution.settings.preferences.colorpicker.SystemSettingColorPickerPreference;
@@ -64,6 +65,15 @@ public class StatusBar extends SettingsPreferenceFragment implements
     private static final String LOGO_COLOR_PICKER = "status_bar_logo_color_picker";
     private static final String LOGO_CUSTOM_STYLE = "status_bar_logo_style";
     private static final String LOGO_CUSTOM_IMAGE = "status_bar_logo_custom_image";
+    private static final String KEY_HD_CALLING_INDICATOR = "status_bar_hd_calling_indicator";
+
+    // Read by SystemUI through TunerService, so they live in Settings.Secure
+    private static final String HD_CALLING_SHOW = "status_bar_show_hd_calling";
+    private static final String HD_CALLING_STYLE = "status_bar_hd_calling_style";
+
+    private static final int HD_CALLING_HIDDEN = 0;
+    private static final int HD_CALLING_SIGNAL = 1;
+    private static final int HD_CALLING_BADGE = 2;
 
     private static final String KEY_CLOCK_CHIP_GRADIENT_COLOR_MODE =
             "statusbar_clock_chip_gradient_color_mode";
@@ -107,6 +117,8 @@ public class StatusBar extends SettingsPreferenceFragment implements
     private SystemSettingColorPickerPreference mClockChipGradientEndColor;
     private SystemSettingSeekBarPreference mClockChipGradientAngle;
     private Preference mClockChipGradientMaskText;
+
+    private SecureSettingListPreference mHdCallingIndicator;
 
     private SystemSettingListPreference mCarrierMode;
     private Preference mCustomCarrierTextPref;
@@ -186,6 +198,15 @@ public class StatusBar extends SettingsPreferenceFragment implements
                 UserHandle.USER_CURRENT);
         updateClockChipGradientPrefsVisibility(currentChipStyle,
                 getClockChipGradientColorMode());
+
+        mHdCallingIndicator = findPreference(KEY_HD_CALLING_INDICATOR);
+        if (!TelephonyUtils.isVoiceCapable(context)) {
+            mIconsCategory.removePreference(mHdCallingIndicator);
+            mHdCallingIndicator = null;
+        } else {
+            mHdCallingIndicator.setOnPreferenceChangeListener(this);
+            updateHdCallingIndicator();
+        }
 
         if (!TelephonyUtils.isVoiceCapable(getContext())) {
             Preference carrierCategory = findPreference(STATUS_BAR_CARRIER_KEY);
@@ -303,8 +324,50 @@ public class StatusBar extends SettingsPreferenceFragment implements
             }
             updateCustomCarrierTextPrefVisibility(value);
             return true;
+        } else if (preference == mHdCallingIndicator) {
+            Integer value = parseIntegerValue(newValue);
+            if (value == null) {
+                return false;
+            }
+            Settings.Secure.putIntForUser(resolver, HD_CALLING_SHOW,
+                    value != HD_CALLING_HIDDEN ? 1 : 0, UserHandle.USER_CURRENT);
+            if (value != HD_CALLING_HIDDEN) {
+                Settings.Secure.putIntForUser(resolver, HD_CALLING_STYLE,
+                        value == HD_CALLING_BADGE ? 1 : 0, UserHandle.USER_CURRENT);
+            }
+            updateHdCallingSummary(value);
+            return true;
         }
         return false;
+    }
+
+    /** The indicator state is split across two keys, also toggled by the status bar tuner. */
+    private void updateHdCallingIndicator() {
+        if (mHdCallingIndicator == null) {
+            return;
+        }
+        ContentResolver resolver = requireContext().getContentResolver();
+        int value = HD_CALLING_HIDDEN;
+        if (Settings.Secure.getIntForUser(resolver, HD_CALLING_SHOW, 0,
+                UserHandle.USER_CURRENT) != 0) {
+            value = Settings.Secure.getIntForUser(resolver, HD_CALLING_STYLE, 0,
+                    UserHandle.USER_CURRENT) == 1 ? HD_CALLING_BADGE : HD_CALLING_SIGNAL;
+        }
+        mHdCallingIndicator.setValue(String.valueOf(value));
+        updateHdCallingSummary(value);
+    }
+
+    /**
+     * The stacked dual SIM icon has no room for HD inside its bars, so SystemUI always draws a
+     * badge there. Say so instead of claiming the indicator sits inside the signal icon.
+     */
+    private void updateHdCallingSummary(int value) {
+        if (value == HD_CALLING_SIGNAL
+                && TelephonyUtils.hasMultipleActiveSubscriptions(requireContext())) {
+            mHdCallingIndicator.setSummary(R.string.status_bar_hd_calling_indicator_signal_stacked);
+        } else {
+            mHdCallingIndicator.setSummary("%s");
+        }
     }
 
     @Override
@@ -544,6 +607,7 @@ public class StatusBar extends SettingsPreferenceFragment implements
     public void onResume() {
         super.onResume();
         updateClockChipSummary();
+        updateHdCallingIndicator();
         PreferenceUtils.reloadCustomPrimarySwitches(getPreferenceScreen());
     }
 
@@ -564,6 +628,7 @@ public class StatusBar extends SettingsPreferenceFragment implements
                     }
 
                     if (!TelephonyUtils.isVoiceCapable(context)) {
+                        keys.add(KEY_HD_CALLING_INDICATOR);
                         keys.add(CARRIER_NAME);
                         keys.add(CUSTOM_CARRIER_LABEL);
                     }

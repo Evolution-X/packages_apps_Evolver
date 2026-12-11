@@ -1607,6 +1607,19 @@
         <item>2</item>
     </string-array>
 
+    <!-- HD calling indicator -->
+    <string-array name="status_bar_hd_calling_indicator_entries">
+        <item>@string/status_bar_hd_calling_indicator_hidden</item>
+        <item>@string/status_bar_hd_calling_indicator_signal</item>
+        <item>@string/status_bar_hd_calling_indicator_badge</item>
+    </string-array>
+
+    <string-array name="status_bar_hd_calling_indicator_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
     <!-- Carrier name on lockscreen/statusbar -->
     <string-array name="status_bar_carrier_display_entries">
         <item>@string/never</item>
