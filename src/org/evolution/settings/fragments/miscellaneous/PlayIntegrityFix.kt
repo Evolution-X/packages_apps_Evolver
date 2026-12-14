@@ -45,7 +45,8 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
     private val isPifEnabled: Boolean
         get() = Settings.System.getInt(
             requireContext().contentResolver,
-            PIF_ENABLED_KEY, 1
+            PIF_ENABLED_KEY,
+            if (android.os.SystemProperties.getBoolean(PIF_DEFAULT_PROP, true)) 1 else 0,
         ) != 0
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
@@ -528,6 +529,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         private const val SAFETY_CORE_PACKAGE       = "com.google.android.safetycore"
         private const val VELVET_PACKAGE            = "com.google.android.googlequicksearchbox"
         private const val PIF_ENABLED_KEY = "spoof_pif_enabled"
+        private const val PIF_DEFAULT_PROP = "ro.evolution.spoof.pif"
         internal const val LAST_AUTO_FETCH_KEY = "spoof_pif_last_auto_fetch"
 
         /** Rows of the [PifDialog.Channel] picker, in order. */
