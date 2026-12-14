@@ -11,6 +11,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.os.SystemProperties
 import android.os.UserHandle
 import android.view.LayoutInflater
 import android.view.View
@@ -139,6 +140,7 @@ class TrickyStore : SettingsPreferenceFragment() {
         private val CACHE_TRUST_WINDOW_MS = TimeUnit.DAYS.toMillis(7)
 
         private const val TRICKYSTORE_ENABLED_KEY    = "spoof_trickystore_enabled"
+        private const val TRICKYSTORE_DEFAULT_PROP   = "ro.evolution.spoof.trickystore"
         private const val AUTO_TARGET_KEY            = "spoof_trickystore_auto_target"
         private const val KEYBOX_ALERTS_KEY          = "spoof_trickystore_keybox_alerts"
         private const val DUCK_RKP_ENABLED_KEY       = "spoof_duck_rkp_enabled"
@@ -191,7 +193,10 @@ class TrickyStore : SettingsPreferenceFragment() {
 
     private val isTrickyStoreEnabled: Boolean
         get() = Settings.System.getInt(
-            requireContext().contentResolver, TRICKYSTORE_ENABLED_KEY, 1) != 0
+            requireContext().contentResolver,
+            TRICKYSTORE_ENABLED_KEY,
+            if (SystemProperties.getBoolean(TRICKYSTORE_DEFAULT_PROP, true)) 1 else 0,
+        ) != 0
 
     // ---- Activity-result launchers ------------------------------------------
 
