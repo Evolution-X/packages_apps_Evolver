@@ -248,9 +248,13 @@ internal fun PlayIntegrityFixContent(state: PifUiState, actions: PifActions) {
                 }
 
                 ExpressiveGroup(title = stringResource(R.string.pif_advanced_settings)) {
+                    // On unless the config turns it off, like the framework. The deprecated
+                    // spoofVendingBuild only counts when spoofVendingFinger isn't set.
                     val finger = config["spoofVendingFinger"].orEmpty()
+                    val fingerOn = flagOn(
+                        finger.ifEmpty { config["spoofVendingBuild"] }, default = true)
                     val customFinger = finger.isNotEmpty() &&
-                        finger !in listOf("0", "1", "true", "false")
+                        finger.lowercase() !in listOf("0", "1", "true", "false")
                     if (customFinger) {
                         item {
                             ExpressiveNavRow(
@@ -267,7 +271,7 @@ internal fun PlayIntegrityFixContent(state: PifUiState, actions: PifActions) {
                             ExpressiveSwitchRow(
                                 titleText = stringResource(R.string.pif_spoof_vending_finger_title),
                                 summaryText = stringResource(R.string.pif_vending_finger_same),
-                                isChecked = finger == "1" || finger.equals("true", true),
+                                isChecked = fingerOn,
                                 isEnabled = controlsEnabled,
                                 onChange = { actions.onVendingFingerChange(if (it) "1" else "0") },
                             )
