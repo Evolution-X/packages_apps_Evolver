@@ -455,7 +455,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                 // from the new one (PlayIntegritySpoofService.deriveFieldsFromFingerprint).
                 // MODEL and MANUFACTURER can't be derived and stay as edited.
                 listOf("BRAND", "PRODUCT", "DEVICE", "ID", "INCREMENTAL", "TYPE", "TAGS",
-                    "RELEASE", "_canary_month", "_canary_release_date",
+                    "RELEASE", "DISPLAY", "_canary_month", "_canary_release_date",
                     PixelDeviceRepository.CONFIG_ANDROID_VERSION_KEY,
                     PixelDeviceRepository.CONFIG_QPR_KEY).forEach { json.remove(it) }
             }
