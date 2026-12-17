@@ -54,6 +54,15 @@
     <string name="screen_off_animation_desaturate">Zmniejsz nasycenie</string>
     <string name="screen_off_animation_shutter">Migawka</string>
     <string name="screen_off_animation_blackhole">Czarna dziura</string>
+    <string name="screen_off_animation_burn">Ogień</string>
+    <string name="screen_off_animation_particle">Cząsteczka</string>
+    <string name="screen_off_animation_shatter">Rozpad</string>
+    <string name="screen_off_animation_neon">Neonowy</string>
+    <string name="screen_off_animation_halftone">Półtony</string>
+    <string name="screen_off_animation_flash">Błysk</string>
+    <string name="screen_off_animation_thermal">Termiczny</string>
+    <string name="screen_off_animation_peel">Odklejanie</string>
+    <string name="screen_off_animation_ripple">Fala</string>
     <string name="themes_udfps_animation_title">Animacja odcisku palca</string>
     <string name="themes_udfps_animation_summary">Ustaw styl animacji odcisku palca</string>
     <string name="dialog_blur_title">Rozmycie dialogów i dymków</string>
@@ -1154,7 +1163,7 @@
     <string name="pif_android_version">Android %1$d</string>
     <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
     <string name="pif_stable_build">Kompilacja stabilna</string>
-    <string name="pif_footer_body">Testowy odcisk palca jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy upłynie około dwa tygodnie od daty jego wygaśnięcia. Konfiguracje testowe wygasają po około 6 tygodniach od daty wydania — data wygaśnięcia jest wyświetlana w podsumowaniu aktywnej konfiguracji.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz testowy odcisk palca Pixel i wybierz telefon.\n2. Jeśli nie znaleziono żadnych telefonów, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła.\nPliki konfiguracyjne nie są dostarczane.\n3. Sprawdź ponownie stan integralności Google Play.\n\nZawsze usuwaj aktywną konfigurację przed zaimportowaniem nowej. \nWczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje awarię silnej integralności TrickyStore, nawet z prawidłowym kluczem.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw wyłączone, chyba że zalecono inaczej. Fałszowanie odcisku palca w Sklepie Google Play jest rzadko potrzebne i może powodować problemy.\n• Fałszowanie SDK w Sklepie Google Play — wprowadza SDK 32 do Sklepu Google Play, aby wymusić ścieżkę werdyktu starszej wersji sprzed Androida 13.\nMoże to zakłócić działanie Sklepu Google Play, więc wyłącz tę opcję, chyba że jest to testowane.\n• Fałszowanie pól kompilacji i właściwości systemu — pozostaw włączone. Przekazują one odcisk palca do DroidGuard.\n• Fałszowanie dostawcy zestawu kluczy — wyłącz, gdy używany jest zestaw kluczy, ponieważ omija to atestację zestawu kluczy.\n• Fałszowanie podpisu ROM — eksperymentalne.</string>
+    <string name="pif_footer_body">Odcisk palca Canary jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy do jego wygaśnięcia pozostaje około dwóch tygodni. \nKonfiguracje Canary wygasają po około 6 tygodniach od daty wydania. \nData wygaśnięcia jest widoczna w podsumowaniu aktywnej konfiguracji.\n\nOdcisk palca Beta jest sprawdzany maksymalnie raz dziennie i zastępowany po opublikowaniu nowszej aktualizacji OTA Beta dla tego samego telefonu. \nUżywaj Beta, gdy preferowany telefon nie jest już dostępny w Canary.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz odcisk palca Pixel, wybierz Canary lub Beta, a następnie telefon.\n2. Jeśli nie znaleziono żadnych telefonów, zaimportuj działającą konfigurację poprawki integracji Google Play z zaufanego źródła.\nPliki konfiguracyjne nie są udostępniane.\n3. Ponownie sprawdź stan integralności Google Play.\n\nPrzed zaimportowaniem nowej konfiguracji zawsze usuń aktywną konfigurację. Wczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje niepowodzenie silnej integralności w TrickyStore, nawet przy użyciu prawidłowego zestawu kluczy.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play – pozostaw włączone.\nZapewnia Sklepowi Google Play ten sam odcisk palca co DroidGuard. \nWyłącz go, jeśli Sklep Google Play działa nieprawidłowo.\n• Fałszowanie SDK w Sklepie Google Play – ustawia dla Sklepu Google Play SDK 32, aby wymusić starszą ścieżkę werdyktu sprzed Androida 13. \nMoże powodować problemy z działaniem Sklepu Google Play, dlatego pozostaw wyłączone chyba że przeprowadzasz testy.\n• Fałszowanie pól kompilacji i właściwości systemowych – pozostaw włączone. Ustawia odcisk palca DroidGuard, a pola kompilacji również Google Pay.\n• Fałszowanie dostawcy zestawu kluczy– pozostaw wyłączone podczas korzystania z zestawu kluczy, ponieważ omija poświadczanie zestawu kluczy.\n• Fałszowanie podpisu ROM – funkcja eksperymentalna.</string>
     <string name="pif_invalid_fingerprint">Nieprawidłowy format odcisku palca</string>
     <string name="pif_no_devices_found">Nie znaleziono urządzeń</string>
     <string name="pif_advanced_settings">Zaawansowane fałszowanie</string>
@@ -1163,7 +1172,7 @@
     <string name="pif_spoof_vending_sdk_summary">Wyświetla SDK 32 w Sklepie Google Play, aby wymusić starszą ścieżkę werdyktu &lt;A13. Nigdy nie ustawiaj wersji wyższej niż rzeczywisty SDK. Może to zakłócić działanie Sklepu Google Play, więc nie ustawiaj wyższego, chyba że w celach testowych</string>
     <string name="pif_vending_finger_custom_summary">Niestandardowy odcisk palca: %1$s</string>
     <string name="pif_spoof_build_title">Sfałszuj pola kompilacji</string>
-    <string name="pif_spoof_build_summary">Przedstaw pola kompilacji odcisku palca (model, telefonu, odcisk palca, …) w programie DroidGuard</string>
+    <string name="pif_spoof_build_summary">Przekazuj pola kompilacji odcisku palca (model, telefon, odcisk palca itp.) do DroidGuard i Google Pay</string>
     <string name="pif_spoof_props_title">Sfałszuj właściwości systemu</string>
     <string name="pif_spoof_props_summary">Podmień identyfikator kompilacji odcisku palca, poprawkę zabezpieczeń, poziom API oraz tożsamość produktu dla DroidGuard</string>
     <string name="pif_spoof_provider_title">Sfałszuj dostawcę zestawu kluczy</string>
@@ -1172,8 +1181,8 @@
     <string name="pif_spoof_signature_summary">Eksperymentalne. Obejście blokady testowych kluczy ROM przez DroidGuard</string>
     <string name="pif_reset_advanced_title">Zresetuj zaawansowane fałszowanie</string>
     <string name="pif_reset_advanced_message">Zresetować wszystkie zaawansowane opcje fałszowania do ustawień domyślnych? Bieżący odcisk palca zostanie zachowany.</string>
-    <string name="pif_vending_finger_disabled">Wyłączone (domyślnie)</string>
-    <string name="pif_vending_finger_same">Tak samo jak odcisk palca DroidGuard</string>
+    <string name="pif_vending_finger_disabled">Wyłączony</string>
+    <string name="pif_vending_finger_same">Przekazuj odcisk palca DroidGuard do Sklepu Google Play</string>
     <string name="pif_fingerprint_spoofing">Fałszowanie</string>
     <string name="pif_active_model">Aktywny: %1$s</string>
     <string name="pif_canary_fingerprint">Testowy odcisk palca</string>
