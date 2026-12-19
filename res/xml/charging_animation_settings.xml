@@ -114,6 +114,16 @@
             android:entryValues="@array/charging_plug_animation_values"
             android:defaultValue="0" />
 
+        <!-- Plug-in animation theme -->
+        <Preference
+            android:key="charging_plug_theme"
+            android:title="@string/charging_plug_theme_title"
+            android:summary="@string/charging_plug_theme_summary">
+            <intent
+                android:targetPackage="com.crdroid.themestore"
+                android:targetClass="com.crdroid.themestore.charging.ChargingAnimationsActivity" />
+        </Preference>
+
     </PreferenceCategory>
 
 </PreferenceScreen>

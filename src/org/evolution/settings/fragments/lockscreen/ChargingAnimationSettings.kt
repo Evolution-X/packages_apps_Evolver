@@ -307,6 +307,8 @@ class ChargingAnimationSettings : SettingsPreferenceFragment(),
         previewStyle = -1
         previewColorMode = -1
         previewPlug = readInt(KEY_PLUG, PLUG_DEFAULT)
+        // The theme store resets it when a charging overlay is applied there.
+        plugAnimationPref?.value = previewPlug.toString()
         started = true
         syncPreview()
         if (plugMode) startPlug() else preview?.show()
