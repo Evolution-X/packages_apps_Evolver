@@ -97,6 +97,16 @@
                 <intent android:action="com.android.settings.action.STATUS_BAR_TUNER" />
         </Preference>
 
+        <!-- Signal icons -->
+        <Preference
+            android:key="signal_icons"
+            android:title="@string/theme_customization_signal_icon_title"
+            android:summary="@string/theme_customization_signal_icon_summary">
+            <intent
+                android:targetPackage="com.crdroid.themestore"
+                android:targetClass="com.crdroid.themestore.signal.SignalIconsActivity" />
+        </Preference>
+
         <!-- HD calling (VoLTE/VoNR) indicator, written to the tuner keys by StatusBar -->
         <org.evolution.settings.preferences.SecureSettingListPreference
             android:key="status_bar_hd_calling_indicator"
