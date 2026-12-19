@@ -93,6 +93,16 @@
         android:key="themes_icons_category"
         android:title="@string/themes_icons_category">
 
+        <!-- System icon pack -->
+        <Preference
+            android:key="icon_pack"
+            android:title="@string/theme_customization_icon_pack_title"
+            android:summary="@string/theme_customization_icon_pack_summary">
+            <intent
+                android:targetPackage="com.crdroid.themestore"
+                android:targetClass="com.crdroid.themestore.iconpacks.IconPacksActivity" />
+        </Preference>
+
         <!-- Themes -->
         <Preference
             android:key="custom_system_theme"
