@@ -21,7 +21,7 @@
     <string name="power_menu_summary">Acciones, pantalla de bloqueo</string>
     <string name="miscellaneous_title">Varios</string>
     <string name="miscellaneous_summary">Centro de Suplantación, opciones de desarrollador</string>
-    <string name="about_title">Evolution X</string>
+    <string name="about_title">Evolución X</string>
     <string name="about_summary">Acerca de nuestra ROM</string>
     <string name="gestures_category_title">Gestos</string>
     <!-- Reorganized categories -->
@@ -51,7 +51,7 @@
     <string name="screen_off_animation_crt">CRT</string>
     <string name="screen_off_animation_scale">Escala</string>
     <string name="screen_off_animation_iris">Iris</string>
-    <string name="screen_off_animation_desaturate">Desaturar</string>
+    <string name="screen_off_animation_desaturate">Desatorar</string>
     <string name="screen_off_animation_shutter">Obturador</string>
     <string name="screen_off_animation_blackhole">Agujero negro</string>
     <string name="screen_off_animation_burn">Quemadura</string>
@@ -72,8 +72,8 @@
     <string name="boot_animation_applied_error">Error al aplicar la animación de inicio</string>
     <string name="boot_animation_preview_title">Vista previa de animación de inicio</string>
     <string name="boot_animation_no_preview">No hay avance disponible</string>
-    <string name="boot_animation_custom_pick">Elegir un zip de animación de arranque</string>
-    <string name="boot_animation_custom_replace">Toca para elegir un zip diferente</string>
+    <string name="boot_animation_custom_pick">Elegir un ZIP de animación de arranque</string>
+    <string name="boot_animation_custom_replace">Toca para elegir un ZIP diferente</string>
     <string name="boot_animation_download_size">Descargar · %1$s</string>
     <string name="boot_animation_downloaded_size">Descargado · %1$s</string>
     <string name="boot_animation_downloading">Descargando · %1$d%%</string>
@@ -87,22 +87,24 @@
     <string name="color_settings_category">Ajustes de color</string>
     <string name="advanced_settings_category">Ajustes avanzados</string>
     <string name="use_wallpaper_colors_title">Usar colores del fondo de pantalla</string>
-    <string name="use_wallpaper_colors_desc">Extraer colores de tu fondo de pantalla</string>
+    <string name="use_wallpaper_colors_desc">Extraer colores desde tu fondo de pantalla</string>
     <string name="custom_seed_color_title">Color base personalizado</string>
     <string name="theme_style_title">Estilo del tema</string>
     <string name="fidelity_title">Fidelidad de color</string>
-    <string name="fidelity_desc">Conservar el color base original con mayor precisión</string>
+    <string name="fidelity_desc">Conservar el color original de la semilla con mayor precisión</string>
     <string name="contrast_level_title">Nivel de contraste</string>
     <string name="chroma_boost_title">Refuerzo de croma</string>
     <string name="about_color_customization_title">Acerca de la personalización de color</string>
-    <string name="about_color_customization_desc">Los cambios de color se aplican en todo el sistema a todas las aplicaciones compatibles con el tema Material You.\nAjustar estos colores puede afectar la apariencia de las aplicaciones en tu dispositivo.</string>
+    <string name="about_color_customization_desc">    Los cambios en el color se aplican en todo el sistema a todas las aplicaciones que soporten la temática de Material Tú.
+    \nAjustar estos colores puede afectar la apariencia de las aplicaciones en tu dispositivo.
+    </string>
     <string name="wallpaper_seed_color_title">Elegir del fondo de pantalla</string>
-    <string name="wallpaper_seed_color_desc">Extraer color de tu fondo de pantalla actual</string>
+    <string name="wallpaper_seed_color_desc">Extrae los colores de tu fondo de pantalla actual.</string>
     <string name="monet_engine_style_tonal_spot">Tonal Spot (por defecto)</string>
     <string name="monet_engine_style_vibrant">Vibrante</string>
     <string name="monet_engine_style_expressive">Expresivo</string>
-    <string name="monet_engine_style_spritz">Spritz</string>
-    <string name="monet_engine_style_rainbow">Arcoiris</string>
+    <string name="monet_engine_style_spritz">Sprite</string>
+    <string name="monet_engine_style_rainbow">Arcoíris</string>
     <string name="monet_engine_style_fruit_salad">Ensalada de frutas</string>
     <string name="monet_engine_style_content">Contenido</string>
     <string name="monet_engine_style_monochromatic">Monocromático</string>
@@ -110,26 +112,26 @@
     <string name="monet_engine_color_source_home">Fondo de pantalla</string>
     <string name="monet_engine_color_source_lock">Fondo de pantalla de bloqueo</string>
     <!-- Per-palette chroma override -->
-    <string name="chroma_accent1_title">Croma primario</string>
+    <string name="chroma_accent1_title">Color primario</string>
     <string name="chroma_accent2_title">Croma secundario</string>
-    <string name="chroma_accent3_title">Croma terciario</string>
-    <string name="chroma_neutral1_title">Croma neutro</string>
-    <string name="chroma_neutral2_title">Croma variante neutro</string>
+    <string name="chroma_accent3_title">Croma terciaria</string>
+    <string name="chroma_neutral1_title">Croma neutral</string>
+    <string name="chroma_neutral2_title">Croma variante neutral</string>
     <!-- Hue / tone category -->
     <string name="hue_tone_settings_category">Tono y luminosidad</string>
     <!-- Hue rotation -->
-    <string name="hue_shift_title">Rotación de tono</string>
+    <string name="hue_shift_title">Rotación de tonalidad</string>
     <string name="hue_shift_desc">Rota el color de semilla. Produce tonos adyacentes armoniosos sin cambiar el color de tu semilla manualmente.</string>
     <!-- Tone shifts -->
-    <string name="tone_shift_light_title">Sesgo de luminosidad (modo claro)</string>
-    <string name="tone_shift_light_desc">Aclara (+) u oscurece (−) todos los colores del modo claro, independientemente del contraste.</string>
-    <string name="tone_shift_dark_title">Sesgo de luminosidad (modo oscuro)</string>
-    <string name="tone_shift_dark_desc">Aclara (+) u oscurece (−) todos los colores del modo oscuro, independientemente del contraste.</string>
+    <string name="tone_shift_light_title">Persiana de la luz (modo claro)</string>
+    <string name="tone_shift_light_desc">Cambia todos los colores de modo claro más claro (+) o más oscuro (−) independientemente del contraste</string>
+    <string name="tone_shift_dark_title">Persiana de la luz (modo oscuro)</string>
+    <string name="tone_shift_dark_desc">Cambia todos los colores del modo oscuro más claro (+) o más oscuro (−) independientemente del contraste</string>
     <!-- Secondary seed -->
-    <string name="secondary_seed_category">Color base secundario</string>
+    <string name="secondary_seed_category">Color de semilla secundaria</string>
     <string name="use_secondary_seed_title">Usar color base secundario</string>
-    <string name="use_secondary_seed_desc">Genera las paletas secundaria y terciaria a partir de un color base independiente para temas de dos tonos.</string>
-    <string name="secondary_seed_color_title">Color base secundario</string>
+    <string name="use_secondary_seed_desc">Maneja las paletas secundarias y terciarias de un color separado de semilla para el tema de dos tonos.</string>
+    <string name="secondary_seed_color_title">Color de semilla secundaria</string>
     <!-- Lock screen -->
     <string name="lock_screen_interface_category">Interfaz</string>
     <string name="lock_screen_widgets_category">Complementos</string>
@@ -151,11 +153,11 @@
     <!-- Lock screen/Pulse music visualizer -->
     <string name="pulse_settings_title">Visualizador de pulso</string>
     <string name="pulse_settings_summary">Mostrar un visualizador de barra en la pantalla de bloqueo mientras se reproduce música</string>
-    <string name="pulse_bass_haptics_title">Háptica de graves</string>
+    <string name="pulse_bass_haptics_title">Hápticas de graves</string>
     <string name="pulse_bass_haptics_none">Sin vibración sutil en picos de graves agudos</string>
-    <string name="pulse_bass_haptics_running">Solo cuando se muestra Pulse</string>
+    <string name="pulse_bass_haptics_running">Solo cuando se muestra el pulso</string>
     <string name="pulse_bass_haptics_always">Siempre que la reproducción multimedia esté activa</string>
-    <string name="pulse_bass_haptics_disabled_amplitude">No disponible en el modo de captura de amplitud</string>
+    <string name="pulse_bass_haptics_disabled_amplitude">No disponible en modo de captura de amplitud</string>
     <string name="pulse_rounded_bars_title">Barras redondeadas</string>
     <string name="pulse_rounded_bars_summary">Barras de visualización con esquinas redondeadas</string>
     <string name="pulse_color">Color del visualizador</string>
@@ -169,8 +171,8 @@
     <string name="pulse_renderer_solid">Líneas sólidas</string>
     <string name="pulse_renderer_fading">Bloques desvaneciéndose</string>
     <string name="pulse_renderer_neon_glow">Brillo neón</string>
-    <string name="pulse_renderer_retro_vu_meter">Medidor VU retro</string>
-    <string name="pulse_renderer_minimal_wave">Onda mínima</string>
+    <string name="pulse_renderer_retro_vu_meter">Indicador Analógico</string>
+    <string name="pulse_renderer_minimal_wave">Onda Mínima</string>
     <string name="pulse_renderer_sparkle">Brillo</string>
     <string name="pulse_renderer_matrix">Matriz</string>
     <string name="pulse_renderer_particle">Partícula</string>
@@ -195,7 +197,7 @@
     <string name="lockscreen_custom_clock_style_title">Estilo de reloj personalizado</string>
     <string name="lockscreen_custom_clock_style_summary">Configurar estilos de reloj de la pantalla de bloqueo</string>
     <string name="lockscreen_custom_clock_style_highlight_text">Desliza hacia la izquierda o derecha para previsualizar los estilos de reloj</string>
-    <string name="lockscreen_custom_clock_style_info">El estilo de reloj personalizado reemplaza los estilos de reloj AOSP por relojes personalizados. Smartspace se desactivará. Puedes activar y usar el clima personalizado en su lugar.</string>
+    <string name="lockscreen_custom_clock_style_info">El estilo de reloj personalizado sustituye los estilos de reloj de AOSP por relojes personalizados. Smartspace quedará desactivado. En su lugar, puedes activar y utilizar el servicio de clima personalizado.</string>
     <string name="lockscreen_custom_clock_opacity_title">Opacidad del reloj</string>
     <string name="lockscreen_custom_clock_opacity_summary">Ajusta la transparencia del estilo de reloj personalizado</string>
     <string name="lockscreen_custom_clock_frame_margin_top_title">Margen superior</string>
@@ -300,7 +302,7 @@
     <string name="nowplaying_saved_empty_summary">Toca el corazón en una canción reconocida para guardarla aquí</string>
     <string name="nowplaying_saved_remove">Eliminar</string>
     <string name="nowplaying_saved_no_music_app">No se encontró ninguna aplicación de música para reproducir esta canción</string>
-    <string name="nowplaying_pixel_native_summary">Este dispositivo ya ofrece Now Playing de forma nativa mediante la indicación ambiente de Pixel</string>
+    <string name="nowplaying_pixel_native_summary">Este dispositivo ya proporciona ahora reproducción nativamente a través de la indicación ambiental de Pixel</string>
     <!-- Lock screen/Weather -->
     <string name="weather_settings_title">Configuración del clima</string>
     <string name="weather_settings_summary">Seleccionar iconos y servicio del clima</string>
@@ -324,7 +326,7 @@
     <string name="ambient_display_category_title">Pantalla ambiente</string>
     <string name="ambient_bottom_title">Contenido inferior de AOD</string>
     <string name="ambient_battery_disable_title">Desactivado</string>
-    <string name="ambient_battery_percent_title">Porcentaje de la bateria</string>
+    <string name="ambient_battery_percent_title">Nivel de batería</string>
     <string name="ambient_battery_both_title">Nivel y temperatura de la batería</string>
     <string name="ambient_battery_cpu_battery_temperature_title">Nivel de batería y temperatura (batería y CPU)</string>
     <string name="ambient_user_name_title">Nombre de Usuario</string>
@@ -337,7 +339,7 @@
     <string name="keyguard_scrim_transparent_summary">Oculta la capa de atenuación del fondo de la pantalla de bloqueo</string>
     <!-- Lock screen/Smartspace -->
     <string name="lockscreen_smartspace_title">Smartspace</string>
-    <string name="lockscreen_smartspace_summary">Muestra Google Smartspace cuando esté disponible</string>
+    <string name="lockscreen_smartspace_summary">Mostrar Google Smartspace cuando esté disponible</string>
     <string name="lockscreen_smartspace_custom_clock_info">No disponible mientras esté activado un estilo de reloj personalizado</string>
     <!-- Lock screen/Depth wallpaper -->
     <string name="depthwall_file_header_select_title">Seleccionar sujeto del fondo de profundidad</string>
@@ -388,7 +390,7 @@
     <string name="status_bar_hd_calling_indicator_hidden">Oculto</string>
     <string name="status_bar_hd_calling_indicator_signal">Icono de señal interior</string>
     <string name="status_bar_hd_calling_indicator_badge">Separar insignia</string>
-    <string name="status_bar_hd_calling_indicator_signal_stacked">Icono de señal interior. Se muestra como una insignia mientras dos SIMs están activos</string>
+    <string name="status_bar_hd_calling_indicator_signal_stacked">Icono de señal interior. Se muestra como una insignia mientras dos SIM están activos</string>
     <string name="status_bar_colored_icons_title">Iconos coloreados</string>
     <string name="status_bar_colored_icons_summary">Usa iconos del lanzador para las notificaciones de aplicaciones</string>
     <string name="status_bar_notif_count_title">Contador de notificaciones</string>
@@ -452,7 +454,7 @@
     <string name="status_bar_clock_position_center">Centro</string>
     <string name="status_bar_clock_seconds_title">Segundos del reloj</string>
     <string name="status_bar_clock_seconds_summary">Mostrar segundos junto al reloj en la barra de estado</string>
-    <string name="status_bar_clock_auto_hide_title">Auto ocultar el reloj</string>
+    <string name="status_bar_clock_auto_hide_title">Autoocultar el reloj</string>
     <string name="status_bar_clock_auto_hide_summary">Ocultar reloj en la pantalla de inicio</string>
     <string name="status_bar_am_pm_title">AM/PM</string>
     <string name="status_bar_am_pm_info">Reloj de 24 horas activado</string>
@@ -532,7 +534,7 @@
     <string name="status_bar_logo_style_spiderman">El hombre araña</string>
     <string name="status_bar_logo_style_superman">Superman</string>
     <string name="status_bar_logo_style_windows">Windows</string>
-    <string name="status_bar_logo_style_xbox">XBOX</string>
+    <string name="status_bar_logo_style_xbox">Xbox</string>
     <string name="status_bar_logo_style_ghost">Fantasma</string>
     <string name="status_bar_logo_style_ninja">Ninja</string>
     <string name="status_bar_logo_style_robot">Robot</string>
@@ -560,7 +562,7 @@
     <string name="network_traffic_mode_up">Solo subida</string>
     <string name="network_traffic_mode_down">Solo descarga</string>
     <string name="network_traffic_mode_all">Subida y descarga</string>
-    <string name="network_traffic_autohide">Auto ocultar el reloj</string>
+    <string name="network_traffic_autohide">Autoocultar el reloj</string>
     <string name="network_traffic_autohide_summary">Ocultar el monitor de tráfico cuando esté inactivo</string>
     <string name="network_traffic_autohide_threshold">Límite de inactividad</string>
     <string name="network_traffic_refresh_interval_title">Intervalo de actualización</string>
@@ -571,17 +573,17 @@
     <string name="network_traffic_hidearrow">Ocultar flechas</string>
     <string name="network_traffic_hidearrow_summary">Ocultar las flechas del indicador de tráfico de red</string>
     <!-- Status bar/Dynamic Bar -->
-    <string name="dynamic_bar">Dynamic Bar</string>
+    <string name="dynamic_bar">Barra dinámica</string>
     <string name="dynamic_bar_summary">Chip inteligente en la barra de estado para eventos activos como grabación, multimedia, temporizadores y más</string>
     <string name="dynamic_bar_enable_summary">Muestra un chip dinámico en la barra de estado para eventos en directo</string>
-    <string name="dynamic_bar_keyguard_enable">Dynamic Bar en la pantalla de bloqueo</string>
-    <string name="dynamic_bar_keyguard_enable_summary">Reemplaza la indicación de la pantalla de bloqueo por un chip de Dynamic Bar</string>
+    <string name="dynamic_bar_keyguard_enable">Barra dinámica en la pantalla de bloqueo</string>
+    <string name="dynamic_bar_keyguard_enable_summary">Reemplazar la indicación del teclado por una barra dinámica en la pantalla de bloqueo</string>
     <string name="dynamic_bar_keyguard_battery_chip">Información de la batería en la pantalla de bloqueo</string>
     <string name="dynamic_bar_haptics">Vibración al tocar</string>
     <string name="dynamic_bar_haptics_summary">Vibra sutilmente al tocar el chip</string>
     <string name="dynamic_bar_chip_morph">Animación de transformación</string>
     <string name="dynamic_bar_chip_morph_summary">Expande el chip en su panel y lo reduce al cerrar</string>
-    <string name="dynamic_bar_center_island">Modo Dynamic Island</string>
+    <string name="dynamic_bar_center_island">Modo Isla Dinámica</string>
     <string name="dynamic_bar_center_island_summary">Envuelve el chip alrededor de la cámara frontal como una píldora negra, con contenido en directo a ambos lados</string>
     <string name="dynamic_bar_card_style">Estilo de tarjeta</string>
     <string name="dynamic_bar_card_style_frosted">Cristal esmerilado</string>
@@ -614,7 +616,7 @@
     <string name="dynamic_bar_lyrics_keep_screen_on">Mantener la pantalla encendida</string>
     <string name="dynamic_bar_lyrics_keep_screen_on_summary">Mientras la tarjeta expandida muestra la letra de una canción en reproducción</string>
     <string name="dynamic_bar_lyrics_sources">Servidores de letras personalizados</string>
-    <string name="dynamic_bar_lyrics_sources_message">Se consultan antes que lrclib.net, en orden. Introduce direcciones https separadas por punto y coma: una dirección base que responda a /v1/lyrics y /v2/lyrics, o una dirección terminada en /lyrics. Cada servidor recibe el título, artista, duración y aplicación de cada canción.</string>
+    <string name="dynamic_bar_lyrics_sources_message">Se consultan antes que lrclib.net, en orden. Introduce direcciones HTTPS separadas por punto y coma: una dirección base que responda a /v1/lyrics y /v2/lyrics, o una dirección terminada en /lyrics. Cada servidor recibe el título, artista, duración y aplicación de cada canción.</string>
     <string name="dynamic_bar_lyrics_sources_none">Ninguno, solo lrclib.net</string>
     <string name="dynamic_bar_event_notification">Notificaciones</string>
     <string name="dynamic_bar_event_notification_summary">Alertas de notificaciones entrantes</string>
@@ -648,7 +650,7 @@
     <string name="dynamic_bar_event_app_switch_summary">Mostrar chip al cambiar entre aplicaciones recientes</string>
     <string name="dynamic_bar_event_biometric">Desbloqueo biométrico</string>
     <string name="dynamic_bar_event_biometric_summary">Mostrar chip al desbloquear con huella o rostro</string>
-    <string name="dynamic_bar_guide_title">Cómo usar Dynamic Bar</string>
+    <string name="dynamic_bar_guide_title">Cómo utilizar la barra dinámica</string>
     <!-- Dynamic Bar guide: expanded timer demo labels -->
     <string name="dynamic_bar_demo_running">En marcha</string>
     <string name="dynamic_bar_demo_add_minute">+1 min</string>
@@ -656,13 +658,13 @@
     <string name="dynamic_bar_guide_swipe">Cuando hay varios eventos activos, desliza hacia la izquierda o derecha en el chip para alternar entre ellos</string>
     <string name="dynamic_bar_guide_expand">Toca un chip para expandirlo en una tarjeta detallada con controles e información adicional</string>
     <string name="dynamic_bar_guide_dismiss">Desliza la tarjeta expandida para descartarla. El evento continúa en segundo plano</string>
-    <string name="dynamic_bar_guide_keyguard">El chip de Dynamic Bar también aparece en la parte inferior de la pantalla de bloqueo con controles de reproducción y acciones rápidas</string>
+    <string name="dynamic_bar_guide_keyguard">El chip de barra dinámica también aparece en la parte inferior de la pantalla de bloqueo con controles de reproducción y acciones rápidas.</string>
     <string name="dynamic_bar_guide_chip_title">Apariencia del chip</string>
     <string name="dynamic_bar_guide_swipe_title">Desliza entre chips</string>
     <string name="dynamic_bar_guide_expand_title">Toca para expandir</string>
     <string name="dynamic_bar_guide_dismiss_title">Desliza para descartar</string>
     <string name="dynamic_bar_guide_keyguard_title">Chip en pantalla de bloqueo</string>
-    <string name="dynamic_bar_footer_title">Acerca de Dynamic Bar</string>
+    <string name="dynamic_bar_footer_title">Acerca de la barra dinámica</string>
     <string name="dynamic_bar_footer_body">Dynamic Bar transforma tu barra de estado en un centro interactivo. Los chips aparecen y se animan según los eventos del sistema, ofreciéndote información de un vistazo sin interrumpir tu flujo de trabajo.\n\nCada tipo de evento tiene su propio color de acento y una tarjeta expandida con acciones rápidas.</string>
     <!-- Status bar/Cutout progress ring -->
     <string name="cutout_progress_title">Anillo de progreso en el recorte</string>
@@ -724,7 +726,7 @@
     <string name="cutout_progress_badge_offset_y_title">Desplazamiento vertical de la insignia</string>
     <string name="cutout_progress_ring_color_mode_title">Modo de color del anillo</string>
     <string name="cutout_progress_ring_color_mode_accent">Acento</string>
-    <string name="cutout_progress_ring_color_mode_rainbow">Arcoiris</string>
+    <string name="cutout_progress_ring_color_mode_rainbow">Arcoíris</string>
     <string name="cutout_progress_ring_color_mode_custom">Personalizado</string>
     <string name="cutout_progress_glow_enabled_title">Efecto de resplandor</string>
     <string name="cutout_progress_glow_enabled_summary">Añadir un halo alrededor del anillo de progreso</string>
@@ -778,7 +780,7 @@
     <string name="qs_style_preview_off">Desactivado</string>
     <string name="qs_panel_style_card">Tarjeta</string>
     <string name="qs_panel_style_classic">Clásico</string>
-    <string name="qs_panel_style_coloros_shade_title">¿Usar también la cortina de ColorOS?</string>
+    <string name="qs_panel_style_coloros_shade_title">¿Usar también la sombra de ColorOS?</string>
     <string name="qs_panel_style_coloros_shade_message">El panel de ColorOS funciona en cualquier cortina. La cortina de ColorOS añade su efecto cristal detrás de la cortina y sus tarjetas de notificación. Puedes cambiar esto más tarde en Temas, experiencia ColorOS.</string>
     <string name="qs_panel_style_coloros_shade_use">Usar</string>
     <string name="qs_remix_style_title">Estilo Remix</string>
@@ -803,7 +805,7 @@
     <string name="qs_nothing_color_style_flat">Nothing OS 5.0, plano</string>
     <string name="qs_nothing_color_style_translucent">Nothing OS 5.0, translúcido</string>
     <string name="qs_nothing_color_style_classic">Clásico oscuro</string>
-    <string name="quick_settings_layout_columns_rows_title">Columnas &amp; filas</string>
+    <string name="quick_settings_layout_columns_rows_title">Columnas y filas de los ajustes rápidos</string>
     <string name="quick_settings_layout_columns_rows_summary">Personalizar columnas y filas de ajustes rápidos</string>
     <string name="quick_settings_layout_columns_rows_footer_text">Las filas QS deben ser iguales o mayores que las filas QQS. Utilice un mayor número de columnas para el estilo de mosaico QS circular / cuadrado (A11).</string>
     <string name="quick_settings_columns_portrait_title">Columnas (vertical)</string>
@@ -836,7 +838,7 @@
     <string name="shape_pebble">Guijarro</string>
     <string name="shape_rice_balls">Bolas de arroz</string>
     <string name="shape_rounded_rect">Rectángulo redondeado</string>
-    <string name="shape_squircle">Superelipse</string>
+    <string name="shape_squircle">Cuadrado con esquinas redondeadas</string>
     <string name="shape_tapered_rect">Rectángulo cónico</string>
     <string name="shape_teardrop">Lágrima</string>
     <string name="shape_vessel">Recipiente</string>
@@ -846,7 +848,7 @@
     <string name="shape_ninja">Ninja</string>
     <string name="shape_outline_style">Contorno</string>
     <string name="shape_dotted_circle">Círculo punteado</string>
-    <string name="shape_squaremedo">Squaremedo</string>
+    <string name="shape_squaremedo">Cuadradomedo</string>
     <!-- Quick settings/Brightness slider -->
     <string name="quick_settings_brightness_slider_category">Control de brillo</string>
     <string name="quick_settings_show_brightness_slider_title">Control de brillo</string>
@@ -893,7 +895,7 @@
     <string name="quick_settings_header_file_select_summary">Seleccionar imagen personalizada</string>
     <string name="quick_settings_header_needs_gallery">¡Debes instalar una aplicación de galería!</string>
     <string name="qs_header_preview_title">Vista previa del encabezado</string>
-    <string name="qs_header_preview_summary">Pellizca para hacer zoom y arrastra para reposicionar, o usa los deslizadores. Los cambios se aplican a Ajustes rápidos de inmediato.</string>
+    <string name="qs_header_preview_summary">Anclar para acercar y arrastrar para reposicionar, o usar los deslizadores. Los cambios se aplican a los ajustes rápidos inmediatamente.</string>
     <string name="qs_header_preview_empty">Importa una imagen o selecciona un encabezado estático de OmniStyle para ajustar su recorte.</string>
     <string name="qs_header_preview_zoom_value">Zoom: %1$d%%</string>
     <string name="qs_header_preview_horizontal_value">Posición horizontal: %1$d%%</string>
@@ -908,7 +910,7 @@
     <string name="quick_settings_data_usage_window_title">Período de uso de datos</string>
     <string name="quick_settings_lock_screen_category">Pantalla de bloqueo</string>
     <string name="quick_settings_secure_lock_screen_title">Desliza hacia abajo en la pantalla de bloqueo para ver los ajustes rápidos</string>
-    <string name="quick_settings_secure_lock_screen_summary">Oculta todos los ajustes rápidos en la bandeja de notificaciones mientra el dispositivo está bloqueado</string>
+    <string name="quick_settings_secure_lock_screen_summary">Oculta todos los ajustes rápidos en la bandeja de notificaciones mientras el dispositivo está bloqueado</string>
     <string name="quick_settings_require_unlock_title">Los Ajustes Rápidos Seguros requieren desbloqueo</string>
     <string name="quick_settings_require_unlock_summary">Los siguientes ajustes rápidos requieren que el dispositivo se desbloquee antes de que pueda interactuar con ellos:\nModo Avión, Ahorro de batería, Bluetooth, Celular, Ahorrador de datos, Hotspot, Internet, NFC, bloqueo de rotación y Wi-Fi</string>
     <string name="quick_settings_footer_category">Pie de página</string>
@@ -1032,13 +1034,13 @@
     <string name="power_menu_actions_onthego_title">Modo sobre la marcha</string>
     <string name="power_menu_actions_airplane_title">Avión</string>
     <string name="power_menu_actions_lockdown_title">Confinamiento</string>
-    <string name="power_menu_actions_lockdown_unavailable">El bloqueo está deshabilitado ya que Keyguard no es seguro</string>
+    <string name="power_menu_actions_lockdown_unavailable">El bloqueo está deshabilitado, ya que Keyguard no es seguro</string>
     <string name="power_menu_actions_users_title">Usuarios</string>
     <string name="power_menu_actions_emergency_title">Emergencia</string>
     <string name="power_menu_actions_devicecontrols_title">Controles de dispositivos</string>
     <string name="power_menu_advanced_title">Opciones de reinicio avanzadas</string>
     <string name="advanced_reboot_title">Reinicio avanzado</string>
-    <string name="advanced_reboot_summary">Cuando esté desbloqueado, incluye opciones para reiniciar en recovery o bootloader en el menú de encendido</string>
+    <string name="advanced_reboot_summary">Cuando se desbloquea, incluya opciones para reiniciar en modo recuperación o cargador de arranque en el menú de apagado</string>
     <string name="advanced_reboot_secured_title">Mostrar en la pantalla de bloqueo segura</string>
     <string name="advanced_reboot_secured_summary">Mostrar las opciones de reinicio avanzado en la pantalla de bloqueo segura</string>
     <!-- Miscellaneous -->
@@ -1061,14 +1063,14 @@
     <string name="common_clear_search">Borrar búsqueda</string>
     <string name="common_system_badge">SIS</string>
     <!-- Miscellaneous/Smart Pixels -->
-    <string name="smart_pixels_warning_text">Smart Pixels es una característica de ahorro de batería. Dependiendo de cuántos píxeles desactives, podrás ver mejoras en la vida útil de la batería. En algunos casos, puede resultar en zonas no receptivas en la pantalla</string>
+    <string name="smart_pixels_warning_text">Pixeles Inteligentes es una característica de ahorro de batería. Dependiendo de cuántos píxeles desactives, podrás ver mejoras en la vida útil de la batería. En algunos casos, puede resultar en zonas no receptivas en la pantalla</string>
     <string name="smart_pixels_title">Píxeles Inteligentes</string>
     <string name="smart_pixels_summary">Ahorra batería apagando píxeles adicionales</string>
     <string name="smart_pixels_percent">Porcentaje de píxeles para deshabilitar</string>
     <!-- Miscellaneous/Spoofing -->
     <string name="spoofing_title">Suplantación de componentes</string>
     <string name="spoofing_summary">Saltarse las restricciones de aplicaciones suplantando componentes</string>
-    <string name="spoofing_integrity_category">Play Integrity Fix</string>
+    <string name="spoofing_integrity_category">Arreglar Play Integrity</string>
     <string name="spoofing_identity_category">Identidad del dispositivo</string>
     <string name="spoofing_features_category">Funciones de hardware</string>
     <string name="spoofing_pixel_props_title">Pixel props</string>
@@ -1147,7 +1149,7 @@
     <string name="pif_wipe_confirm">Limpiar datos</string>
     <string name="spoof_choice_select">Seleccionar</string>
     <string name="pif_deleted">Eliminada %s</string>
-    <string name="pif_failed">Falló: %s</string>
+    <string name="pif_failed">Error: %s</string>
     <string name="pif_select_device">Seleccionar dispositivo</string>
     <string name="pif_recommended_suffix">Recomendado</string>
     <string name="pif_device_suggested">%1$s · Sugerido</string>
@@ -1178,23 +1180,23 @@ Suplantación avanzada (spoofing):
 • Suplantación de la firma de la ROM: función experimental.</string>
     <string name="pif_invalid_fingerprint">Formato de huella inválido</string>
     <string name="pif_no_devices_found">No se han encontrado dispositivos</string>
-    <string name="pif_advanced_settings">Suplantación avanzada</string>
-    <string name="pif_spoof_vending_finger_title">Suplantación de huella de Play Store</string>
-    <string name="pif_spoof_vending_sdk_title">Suplantar SDK en Play Store</string>
-    <string name="pif_spoof_vending_sdk_summary">Presenta el SDK 32 a Play Store para forzar la ruta de veredicto heredada de &lt;A13. Nunca se eleva por encima del SDK real. Puede alterar el funcionamiento de Play Store, así que déjalo desactivado salvo para pruebas</string>
-    <string name="pif_vending_finger_custom_summary">Huella personalizada: %1$s</string>
+    <string name="pif_advanced_settings">Configuración avanzada</string>
+    <string name="pif_spoof_vending_finger_title">PlayStore huella digital spoof</string>
+    <string name="pif_spoof_vending_sdk_title">Spoof SDK para Play Store</string>
+    <string name="pif_spoof_vending_sdk_summary">Presenta SDK 32 a la Play Store para forzar el legado de la ruta del veredicto &lt;A13. Nunca se levanta por encima del SDK real. Puede romper el comportamiento de Play Store, así que déjalo a menos que lo pruebes</string>
+    <string name="pif_vending_finger_custom_summary">Huella digital personalizada: %1$s</string>
     <string name="pif_spoof_build_title">Suplantar campos de compilación</string>
     <string name="pif_spoof_build_summary">Presenta los campos de compilación de la huella (modelo, dispositivo, huella, …) a DroidGuard</string>
     <string name="pif_spoof_props_title">Suplantar propiedades del sistema</string>
-    <string name="pif_spoof_props_summary">Presenta el id de compilación, el parche de seguridad, el nivel de API y la identidad de producto de la huella a DroidGuard</string>
-    <string name="pif_spoof_provider_title">Suplantar proveedor de keystore</string>
-    <string name="pif_spoof_provider_summary">Hace que falle la solicitud de cadena de certificados de DroidGuard. Esto omite la atestación con keybox, así que déjalo desactivado cuando uses un keybox</string>
-    <string name="pif_spoof_signature_title">Suplantar la firma de la ROM</string>
-    <string name="pif_spoof_signature_summary">Experimental. Evita el bloqueo de ROM con clave de prueba en DroidGuard</string>
-    <string name="pif_reset_advanced_title">Restablecer suplantación avanzada</string>
+    <string name="pif_spoof_props_summary">Presentar el ID de construcción de la huella digital, parche de seguridad, nivel API e identidad del producto a DroidGuard</string>
+    <string name="pif_spoof_provider_title">Proveedor de almacén de teclas</string>
+    <string name="pif_spoof_provider_summary">Fallo en la solicitud de cadena de certificados de DroidGuard. Esto evita la verificación del keybox, así que manténgala apagada cuando se utilice un keybox</string>
+    <string name="pif_spoof_signature_title">Firma de la ROM Spoof</string>
+    <string name="pif_spoof_signature_summary">Experimental. Trabaja alrededor de la prohibición de test-key ROM para DroidGuard</string>
+    <string name="pif_reset_advanced_title">Restablecer spoofing avanzado</string>
     <string name="pif_reset_advanced_message">¿Restablecer todas las opciones avanzadas de falsificación a sus valores predeterminados? La huella dactilar actual está marcada.</string>
-    <string name="pif_vending_finger_disabled">Desactivado (predeterminado)</string>
-    <string name="pif_vending_finger_same">Igual que la huella de DroidGuard</string>
+    <string name="pif_vending_finger_disabled">Desactivado</string>
+    <string name="pif_vending_finger_same">Presenta la huella dactilar DroidGuard a la Play Store</string>
     <string name="pif_fingerprint_spoofing">Suplantación</string>
     <string name="pif_active_model">Activo: %1$s</string>
     <string name="pif_canary_fingerprint">Huella de Canary</string>
@@ -1204,9 +1206,9 @@ Suplantación avanzada (spoofing):
     <string name="pif_expired">Caducada</string>
     <string name="pif_vending_finger_custom_clear_hint">Toca para desactivar</string>
     <string name="tricky_store_title">TrickyStore</string>
-    <string name="tricky_store_summary">Gestiona el keybox y las apps objetivo para la atestación de integridad fuerte</string>
-    <string name="ts_keybox_management">Gestión del keybox</string>
-    <string name="ts_no_keybox">No hay ningún keybox instalado</string>
+    <string name="tricky_store_summary">Gestionar Keybox y aplicaciones objetivo para atestación de integridad strong</string>
+    <string name="ts_keybox_management">Gestión de Keybox</string>
+    <string name="ts_no_keybox">No hay keybox instalado</string>
     <string name="ts_keybox_installed">Keybox instalado</string>
     <string name="ts_keybox_imported">Keybox importado correctamente</string>
     <string name="ts_keybox_exported">Keybox guardado</string>
@@ -1238,18 +1240,18 @@ Suplantación avanzada (spoofing):
     <string name="ts_kb_cert_note">Número de serie %1$s · válido del %2$s al %3$s</string>
     <string name="ts_keybox_extract_failed">No se pudo leer ningún keybox de ese archivo: %s</string>
     <string name="ts_wipe_playstore_message">Play Store guarda en caché los veredictos de integridad. ¿Borrar sus datos ahora para que el nuevo keybox se aplique de inmediato? Se cerrará tu sesión y se borrarán la caché local y la cola de descargas.</string>
-    <string name="ts_delete_keybox_title">¿Borrar el keybox?</string>
-    <string name="ts_delete_keybox_message">El archivo del keybox se eliminará de forma permanente.</string>
-    <string name="ts_keybox_deleted">Keybox borrado</string>
-    <string name="ts_target_configuration">Configuración de objetivos</string>
-    <string name="ts_manage_target_apps">Gestionar apps objetivo</string>
+    <string name="ts_delete_keybox_title">Eliminar keybox</string>
+    <string name="ts_delete_keybox_message">El archivo keybox se eliminará permanentemente.</string>
+    <string name="ts_keybox_deleted">Keybox eliminado</string>
+    <string name="ts_target_configuration">Configuración del objetivo</string>
+    <string name="ts_manage_target_apps">Gestionar aplicaciones objetivo</string>
     <string name="ts_keybox_alerts">Avisos del keybox</string>
     <string name="ts_keybox_alerts_summary">Notificar cuando Google revoque el keybox, o cuando esté a punto de caducar o haya caducado</string>
     <string name="ts_auto_target">Añadir apps nuevas automáticamente</string>
     <string name="ts_auto_target_summary">Añade las apps recién instaladas a la lista de objetivos de forma automática. Las tiendas, las herramientas de root y del sistema y los clientes de proxy siempre se omiten.</string>
-    <string name="ts_no_targets">No hay apps objetivo configuradas</string>
-    <string name="ts_target_apps_count">%d apps configuradas</string>
-    <string name="ts_target_apps_empty_description">Ninguna app coincide con tu búsqueda o configuración</string>
+    <string name="ts_no_targets">No hay aplicaciones objetivo configuradas</string>
+    <string name="ts_target_apps_count">%1$d Aplicaciones configuradas</string>
+    <string name="ts_target_apps_empty_description">Ninguna aplicación coincide con su búsqueda o configuración</string>
     <string name="ts_import_target_list">Importar lista de objetivos</string>
     <string name="ts_import_target_list_summary">Importar target.txt desde un archivo</string>
     <string name="ts_invalid_patch_date">Formato de fecha inválido. Usa AAAA-MM-DD</string>
@@ -1263,15 +1265,15 @@ Suplantación avanzada (spoofing):
     <string name="ts_security_patch">Fecha del parche de seguridad</string>
     <string name="ts_no_patch">Sin definir (se usa el valor predeterminado del dispositivo)</string>
     <string name="ts_mode_auto">Auto</string>
-    <string name="ts_mode_leaf">Leaf</string>
-    <string name="ts_mode_cert">Cert</string>
+    <string name="ts_mode_leaf">Hoja</string>
+    <string name="ts_mode_cert">Certificado</string>
     <string name="ts_mode_skip">Omitir</string>
     <string name="ts_verification_mode">Modo de verificación</string>
     <string name="ts_verification_mode_auto">Auto</string>
-    <string name="ts_verification_auto_count">%1$d auto</string>
-    <string name="ts_verification_cert_count">%1$d cert</string>
-    <string name="ts_verification_leaf_count">%1$d leaf</string>
-    <string name="ts_verification_skip_count">%1$d omitidas</string>
+    <string name="ts_verification_auto_count">%1$d Auto</string>
+    <string name="ts_verification_cert_count">%1$d Certificado</string>
+    <string name="ts_verification_leaf_count">%1$d Hoja</string>
+    <string name="ts_verification_skip_count">%1$d Omitidas</string>
     <string name="ts_fetch_keybox">Obtener el keybox más reciente</string>
     <string name="ts_fetch_keybox_summary">Descargar el keybox desde los servidores de Evolution X</string>
     <string name="ts_fetch_keybox_fetching">Obteniendo el keybox…</string>
@@ -1287,7 +1289,7 @@ Suplantación avanzada (spoofing):
     <string name="ts_chain_invalid_message">La cadena de certificados del keybox no es válida o no se pudo verificar. Puede estar dañada o modificada. ¿Quieres reemplazarla por el keybox más reciente?</string>
     <string name="ts_expiring_soon_title">El keybox caduca pronto</string>
     <string name="ts_expiring_soon_message">El certificado de este keybox caduca el %1$s. Ahora pasa la integridad, pero dejará de funcionar al caducar. ¿Reemplazarlo ahora por el keybox más reciente?</string>
-    <string name="ts_expiry_unknown">caducidad desconocida</string>
+    <string name="ts_expiry_unknown">Caducidad desconocida</string>
     <string name="ts_untrusted_root_title">Raíz del keybox no reconocida</string>
     <string name="ts_untrusted_root_message">La cadena de certificados de este keybox tiene su raíz en una autoridad que Evolution X no reconoce. Aún podría pasar Strong Integrity en algunos dispositivos. ¿Mantenerlo instalado o reemplazarlo por el keybox más reciente?</string>
     <string name="ts_untrusted_root_keep">Mantener</string>
@@ -1335,7 +1337,7 @@ Suplantación avanzada (spoofing):
     <string name="wallpaper_pixelation_size_summary">Los valores más altos dan un aspecto más pixelado</string>
     <string name="wallpaper_vignette_intensity_title">Intensidad del viñeteado</string>
     <string name="wallpaper_vignette_intensity_summary">Oscuridad de los bordes</string>
-    <string name="wallpaper_posterize_levels_title">Niveles de posterización</string>
+    <string name="wallpaper_posterize_levels_title">Posterizar niveles:</string>
     <string name="wallpaper_posterize_levels_summary">Reducción de la profundidad de color</string>
     <!-- Wallpaper Glymps -->
     <string name="lock_glymps_title">Glymps de fondos de pantalla</string>
@@ -1344,12 +1346,12 @@ Suplantación avanzada (spoofing):
     <string name="lock_glymps_source_category">Origen del fondo</string>
     <string name="lock_glymps_source_title">Origen del fondo</string>
     <string name="lock_glymps_custom_urls_title">Gestionar URL personalizadas</string>
-    <string name="lock_glymps_custom_urls_summary">Añade o quita URL de fondos de pantalla personalizadas</string>
+    <string name="lock_glymps_custom_urls_summary">Añade o quita URL de fondos de pantalla personalizados</string>
     <string name="lock_glymps_folder_title">Carpeta local</string>
     <string name="lock_glymps_folder_summary">Ver la ubicación de la carpeta y el número de fondos (máx. 10 fondos)</string>
     <string name="lock_glymps_download_category">Ajustes de descarga</string>
-    <string name="lock_glymps_wifi_only_title">Solo Wi-Fi</string>
-    <string name="lock_glymps_wifi_only_summary">Descargar fondos solo con conexión Wi-Fi</string>
+    <string name="lock_glymps_wifi_only_title">Solo wifi</string>
+    <string name="lock_glymps_wifi_only_summary">Descargar fondos solo con conexión wifi</string>
     <string name="lock_glymps_cache_size_title">Tamaño de la caché</string>
     <string name="lock_glymps_cache_size_summary">Número de fondos que se descargan por adelantado</string>
     <string name="lock_glymps_advanced_category">Avanzado</string>
@@ -1394,11 +1396,11 @@ Suplantación avanzada (spoofing):
     <string name="gradient_elements_category">Elementos del sistema</string>
     <string name="gradient_colors_category">Colores degradados</string>
     <string name="qs_tile_gradient_title">Degradado de los mosaicos de Ajustes rápidos</string>
-    <string name="qs_tile_gradient_summary">Activa fondos degradados en los mosaicos de Ajustes rápidos</string>
+    <string name="qs_tile_gradient_summary">Activa, fondos degradados en los mosaicos de Ajustes rápidos</string>
     <string name="qs_brightness_slider_gradient_title">Degradado del control de brillo de Ajustes rápidos</string>
-    <string name="qs_brightness_slider_gradient_summary">Activa fondos degradados en el control de brillo de Ajustes rápidos</string>
+    <string name="qs_brightness_slider_gradient_summary">Activa, fondos degradados en el control de brillo de Ajustes rápidos</string>
     <string name="volume_slider_gradient_title">Degradado del control de volumen</string>
-    <string name="volume_slider_gradient_summary">Activa fondos degradados en el control de volumen</string>
+    <string name="volume_slider_gradient_summary">Activa, fondos degradados en el control de volumen</string>
     <string name="custom_gradient_color_mode_title">Modo de color del degradado</string>
     <string name="custom_gradient_color_mode_auto">Modo automático</string>
     <string name="custom_gradient_color_mode_custom">Modo personalizado</string>
@@ -1407,15 +1409,15 @@ Suplantación avanzada (spoofing):
     <string name="custom_gradient_angle_title">Ángulo del degradado</string>
     <string name="custom_gradient_angle_summary">Gira el degradado en sentido antihorario. A 0° va del inicio al final, siguiendo la dirección de llenado en los controles</string>
     <!-- Liquid Glass -->
-    <string name="liquid_glass_title">Liquid Glass</string>
+    <string name="liquid_glass_title">Cristal líquido</string>
     <string name="liquid_glass_summary">Dibuja las superficies desenfocadas como cristal con un borde iluminado</string>
-    <string name="liquid_glass_use_title">Usar Liquid Glass</string>
-    <string name="liquid_glass_use_summary">Convierte en cristal las superficies esmeriladas del sistema, como las tarjetas de Dynamic Island</string>
+    <string name="liquid_glass_use_title">Usar cristal líquido</string>
+    <string name="liquid_glass_use_summary">Convierte en cristal las superficies esmeriladas del sistema, como las tarjetas de isla dinámica</string>
     <string name="liquid_glass_use_summary_no_blur">Requiere el desenfoque del panel, en Ajustes rápidos</string>
     <string name="liquid_glass_style_title">Estilo</string>
     <string name="liquid_glass_style_ios">iOS</string>
     <string name="liquid_glass_style_coloros">ColorOS</string>
-    <string name="liquid_glass_style_summary">%s se aplica a las superficies de cristal. El panel de ColorOS tiene su propio interruptor, en Experiencia ColorOS</string>
+    <string name="liquid_glass_style_summary">%s Se aplica a las superficies de cristal. El panel de ColorOS tiene su propio interruptor, en Experiencia ColorOS</string>
     <string name="liquid_glass_refraction_title">Refracción</string>
     <string name="liquid_glass_refraction_summary">Cuánto se curva el borde del cristal hacia lo que hay justo detrás</string>
     <string name="liquid_glass_slider_style_title">Colores de los controles</string>
@@ -1440,7 +1442,7 @@ Suplantación avanzada (spoofing):
     <string name="coloros_experience_media_title">Luces multimedia</string>
     <string name="coloros_experience_media_summary">Brillo, luz de la tarjeta multimedia y de la barra de progreso en la isla</string>
     <string name="coloros_experience_shade_title">Panel</string>
-    <string name="coloros_experience_shade_summary">Cristal de ColorOS detrás del panel y en las tarjetas de notificación de ColorOS, sea cual sea el estilo de Liquid Glass</string>
+    <string name="coloros_experience_shade_summary">Cristal de ColorOS detrás del panel y en las tarjetas de notificación de ColorOS, sea cual sea el estilo de cristal líquido</string>
     <string name="coloros_experience_volume_title">Panel de volumen</string>
     <string name="coloros_experience_volume_summary">Controles de volumen de cristal al estilo ColorOS</string>
     <string name="coloros_experience_mobile_icons_title">Iconos de red móvil</string>
@@ -1509,7 +1511,7 @@ Suplantación avanzada (spoofing):
     <string name="font_pending_systemui_title">Reinicia SystemUI para terminar</string>
     <string name="font_pending_reboot_title">Reinicia el dispositivo para terminar</string>
     <string name="font_pending_systemui_body">Las apps ya usan %1$s. La barra de estado, la pantalla de bloqueo y los ajustes rápidos cambian cuando se reinicia SystemUI.</string>
-    <string name="font_pending_reboot_body">%1$s se usa en todas partes después de reiniciar.</string>
+    <string name="font_pending_reboot_body">%1$s Se usa en todas partes después de reiniciar.</string>
     <string name="font_pending_systemui_action">Reiniciar SystemUI</string>
     <string name="font_summary_pending_systemui">%1$s · SystemUI pendiente de reinicio</string>
     <string name="font_summary_pending_reboot">%1$s · reinicio pendiente</string>
@@ -1532,7 +1534,7 @@ Suplantación avanzada (spoofing):
     <string name="emoji_restart_message">Estos emojis reemplazan los emojis del sistema en todas las apps que usan la fuente del sistema. Si reinicias ahora, se reinicia SystemUI y se cierran todas las apps abiertas para que tomen los emojis nuevos. Si reinicias después, cada app cambia la próxima vez que se inicie.</string>
     <string name="emoji_restart_now">Reiniciar ahora</string>
     <string name="emoji_pending_title">Reinicia para aplicar los emojis</string>
-    <string name="emoji_pending_body">%1$s reemplaza los emojis del sistema en SystemUI y en cada app cuando se reinicia. Si reinicias ahora, se cierran todas las apps abiertas.</string>
+    <string name="emoji_pending_body">%1$s Reemplaza los emojis del sistema en SystemUI y en cada app cuando se reinicia. Si reinicias ahora, se cierran todas las apps abiertas.</string>
     <string name="emoji_apps_reset">Restablecer apps de terceros</string>
     <string name="emoji_apps_reset_short">Restablecer apps</string>
     <string name="emoji_apps_confirm">Esto copia tu fuente de emoji sobre todas las fuentes de emoji guardadas en los datos de las apps, impide que Facebook y Messenger descarguen la suya, borra la caché de esas apps y de Gboard y desactiva el proveedor de fuentes de los servicios de Google Play. Las apps afectadas se cierran a la fuerza. Vuelve a ejecutarlo después de que esas apps se actualicen.</string>
@@ -1562,7 +1564,7 @@ Suplantación avanzada (spoofing):
     <string name="about_current_maintainers_loading_summary">Obteniendo los mantenedores actuales desde OTA</string>
     <string name="about_current_maintainers_empty_title">No se encontraron mantenedores activos</string>
     <string name="about_current_maintainers_tap_to_view">Toca para ver los mantenedores activos</string>
-    <string name="about_current_maintainers_sheet_subtitle">%1$d mantenedores activos</string>
+    <string name="about_current_maintainers_sheet_subtitle">%1$d Mantenedores activos</string>
     <string name="about_current_maintainers_search_hint">Buscar mantenedores o dispositivos…</string>
     <string name="about_current_maintainers_no_results">Ningún mantenedor coincide con tu búsqueda</string>
     <string name="maintainer_link_forum">Foro</string>
@@ -1621,7 +1623,7 @@ Suplantación avanzada (spoofing):
     <string name="action_later">Más tarde</string>
     <!-- Hardware key actions (shared by buttons, gestures) -->
     <string name="hardware_keys_action_nothing">Sin acción</string>
-    <string name="hardware_keys_action_menu">Abrir/cerrar menú</string>
+    <string name="hardware_keys_action_menu">Abrir/Cerrar Menú</string>
     <string name="hardware_keys_action_app_switch">Apps recientes</string>
     <string name="hardware_keys_action_search">Asistente de búsqueda</string>
     <string name="hardware_keys_action_voice_search">Búsqueda por voz</string>
@@ -1729,7 +1731,7 @@ Suplantación avanzada (spoofing):
     <string name="hide_status_bar_in_screenshot_summary">Recorta la zona de la barra de estado de las capturas completas</string>
     <!-- Wallpaper zoom -->
     <string name="wallpaper_zoom_title">Zoom del fondo</string>
-    <string name="wallpaper_zoom_summary">Desactívalo para mostrar el fondo sin zoom adicional</string>
+    <string name="wallpaper_zoom_summary">Desactívalo para mostrar el fondo sin acercamiento adicional</string>
     <!-- Hide screen capture status -->
     <string name="hide_screen_capture_status_title">Ocultar estado de captura de pantalla</string>
     <string name="hide_screen_capture_status_summary">Oculta a las apps el estado de captura o grabación de pantalla y permite capturar contenido protegido. Es útil, pero puede poner en riesgo la privacidad.</string>
@@ -1813,7 +1815,7 @@ Suplantación avanzada (spoofing):
     <string name="shade_color_style_title">Estilo del panel</string>
     <string name="shade_color_style_summary">Elige cómo se ven el panel de notificaciones y el desbloqueo de la pantalla de bloqueo</string>
     <string name="shade_color_style_summary_coloros">Siempre transparente mientras esté elegido el estilo de panel de Ajustes rápidos de ColorOS</string>
-    <string name="shade_color_style_summary_liquid_glass">Siempre transparente mientras Liquid Glass esté activo</string>
+    <string name="shade_color_style_summary_liquid_glass">Siempre transparente mientras el cristal líquido esté activo</string>
     <string name="shade_color_style_aosp">Colores estándar de Android</string>
     <string name="shade_color_style_glass">Panel transparente y esmerilado que deja ver el fondo</string>
     <string name="shade_color_style_tinted">Panel con tu color de acento, con o sin desenfoque</string>
@@ -1853,8 +1855,8 @@ Suplantación avanzada (spoofing):
     <string name="ts_rkp_native_unavailable">El asistente de aprovisionamiento nativo no está disponible o no es compatible con este firmware</string>
     <string name="ts_rkp_native_transport">El servicio de aprovisionamiento nativo se detuvo de forma inesperada. El aprovisionamiento automático está en pausa.</string>
     <string name="ts_rkp_invalid_response">El dispositivo devolvió una respuesta de aprovisionamiento no válida. Se mantuvo el keybox actual.</string>
-    <string name="ts_rkp_not_registered">El servidor de provisioning informa de que este dispositivo no está registrado (HTTP %1$d). Las solicitudes están bloqueadas. Póngase en contacto con el fabricante de dispositivos o proveedor de suministro; los intentos repetidos no pueden resolver esta respuesta.</string>
-    <string name="ts_rkp_request_refused">El servidor de provisioning ha rechazado esta solicitud (HTTP %1$d). Las solicitudes están bloqueadas. Póngase en contacto con el proveedor de provisionación para resolver el problema.</string>
+    <string name="ts_rkp_not_registered">El servidor de provisiones informa de que este dispositivo no está registrado (HTTP %1$d). Las solicitudes están bloqueadas. Póngase en contacto con el fabricante de dispositivos o proveedor de suministro; los intentos repetidos no pueden resolver esta respuesta.</string>
+    <string name="ts_rkp_request_refused">El servidor de provisiones ha rechazado esta solicitud (HTTP %1$d). Las solicitudes están bloqueadas. Póngase en contacto con el proveedor de aprovisionamiento para resolver el problema</string>
     <string name="ts_rkp_certificate_expired">Los certificados devueltos han caducado. Compruebe la fecha y hora del dispositivo existente.</string>
     <string name="ts_rkp_certificate_not_yet_valid">Los certificados devueltos no son válidos todavía. Compruebe la fecha y hora del dispositivo existente. El cuadro de teclado existente se confirmó.</string>
     <string name="ts_rkp_certificates">Certificar salud</string>
