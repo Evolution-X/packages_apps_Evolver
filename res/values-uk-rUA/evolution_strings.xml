@@ -384,6 +384,10 @@
     <string name="status_bar_icons_category">Іконки</string>
     <string name="status_bar_tuner_title">Налаштування панелі статусу</string>
     <string name="status_bar_tuner_summary">Виберіть, які значки в рядку стану можуть бути показані</string>
+    <string name="theme_customization_signal_icon_title">Стиль індикатора сигналу</string>
+    <string name="theme_customization_signal_icon_summary">Встановити користувацький стиль іконки сигналу</string>
+    <string name="theme_customization_wifi_icon_title">Стиль іконок Wi-Fi</string>
+    <string name="theme_customization_wifi_icon_summary">Встановити користувацький стиль Wi-Fi іконки</string>
     <string name="status_bar_hd_calling_indicator_title">Індикатор HD-дзвінка</string>
     <string name="status_bar_hd_calling_indicator_hidden">Приховано</string>
     <string name="status_bar_hd_calling_indicator_signal">Значок внутрішнього сигналу</string>
@@ -415,6 +419,8 @@
     <string name="status_bar_battery_style_filled_circle">Пунктирне коло</string>
     <string name="status_bar_battery_style_text">Текст</string>
     <string name="status_bar_battery_style_hidden">Приховано</string>
+    <string name="status_bar_battery_theme_title">Тема значка акумулятора</string>
+    <string name="status_bar_battery_theme_summary">Замінити піктограму акумулятора на тему дизайну</string>
     <string name="status_bar_battery_percent_title">Відсоток заряду батареї</string>
     <string name="status_bar_battery_percent_hidden">Приховано</string>
     <string name="status_bar_battery_percent_text_inside">Всередині іконки</string>
@@ -1533,8 +1539,8 @@
         <item quantity="many"></item>
         <item quantity="other">У даних програми замінено шрифти emoji %1$d застосунки, які використовують завантажувані emoji тепер повертаються до системних emoji.</item>
     </plurals>
-    <string name="custom_system_theme_title">Теми</string>
-    <string name="custom_system_theme_summary">Налаштування зовнішнього вигляду системи за допомогою тем та пакетів значків</string>
+    <string name="theme_customization_icon_pack_title">Набір іконок</string>
+    <string name="theme_customization_icon_pack_summary">Встановити власний стиль пакету значків</string>
     <!-- About -->
     <string name="about_info">Evolution X — це кастомізована прошивка для Android, метою якої є відтворення роботи з Google Pixel з додатковими можливостями налаштування. Заснована на проекті LineageOS.</string>
     <string name="about_website_title">Сайт</string>
@@ -1658,6 +1664,8 @@
     <string name="charging_animation_style_title">Тип ефекту</string>
     <string name="charging_plug_animation_category_title">Анімація підключення зарядного пристрою</string>
     <string name="charging_plug_animation_title">Анімація підключення зарядного пристрою</string>
+    <string name="charging_plug_theme_title">Тема анімації для плагіна</string>
+    <string name="charging_plug_theme_summary">Виберіть анімацію, що показується, коли пристрій підключений. Застосування одного встановлює анімацію плагіна вище за замовчуванням.</string>
     <string name="charging_preview_mode_lock">Екран блокування</string>
     <string name="charging_preview_mode_plug">Плагін</string>
     <string name="charging_plug_default_hint">Стандартна анімація підключення відтворюється на екрані блокування і тут не відображається.</string>
