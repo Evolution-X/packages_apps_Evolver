@@ -51,7 +51,7 @@
     <string name="screen_off_animation_crt">CRT</string>
     <string name="screen_off_animation_scale">Escala</string>
     <string name="screen_off_animation_iris">Iris</string>
-    <string name="screen_off_animation_desaturate">Desatorar</string>
+    <string name="screen_off_animation_desaturate">Desaturar fondo</string>
     <string name="screen_off_animation_shutter">Obturador</string>
     <string name="screen_off_animation_blackhole">Agujero negro</string>
     <string name="screen_off_animation_burn">Quemadura</string>
@@ -386,6 +386,10 @@
     <string name="status_bar_icons_category">Iconos</string>
     <string name="status_bar_tuner_title">Personalizar barra de estado</string>
     <string name="status_bar_tuner_summary">Elige qué iconos del sistema se mostrarán</string>
+    <string name="theme_customization_signal_icon_title">Icono de red móvil</string>
+    <string name="theme_customization_signal_icon_summary">Establece el estilo del icono de señal</string>
+    <string name="theme_customization_wifi_icon_title">Estilo del icono de WiFi</string>
+    <string name="theme_customization_wifi_icon_summary">Establece el estilo del icono de WiFi</string>
     <string name="status_bar_hd_calling_indicator_title">Indicador de llamadas HD</string>
     <string name="status_bar_hd_calling_indicator_hidden">Oculto</string>
     <string name="status_bar_hd_calling_indicator_signal">Icono de señal interior</string>
@@ -417,6 +421,8 @@
     <string name="status_bar_battery_style_filled_circle">Círculo (lleno)</string>
     <string name="status_bar_battery_style_text">Texto</string>
     <string name="status_bar_battery_style_hidden">Oculto</string>
+    <string name="status_bar_battery_theme_title">Tema de icono de batería</string>
+    <string name="status_bar_battery_theme_summary">Reemplace el icono de batería por un diseño temático</string>
     <string name="status_bar_battery_percent_title">Porcentaje de batería</string>
     <string name="status_bar_battery_percent_hidden">Oculto</string>
     <string name="status_bar_battery_percent_text_inside">Dentro del icono</string>
@@ -1161,23 +1167,7 @@
     <string name="pif_android_version">Android %1$d</string>
     <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
     <string name="pif_stable_build">Construcción estable</string>
-    <string name="pif_footer_body">Una huella digital (fingerprint) de tipo «Canary» se comprueba, como máximo, una vez al día y se reemplaza automáticamente cuando faltan unas dos semanas para su caducidad. Las configuraciones «Canary» caducan aproximadamente 6 semanas después de su fecha de publicación; la fecha de caducidad aparece en el resumen de la configuración activa.
-
-Una huella digital de tipo «Beta» se comprueba, como máximo, una vez al día y se reemplaza cuando se publica una versión beta (OTA) más reciente para el mismo dispositivo. Utiliza la opción «Beta» cuando tu dispositivo preferido ya no esté disponible en la rama «Canary».
-
-Para la configuración manual:
-1. Pulsa «Fetch Pixel fingerprint» (Obtener huella digital de Pixel), elige «Canary» o «Beta» y selecciona un dispositivo.
-2. Si no se encuentra ningún dispositivo, importa una configuración PIF funcional desde una fuente de confianza. No se proporcionan archivos de configuración.
-3. Vuelve a comprobar el estado de «Play Integrity».
-
-Elimina siempre la configuración activa antes de importar una nueva. Cargar una configuración PIF caducada provocará que falle la integridad fuerte («strong integrity») en TrickyStore, incluso aunque se disponga de un «keybox» válido.
-
-Suplantación avanzada (spoofing):
-• Suplantación de huella digital para Play Store: déjala desactivada a menos que se indique lo contrario. Rara vez es necesario suplantar la huella digital («FINGERPRINT») ante Play Store, y hacerlo puede causar problemas.
-• Suplantación de SDK para Play Store: presenta el SDK 32 a Play Store para forzar la ruta de verificación heredada (anterior a Android 13). Puede alterar el funcionamiento de Play Store, así que mantenla desactivada, salvo que estés realizando pruebas.
-• Suplantación de campos de compilación («build fields») y propiedades del sistema: mantenla activada. Estos elementos presentan la huella digital a DroidGuard.
-• Suplantación del proveedor de almacén de claves («keystore provider»): mantenla desactivada cuando se utilice un «keybox», ya que anula la atestación mediante dicho «keybox».
-• Suplantación de la firma de la ROM: función experimental.</string>
+    <string name="pif_footer_body">Una huella Canary se comprueba como máximo una vez al día y se reemplaza automáticamente cuando le faltan unas dos semanas para caducar. Las configuraciones Canary caducan aproximadamente a las 6 semanas de su fecha de lanzamiento — la caducidad se muestra en el resumen de la configuración activa.\n\nUna huella Beta se comprueba como máximo una vez al día y se reemplaza cuando se publica una OTA beta más reciente para el mismo dispositivo. Usa Beta cuando tu dispositivo preferido ya no esté disponible en Canary.\n\nPara configuración manual:\n1. Toca \"Obtener huella de Pixel\", elige Canary o Beta y selecciona un dispositivo.\n2. Si no se encuentran dispositivos, importa una configuración PIF funcional desde una fuente confiable. No se proporcionan archivos de configuración.\n3. Vuelve a comprobar tu estado de Play Integrity.\n\nElimina siempre la configuración activa antes de importar una nueva. Cargar una configuración PIF caducada hará que falle la integridad fuerte de TrickyStore, incluso con una keybox válida.\n\nSuplantación avanzada:\n• Suplantar huella en Play Store — déjalo activado. Proporciona a Play Store la misma huella que a DroidGuard. Desactívalo si Play Store funciona mal.\n• Suplantar SDK en Play Store — presenta el SDK 32 a Play Store para forzar la ruta de veredicto heredada anterior a Android 13. Puede afectar el funcionamiento de Play Store, así que déjalo desactivado salvo que estés haciendo pruebas.\n• Suplantar campos de compilación y propiedades del sistema — déjalo activado. Presentan la huella a DroidGuard.\n• Suplantar proveedor de keystore — mantenlo desactivado cuando uses una keybox, ya que omite la atestación de la keybox.\n• Suplantar firma de la ROM — experimental.</string>
     <string name="pif_invalid_fingerprint">Formato de huella inválido</string>
     <string name="pif_no_devices_found">No se han encontrado dispositivos</string>
     <string name="pif_advanced_settings">Configuración avanzada</string>
@@ -1548,8 +1538,8 @@ Suplantación avanzada (spoofing):
         <item quantity="one">Se reemplazó %1$d fuente de emoji en los datos de las apps. Las apps que usan emojis descargables ahora usan los emojis del sistema.</item>
         <item quantity="other">Se reemplazaron %1$d fuentes de emoji en los datos de las apps. Las apps que usan emojis descargables ahora usan los emojis del sistema.</item>
     </plurals>
-    <string name="custom_system_theme_title">Temas</string>
-    <string name="custom_system_theme_summary">Miembros del equipo</string>
+    <string name="theme_customization_icon_pack_title">Paquete de iconos</string>
+    <string name="theme_customization_icon_pack_summary">Establece el estilo del conjunto personalizado de iconos</string>
     <!-- About -->
     <string name="about_info">Evolution X es una ROM de Android personalizada cuyo objetivo es replicar la experiencia de Google Pixel, con personalización añadida. Basado en el proyecto LineageOS.</string>
     <string name="about_website_title">Sitio web</string>
@@ -1673,6 +1663,8 @@ Suplantación avanzada (spoofing):
     <string name="charging_animation_style_title">Tipo de efecto</string>
     <string name="charging_plug_animation_category_title">Animación al conectar</string>
     <string name="charging_plug_animation_title">Animación al conectar</string>
+    <string name="charging_plug_theme_title">Tema de animación del complemento</string>
+    <string name="charging_plug_theme_summary">Elige la animación que se muestra al conectar el dispositivo. (o al enchufar el dispositivo.)</string>
     <string name="charging_preview_mode_lock">Pantalla de bloqueo</string>
     <string name="charging_preview_mode_plug">Conectar</string>
     <string name="charging_plug_default_hint">La animación al conectar predeterminada se muestra en la pantalla de bloqueo y no se previsualiza aquí</string>
