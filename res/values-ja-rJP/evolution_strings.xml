@@ -384,6 +384,10 @@
     <string name="status_bar_icons_category">アイコン</string>
     <string name="status_bar_tuner_title">ステータスバーをカスタマイズ</string>
     <string name="status_bar_tuner_summary">ステータスバーに表示するアイコンを選択します</string>
+    <string name="theme_customization_signal_icon_title">電波アイコンのスタイル</string>
+    <string name="theme_customization_signal_icon_summary">カスタム電波アイコンのスタイルを設定する</string>
+    <string name="theme_customization_wifi_icon_title">Wi-Fi アイコンスタイル</string>
+    <string name="theme_customization_wifi_icon_summary">カスタム Wi-Fi アイコンのスタイルを設定する</string>
     <string name="status_bar_hd_calling_indicator_title">HD 通話インジケーター</string>
     <string name="status_bar_hd_calling_indicator_hidden">非表示</string>
     <string name="status_bar_hd_calling_indicator_signal">電波アイコン内</string>
@@ -415,6 +419,8 @@
     <string name="status_bar_battery_style_filled_circle">円 (塗りつぶし)</string>
     <string name="status_bar_battery_style_text">文字</string>
     <string name="status_bar_battery_style_hidden">非表示</string>
+    <string name="status_bar_battery_theme_title">バッテリーアイコンのテーマ</string>
+    <string name="status_bar_battery_theme_summary">バッテリーアイコンをテーマに合わせたデザインに置き換えます</string>
     <string name="status_bar_battery_percent_title">バッテリー残量の表示</string>
     <string name="status_bar_battery_percent_hidden">非表示</string>
     <string name="status_bar_battery_percent_text_inside">アイコンの中</string>
@@ -1159,7 +1165,7 @@
     <string name="pif_android_version">Android %1$d</string>
     <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
     <string name="pif_stable_build">安定版ビルド</string>
-    <string name="pif_footer_body">Canary フィンガープリントは最大 1 日 1 回確認され、有効期限まで残り約 2 週間になると自動で置き換えられます。Canary 設定の有効期限はリリース日から約 6 週間で、アクティブな設定の概要に期限が表示されます。\n\nBeta フィンガープリントは最大 1 日 1 回確認され、同じデバイス向けの新しいベータ OTA が公開されると置き換えられます。希望のデバイスが Canary で提供されなくなった場合は Beta を使用してください。\n\n手動で設定する場合:\n1. 「Pixel のフィンガープリントを取得」をタップし、Canary または Beta を選んでデバイスを選択します。\n2. デバイスが見つからない場合は、信頼できる情報元から動作する PIF 設定をインポートしてください。設定ファイルは提供されません。\n3. Play Integrity のステータスを再度確認します。\n\n新しい設定をインポートする前に、必ずアクティブな設定を削除してください。期限切れの PIF 設定を読み込むと、有効なキーボックスがあっても TrickyStore の Strong Integrity が失敗します。\n\n高度な偽装:\n• Play ストアのフィンガープリント偽装 — オンのままにしてください。Play ストアに DroidGuard と同じフィンガープリントを提示します。Play ストアの動作が不安定な場合はオフにしてください。\n• Play ストアに SDK を偽装 — Play ストアに SDK 32 を提示し、Android 13 より前のレガシー判定パスを強制します。Play ストアの動作に支障をきたす可能性があるため、テスト時以外はオフのままにしてください。\n• ビルドフィールドとシステムプロパティを偽装 — オンのままにしてください。DroidGuard にフィンガープリントを提示し、Google Pay にもビルドフィールドを提示します。\n• キーストアプロバイダーを偽装 — キーボックスの構成証明をバイパスするため、キーボックス使用時はオフにしておいてください。\n• ROM 署名を偽装 — 試験的機能です。</string>
+    <string name="pif_footer_body">Canary フィンガープリントは最大 1 日 1 回確認され、有効期限まで残り約 2 週間になると自動で置き換えられます。Canary 設定の有効期限はリリース日から約 6 週間で、アクティブな設定の概要に期限が表示されます。\n\nBeta フィンガープリントは最大 1 日 1 回確認され、同じデバイス向けの新しいベータ OTA が公開されると置き換えられます。希望のデバイスが Canary で提供されなくなった場合は Beta を使用してください。\n\n手動で設定する場合:\n1. 「Pixel のフィンガープリントを取得」をタップし、Canary または Beta を選んでデバイスを選択します。\n2. デバイスが見つからない場合は、信頼できる情報元から動作する PIF 設定をインポートしてください。設定ファイルは提供されません。\n3. Play Integrity のステータスを再度確認します。\n\n新しい設定をインポートする前に、必ずアクティブな設定を削除してください。期限切れの PIF 設定を読み込むと、有効なキーボックスがあっても TrickyStore の Strong Integrity が失敗します。\n\n高度な偽装:\n• Play ストアのフィンガープリント偽装 — オンのままにしてください。Play ストアに DroidGuard と同じフィンガープリントを提示します。Play ストアの動作が不安定な場合はオフにしてください。\n• Play ストアに SDK を偽装 — Play ストアに SDK 32 を提示し、Android 13 より前のレガシー判定パスを強制します。Play ストアの動作に支障をきたす可能性があるため、テスト時以外はオフのままにしてください。\n• ビルドフィールドとシステムプロパティを偽装 — オンのままにしてください。DroidGuard にフィンガープリントを提示します。\n• キーストアプロバイダーを偽装 — キーボックスの構成証明をバイパスするため、キーボックス使用時はオフにしておいてください。\n• ROM 署名を偽装 — 試験的機能です。</string>
     <string name="pif_invalid_fingerprint">フィンガープリントの形式が無効です</string>
     <string name="pif_no_devices_found">デバイスが見つかりません</string>
     <string name="pif_advanced_settings">高度な設定</string>
@@ -1168,7 +1174,7 @@
     <string name="pif_spoof_vending_sdk_summary">Play ストアに対して SDK 32 を提示し、Android 13 より前のレガシー判定パスを強制します。実際の SDK バージョンより高い値が設定されることはありません。Play ストアの動作に影響が出る可能性があるため、テスト時以外はオフにしてください。</string>
     <string name="pif_vending_finger_custom_summary">カスタムフィンガープリント: %1$s</string>
     <string name="pif_spoof_build_title">ビルドフィールドを偽装</string>
-    <string name="pif_spoof_build_summary">DroidGuard と Google Pay にフィンガープリントのビルドフィールド (モデル、デバイス、フィンガープリントなど) を提示します</string>
+    <string name="pif_spoof_build_summary">DroidGuard にフィンガープリントのビルドフィールド (モデル、デバイス、フィンガープリントなど) を提示します</string>
     <string name="pif_spoof_props_title">システムプロパティを偽装</string>
     <string name="pif_spoof_props_summary">DroidGuard にフィンガープリントのビルド ID、セキュリティパッチ、API レベル、および製品アイデンティティを報告します</string>
     <string name="pif_spoof_provider_title">キーストアプロバイダーを偽装</string>
@@ -1529,8 +1535,8 @@
     <plurals name="emoji_apps_done">
         <item quantity="other">アプリデータ内の %1$d 個の絵文字フォントを置き換えました。ダウンロード可能な絵文字を使用するアプリでは、システムの絵文字が使用されるようになります。</item>
     </plurals>
-    <string name="custom_system_theme_title">テーマ</string>
-    <string name="custom_system_theme_summary">テーマやアイコンパックでシステムの見た目をカスタマイズします</string>
+    <string name="theme_customization_icon_pack_title">システムアイコンパック</string>
+    <string name="theme_customization_icon_pack_summary">カスタムアイコンパックのスタイルを設定します</string>
     <!-- About -->
     <string name="about_info">Evolution X は、Google Pixel の体験を再現しつつカスタマイズ機能を追加することを目指したカスタム ROM です。LineageOS プロジェクトに基づいています。</string>
     <string name="about_website_title">ウェブサイト</string>
@@ -1654,6 +1660,8 @@
     <string name="charging_animation_style_title">効果の種類</string>
     <string name="charging_plug_animation_category_title">プラグインアニメーション</string>
     <string name="charging_plug_animation_title">プラグインアニメーション</string>
+    <string name="charging_plug_theme_title">プラグインアニメーションのテーマ</string>
+    <string name="charging_plug_theme_summary">充電器に接続したときに表示するアニメーションを選択します。適用すると、上のプラグインアニメーションはデフォルトに戻ります。</string>
     <string name="charging_preview_mode_lock">ロック画面</string>
     <string name="charging_preview_mode_plug">プラグイン</string>
     <string name="charging_plug_default_hint">デフォルトのプラグインアニメーションはロック画面で再生されるため、ここではプレビューされません</string>
