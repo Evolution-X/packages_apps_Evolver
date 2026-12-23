@@ -47,6 +47,7 @@ class About : SettingsPreferenceFragment(), Preference.OnPreferenceChangeListene
         private const val TAG = "About"
 
         private const val KEY_CURRENT_MAINTAINERS = "current_maintainers"
+        private const val KEY_DONORS = "donors"
 
         private const val OTA_TREE_API_TEMPLATE =
             "https://api.github.com/repos/Evolution-X/OTA/git/trees/%s?recursive=1"
@@ -123,6 +124,13 @@ class About : SettingsPreferenceFragment(), Preference.OnPreferenceChangeListene
 
         findPreference<Preference>(KEY_CURRENT_MAINTAINERS)?.setOnPreferenceClickListener {
             openMaintainersSheet()
+            true
+        }
+
+        findPreference<Preference>(KEY_DONORS)?.setOnPreferenceClickListener {
+            if (isUiSafe() && parentFragmentManager.findFragmentByTag(DonorsSheet.TAG) == null) {
+                DonorsSheet().show(parentFragmentManager, DonorsSheet.TAG)
+            }
             true
         }
 
