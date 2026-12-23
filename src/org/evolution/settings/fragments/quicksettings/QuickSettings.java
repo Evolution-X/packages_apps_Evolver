@@ -23,6 +23,7 @@ import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
 import com.android.settings.R;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.SettingsPreferenceFragment;
+import com.android.settings.system.ShadePanelsPreferenceController;
 import com.android.settingslib.search.SearchIndexable;
 
 import java.util.List;
@@ -157,10 +158,10 @@ public class QuickSettings extends SettingsPreferenceFragment implements
     public void onResume() {
         super.onResume();
         updatePanelStyleSummary();
-        boolean split = Settings.System.getIntForUser(getContext().getContentResolver(),
-                Settings.System.QS_DUAL_SHADE, 0, UserHandle.USER_CURRENT) != 0;
-        mShadeLayout.setSummary(split ? R.string.shade_layout_split
-                : R.string.shade_layout_combined);
+        final ShadePanelsPreferenceController shadePanels =
+                new ShadePanelsPreferenceController(getContext(), KEY_SHADE_LAYOUT);
+        mShadeLayout.setVisible(shadePanels.isAvailable());
+        mShadeLayout.setSummary(shadePanels.getSummary());
     }
 
     /** Shows the panel style that is picked on its own page. */
@@ -233,6 +234,10 @@ public class QuickSettings extends SettingsPreferenceFragment implements
                     if (!hapticAvailable) {
                         keys.add(KEY_BRIGHTNESS_SLIDER_HAPTIC);
                         keys.add(KEY_QS_TILE_HAPTIC);
+                    }
+
+                    if (!ShadePanelsPreferenceController.isDualShadeAvailable(context)) {
+                        keys.add(KEY_SHADE_LAYOUT);
                     }
 
 //                    if (Settings.System.getInt(resolver, KEY_QS_WIDGET_PANEL, 0) == 1) {

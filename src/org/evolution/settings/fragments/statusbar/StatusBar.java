@@ -27,6 +27,7 @@ import com.android.internal.logging.nano.MetricsProto.MetricsEvent;
 import com.android.settings.R;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.SettingsPreferenceFragment;
+import com.android.settings.system.ShadePanelsPreferenceController;
 import com.android.settingslib.search.SearchIndexable;
 
 import java.util.List;
@@ -153,8 +154,9 @@ public class StatusBar extends SettingsPreferenceFragment implements
                 (LineageSystemSettingListPreference) findPreference(QUICK_PULLDOWN);
         mQuickPulldown.setOnPreferenceChangeListener(this);
         updateQuickPulldownSummary(mQuickPulldown.getIntValue(0));
-        if (Settings.System.getIntForUser(getContext().getContentResolver(),
-                Settings.System.QS_DUAL_SHADE, 0, UserHandle.USER_CURRENT) != 0) {
+        if (ShadePanelsPreferenceController.isDualShadeAvailable(getContext())
+                && Settings.Secure.getIntForUser(getContext().getContentResolver(),
+                Settings.Secure.DUAL_SHADE, 1, UserHandle.USER_CURRENT) != 0) {
             mQuickPulldown.setEnabled(false);
             mQuickPulldown.setSummary(R.string.shade_layout_quick_pulldown_unavailable);
         }
