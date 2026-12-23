@@ -136,6 +136,16 @@
             android:persistent="false" />
     </PreferenceCategory>
 
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="donors_category">
+
+        <Preference
+            android:key="donors"
+            android:title="@string/about_donors_title"
+            android:summary="@string/about_donors_summary"
+            android:persistent="false" />
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
     <PreferenceCategory
         android:key="remembering"
         android:title="@string/about_remembering_title">
