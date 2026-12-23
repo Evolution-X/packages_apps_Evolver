@@ -244,7 +244,7 @@ fun CheckCloseSwitch(
     Switch(
         checked = checked,
         onCheckedChange = onCheckedChange,
-        modifier = modifier.switchFocusRing(),
+        modifier = modifier,
         enabled = enabled,
         // Same as SettingsLib's SettingsSwitch (internal to SPA, so not linkable): the stock
         // Material 3 switch with default colours and a check/close thumb when SPA is expressive.
@@ -328,7 +328,6 @@ fun ExpressiveHeaderCard(
                 Spacer(modifier = Modifier.width(SettingsSpace.extraSmall6))
                 Switch(
                     checked = checked,
-                    modifier = Modifier.switchFocusRing(),
                     onCheckedChange = { newValue ->
                         clickSound()
                         if (hapticOnToggle) {

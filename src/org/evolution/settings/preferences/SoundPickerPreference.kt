@@ -20,7 +20,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.preference.Preference
 import com.android.settings.R
-import org.evolution.settings.fragments.miscellaneous.iconButtonFocusRing
 import org.evolution.settings.utils.SystemUtils
 import java.io.File
 
@@ -64,7 +63,6 @@ class SoundPickerPreference @JvmOverloads constructor(
             PickerOption(label = entries[index].toString(), trailing = {
                 val playing = playingPath == value
                 IconButton(
-                    modifier = Modifier.iconButtonFocusRing(),
                     onClick = { togglePreview(value) },
                 ) {
                     Icon(

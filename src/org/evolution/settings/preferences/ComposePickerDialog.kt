@@ -60,7 +60,7 @@ import org.evolution.settings.fragments.miscellaneous.ExpressiveCorners
 import org.evolution.settings.fragments.miscellaneous.ExpressiveDialog
 import org.evolution.settings.fragments.miscellaneous.ExpressiveTextButton
 import org.evolution.settings.fragments.miscellaneous.ExpressiveTheme
-import org.evolution.settings.fragments.miscellaneous.insetFocusRing
+import org.evolution.settings.fragments.miscellaneous.focusRingRipple
 
 private const val TAG = "ComposePickerDialog"
 
@@ -248,10 +248,14 @@ private fun PickerOptionRow(option: PickerOption, selected: Boolean, onClick: ()
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .insetFocusRing(shape)
             .clip(shape)
             .background(if (selected) colors.secondaryContainer else colors.surfaceContainerHigh)
-            .clickable(role = Role.RadioButton, onClick = onClick)
+            .clickable(
+                interactionSource = null,
+                indication = focusRingRipple(shape),
+                role = Role.RadioButton,
+                onClick = onClick,
+            )
             .padding(horizontal = 12.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

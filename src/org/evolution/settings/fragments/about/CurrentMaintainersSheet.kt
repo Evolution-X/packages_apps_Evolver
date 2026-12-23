@@ -72,7 +72,6 @@ import com.android.settings.R
 import com.android.settings.widget.scrollbar
 import com.android.settingslib.spa.framework.theme.SettingsSpace
 import org.evolution.settings.fragments.miscellaneous.AppPickerSearchField
-import org.evolution.settings.fragments.miscellaneous.insetFocusRing
 import org.evolution.settings.fragments.miscellaneous.expressiveRowShapes
 import com.android.settingslib.spa.framework.theme.SettingsTheme
 
@@ -323,7 +322,6 @@ private fun MaintainerRow(
         shapes = expressiveRowShapes(index = index, count = count),
         modifier = Modifier
             .fillMaxWidth()
-            .insetFocusRing(expressiveRowShapes(index = index, count = count).shape)
             .animateContentSize(MaterialTheme.motionScheme.defaultSpatialSpec()),
         colors = ListItemDefaults.colors(
             containerColor = if (expanded) scheme.primaryContainer else scheme.surfaceBright,
@@ -438,7 +436,6 @@ private fun LinkButton(
     val height = ButtonDefaults.MinHeight
     FilledTonalButton(
         onClick = onClick,
-        modifier = Modifier.insetFocusRing(CircleShape, ringHeight = height),
         shapes = expressiveButtonShapes(),
         contentPadding = ButtonDefaults.contentPaddingFor(height, hasStartIcon = true),
     ) {

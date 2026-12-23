@@ -97,7 +97,6 @@ import kotlinx.coroutines.withContext
 import org.evolution.settings.fragments.lockscreen.ClockUtils
 import org.evolution.settings.fragments.lockscreen.ComposeToViewNestedScrollBridge
 import org.evolution.settings.fragments.miscellaneous.ExpressiveCorners
-import org.evolution.settings.fragments.miscellaneous.insetFocusRing
 import org.evolution.settings.fragments.miscellaneous.rememberClickSound
 
 private const val TAB_FONTS = 0
@@ -543,7 +542,6 @@ private fun StyleCard(
         modifier = Modifier
             .fillMaxWidth()
             .height(112.dp)
-            .insetFocusRing(ExpressiveCorners.single)
             .semantics {
                 selected = previewed
                 if (applied) stateDescription = appliedState
@@ -706,8 +704,7 @@ private fun ActionCard(label: String, icon: ImageVector, onClick: () -> Unit) {
         },
         modifier = Modifier
             .fillMaxWidth()
-            .height(112.dp)
-            .insetFocusRing(ExpressiveCorners.single),
+            .height(112.dp),
         shape = ExpressiveCorners.single,
         colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.surfaceVariant

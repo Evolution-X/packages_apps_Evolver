@@ -47,7 +47,6 @@ fun AppPickerItem(
         shapes = shapes,
         modifier = Modifier
             .fillMaxWidth()
-            .insetFocusRing(shapes.shape)
             .heightIn(min = SettingsDimension.preferenceMinHeight)
             .animateContentSize(
                 animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec(),

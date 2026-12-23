@@ -57,7 +57,6 @@ import org.evolution.settings.fragments.miscellaneous.ExpressiveRow
 import org.evolution.settings.fragments.miscellaneous.ExpressiveScreen
 import org.evolution.settings.fragments.miscellaneous.ExpressiveTheme
 import org.evolution.settings.fragments.miscellaneous.expressiveInset
-import org.evolution.settings.fragments.miscellaneous.iconButtonFocusRing
 
 /**
  * Lists the songs saved with the heart of the non-Pixel Now Playing indication.
@@ -165,7 +164,6 @@ private fun SavedSongsContent(
                             trailing = {
                                 IconButton(
                                     shapes = IconButtonDefaults.shapes(),
-                                    modifier = Modifier.iconButtonFocusRing(),
                                     onClick = { onRemove(song) },
                                 ) {
                                     Icon(

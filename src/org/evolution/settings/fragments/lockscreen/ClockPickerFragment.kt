@@ -88,7 +88,6 @@ import com.google.android.material.appbar.AppBarLayout
 import kotlin.math.min
 import kotlin.math.roundToInt
 import org.evolution.settings.fragments.miscellaneous.ExpressiveCorners
-import org.evolution.settings.fragments.miscellaneous.insetFocusRing
 
 class ClockPickerFragment : Fragment() {
 
@@ -256,7 +255,6 @@ private fun ClockItem(
         modifier = Modifier
             .fillMaxWidth()
             .height(220.dp)
-            .insetFocusRing(ExpressiveCorners.single)
             .semantics { selected = isSelected },
         shape = ExpressiveCorners.single,
         border = if (isSelected) {

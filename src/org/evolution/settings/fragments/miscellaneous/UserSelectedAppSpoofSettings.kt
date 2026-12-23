@@ -312,14 +312,14 @@ private fun AppSpoofingContent(context: Context) {
                                         showModelDialog = false
                                     },
                                     trailing = {
-                                        IconButton(shapes = IconButtonDefaults.shapes(), modifier = Modifier.iconButtonFocusRing(), onClick = {
+                                        IconButton(shapes = IconButtonDefaults.shapes(), onClick = {
                                             customProfileToEdit = profile
                                             showAddCustomProfileDialog = true
                                             showModelDialog = false
                                         }) {
                                             Icon(Icons.Default.Edit, contentDescription = null, modifier = Modifier.size(20.dp))
                                         }
-                                        IconButton(shapes = IconButtonDefaults.shapes(), modifier = Modifier.iconButtonFocusRing(), onClick = {
+                                        IconButton(shapes = IconButtonDefaults.shapes(), onClick = {
                                             val newList = customProfiles.filter { it.id != profile.id }
                                             writeCustomProfiles(context, newList)
                                             customProfiles = newList
@@ -544,8 +544,9 @@ private fun AppConfigCard(
         modifier = Modifier
             .fillMaxWidth()
             .animateContentSize(animationSpec = MaterialTheme.motionScheme.defaultSpatialSpec())
-            .insetFocusRing(shapes.shape)
             .combinedClickable(
+                interactionSource = null,
+                indication = focusRingRipple(shapes.shape),
                 onClick = { expanded = !expanded },
                 onLongClick = onLongPress
             ),
@@ -696,7 +697,7 @@ private fun AddAppDialog(
                 } else {
                     Text(stringResource(R.string.app_spoofing_add_apps))
                     Box {
-                        IconButton(shapes = IconButtonDefaults.shapes(), modifier = Modifier.iconButtonFocusRing(), onClick = { showMenu = true }) {
+                        IconButton(shapes = IconButtonDefaults.shapes(), onClick = { showMenu = true }) {
                             Icon(Icons.Default.MoreVert, contentDescription = null)
                         }
                         DropdownMenuPopup(expanded = showMenu, onDismissRequest = { showMenu = false }) {
@@ -787,8 +788,7 @@ private fun AddAppDialog(
                                             } else {
                                                 0.dp
                                             },
-                                        )
-                                        .insetFocusRing(rowShapes.shape),
+                                        ),
                                     colors = ListItemDefaults.colors(
                                         containerColor = MaterialTheme.colorScheme.surfaceContainerHighest,
                                         selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
@@ -826,16 +826,11 @@ private fun AddAppDialog(
                     }
 
                     if (selectedApp != null) {
-                        val selectorShapes = ButtonDefaults.shapes()
                         FilledTonalButton(
                             onClick = { clickSound(); showProfileSelector = true },
-                            shapes = selectorShapes,
+                            shapes = ButtonDefaults.shapes(),
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .insetFocusRing(
-                                    selectorShapes.shape,
-                                    ringHeight = ButtonDefaults.MinHeight,
-                                )
                         ) {
                             Text(
                                 if (selectedProfile != null)
@@ -883,13 +878,13 @@ private fun AddAppDialog(
                                             showProfileSelector = false
                                         },
                                         trailing = {
-                                            IconButton(shapes = IconButtonDefaults.shapes(), modifier = Modifier.iconButtonFocusRing(), onClick = {
+                                            IconButton(shapes = IconButtonDefaults.shapes(), onClick = {
                                                 customProfileToEdit = profile
                                                 showAddCustomProfileDialog = true
                                             }) {
                                                 Icon(Icons.Default.Edit, contentDescription = null, modifier = Modifier.size(20.dp))
                                             }
-                                            IconButton(shapes = IconButtonDefaults.shapes(), modifier = Modifier.iconButtonFocusRing(), onClick = {
+                                            IconButton(shapes = IconButtonDefaults.shapes(), onClick = {
                                                 val newList = customProfilesList.filter { it.id != profile.id }
                                                 onWriteCustomProfiles(newList)
                                                 customProfilesList = newList

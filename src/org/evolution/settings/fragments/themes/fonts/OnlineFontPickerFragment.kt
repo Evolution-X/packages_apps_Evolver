@@ -91,7 +91,6 @@ import kotlinx.coroutines.withContext
 import org.evolution.settings.fragments.lockscreen.ClockUtils
 import org.evolution.settings.fragments.lockscreen.ComposeToViewNestedScrollBridge
 import org.evolution.settings.fragments.miscellaneous.ExpressiveCorners
-import org.evolution.settings.fragments.miscellaneous.insetFocusRing
 import org.evolution.settings.fragments.miscellaneous.rememberClickSound
 
 /** Where the download of the selected style stands, for the Apply button and the preview. */
@@ -533,7 +532,6 @@ private fun OnlineFontCard(
         modifier = Modifier
             .fillMaxWidth()
             .height(112.dp)
-            .insetFocusRing(ExpressiveCorners.single)
             .semantics { selected = previewed },
         shape = ExpressiveCorners.single,
         border = if (previewed) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,

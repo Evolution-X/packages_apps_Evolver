@@ -603,11 +603,6 @@ private fun TrickyStoreAppSettingsContent(
                                                         },
                                                         modifier = Modifier
                                                             .weight(1f)
-                                                            .insetFocusRing(
-                                                                if (modeChecked) modeShapes.checkedShape
-                                                                else modeShapes.shape,
-                                                                ringHeight = ButtonDefaults.MinHeight,
-                                                            )
                                                             .semantics { role = Role.RadioButton },
                                                         shapes = modeShapes,
                                                         contentPadding = PaddingValues(

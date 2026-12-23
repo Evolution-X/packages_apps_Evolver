@@ -35,7 +35,7 @@ fun AppPickerSearchField(
         leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
         trailingIcon = {
             if (query.isNotEmpty()) {
-                IconButton(shapes = IconButtonDefaults.shapes(), modifier = Modifier.iconButtonFocusRing(), onClick = { onQueryChange("") }) {
+                IconButton(shapes = IconButtonDefaults.shapes(), onClick = { onQueryChange("") }) {
                     Icon(
                         Icons.Default.Close,
                         contentDescription = stringResource(R.string.common_clear_search),

@@ -327,7 +327,7 @@ private fun PixelPropsContent(context: android.content.Context) {
                                                     index = index,
                                                     count = displayProfiles.size,
                                                 ),
-                                                trailingIcon = if (isSelected) {
+                                                trailingContent = if (isSelected) {
                                                     {
                                                         Icon(
                                                             Icons.Default.Check,

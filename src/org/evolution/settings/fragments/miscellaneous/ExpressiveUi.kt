@@ -32,6 +32,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.indication
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
@@ -65,6 +67,7 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ButtonShapes
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.FilledTonalToggleButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MenuDefaults
@@ -73,7 +76,6 @@ import androidx.compose.material3.ListItemShapes
 import androidx.compose.material3.LoadingIndicator
 import androidx.compose.material3.MaterialExpressiveTheme
 import androidx.compose.material3.LocalContentColor
-import androidx.compose.material3.MotionScheme
 import androidx.compose.material3.ProvideTextStyle
 import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.MaterialTheme
@@ -83,7 +85,6 @@ import androidx.compose.material3.TextField
 import androidx.compose.material3.TextFieldColors
 import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TonalToggleButton
 import androidx.compose.material3.ToggleButtonDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -128,7 +129,7 @@ import com.android.settingslib.spa.widget.ui.CategoryTitle
 enum class ExpressiveTone { Positive, Warning, Negative, Neutral }
 
 /**
- * [verticalScroll] with the Material 3 alpha23 scrollbar. The scrollbar is chained ahead of the
+ * [verticalScroll] with the Material 3 scrollbar. The scrollbar is chained ahead of the
  * scroll so it stays put while the content moves.
  */
 @Composable
@@ -171,20 +172,15 @@ private fun ExpressiveExpandIcon(expanded: Boolean) {
 }
 
 /**
- * Theme for every Expressive screen: SettingsTheme (SPA colours, typography, shapes) re-themed with
- * [MaterialExpressiveTheme] and the expressive [MotionScheme], so springs used by
- * [MaterialTheme.motionScheme] callers and the Material 3 Expressive components match the rest of
- * the screen. The colour scheme, shapes and typography are passed explicitly: outside a nested
- * expressive theme, [MaterialExpressiveTheme] would otherwise fall back to its own defaults.
+ * Theme for every Expressive screen. SettingsTheme already is a [MaterialExpressiveTheme] with the
+ * expressive motion scheme and inset focus rings, so this only swaps the typography. The nested
+ * theme inherits everything that is not passed.
  */
 @Composable
 fun ExpressiveTheme(content: @Composable () -> Unit) {
     SettingsTheme {
         MaterialExpressiveTheme(
-            colorScheme = MaterialTheme.colorScheme,
-            shapes = MaterialTheme.shapes,
             typography = rememberEvolverTypography(MaterialTheme.typography),
-            motionScheme = MotionScheme.expressive(),
             content = content,
         )
     }
@@ -401,8 +397,10 @@ fun ExpressiveGroup(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .insetFocusRing(MaterialTheme.shapes.medium)
-                    .clickable { clickSound(); expanded = !expanded },
+                    .clickable(
+                        interactionSource = null,
+                        indication = focusRingRipple(MaterialTheme.shapes.medium),
+                    ) { clickSound(); expanded = !expanded },
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Column(modifier = Modifier.weight(1f)) { CategoryTitle(title) }
@@ -454,7 +452,6 @@ private fun ExpressiveListItem(
             shapes = shapes,
             modifier = modifier
                 .fillMaxWidth()
-                .insetFocusRing(shapes.shape)
                 .heightIn(min = SettingsDimension.preferenceMinHeight),
             enabled = enabled,
             colors = ListItemDefaults.colors(containerColor = container),
@@ -471,7 +468,7 @@ private fun ExpressiveListItem(
         Surface(
             modifier = modifier
                 .fillMaxWidth()
-                // alpha23's static SegmentedListItem merges its children into one node and
+                // The static SegmentedListItem merges its children into one node and
                 // reports itself disabled, so TalkBack reads the row as a unit.
                 .semantics(mergeDescendants = true) { if (!enabled) disabled() }
                 .alpha(if (enabled) 1f else 0.38f),
@@ -708,7 +705,6 @@ fun ExpressivePrimaryAction(
         modifier = modifier
             .then(if (inset) Modifier.expressiveInset() else Modifier)
             .fillMaxWidth()
-            .insetFocusRing(SettingsShape.CornerFull)
             .heightIn(min = ButtonDefaults.MediumContainerHeight),
         enabled = enabled && !loading,
         shapes = expressiveButtonShapes(),
@@ -734,7 +730,7 @@ data class ExpressiveAction(
     val icon: ImageVector,
     val enabled: Boolean = true,
     /**
-     * Null for a plain action. Non-null makes the pill a [TonalToggleButton] that is checked when
+     * Null for a plain action. Non-null makes the pill a [FilledTonalToggleButton] that is checked when
      * true (check icon, primary container, morphed shape) and exposes its state to accessibility.
      */
     val selected: Boolean? = null,
@@ -774,17 +770,15 @@ fun ExpressiveActionRow(
                 )
             }
             if (checked != null) {
-                val shapes = ToggleButtonDefaults.shapes()
-                TonalToggleButton(
+                FilledTonalToggleButton(
                     checked = checked,
                     onCheckedChange = { clickSound(); action.onClick() },
                     enabled = action.enabled,
                     modifier = Modifier
                         .weight(1f)
-                        .insetFocusRing(if (checked) shapes.checkedShape else shapes.shape)
                         .heightIn(min = 48.dp),
-                    shapes = shapes,
-                    colors = ToggleButtonDefaults.tonalToggleButtonColors(
+                    shapes = ToggleButtonDefaults.shapesFor(ButtonDefaults.MinHeight),
+                    colors = ToggleButtonDefaults.filledTonalToggleButtonColors(
                         checkedContainerColor = MaterialTheme.colorScheme.primaryContainer,
                         checkedContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
                     ),
@@ -797,7 +791,6 @@ fun ExpressiveActionRow(
                     enabled = action.enabled,
                     modifier = Modifier
                         .weight(1f)
-                        .insetFocusRing(SettingsShape.CornerFull)
                         .heightIn(min = 48.dp),
                     shapes = expressiveButtonShapes(),
                     contentPadding = PaddingValues(horizontal = SettingsSpace.extraSmall6),
@@ -821,11 +814,10 @@ fun ExpressiveTextButton(
     colors: ButtonColors = ButtonDefaults.textButtonColors(),
     content: @Composable RowScope.() -> Unit,
 ) {
-    val shapes = expressiveButtonShapes()
     TextButton(
         onClick = onClick,
-        shapes = shapes,
-        modifier = modifier.insetFocusRing(shapes.shape, ringHeight = ButtonDefaults.MinHeight),
+        shapes = expressiveButtonShapes(),
+        modifier = modifier,
         enabled = enabled,
         colors = colors,
         content = content,
@@ -1063,10 +1055,14 @@ fun ExpressiveTextField(
     shape: Shape = ExpressiveCorners.single,
     containerColor: Color = MaterialTheme.colorScheme.surfaceContainerHighest,
 ) {
+    val interactionSource = remember { MutableInteractionSource() }
     TextField(
         value = value,
         onValueChange = onValueChange,
-        modifier = modifier.fillMaxWidth().insetFocusRing(shape),
+        modifier = modifier
+            .fillMaxWidth()
+            .indication(interactionSource, focusRingRipple(shape, press = false)),
+        interactionSource = interactionSource,
         enabled = enabled,
         readOnly = readOnly,
         label = label?.let { { Text(it) } },
