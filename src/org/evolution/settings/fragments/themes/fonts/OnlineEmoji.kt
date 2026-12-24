@@ -18,13 +18,17 @@ import java.net.URL
 import java.security.MessageDigest
 import org.json.JSONObject
 
-/** One emoji font of the online catalog. [sha256] is lower case. */
+/**
+ * One emoji font of the online catalog. [sha256] is lower case. [preview] is a small font with
+ * only the emoji the picker draws, or null.
+ */
 internal class OnlineEmoji(
     val id: String,
     val name: String,
     val file: String,
     val size: Long,
     val sha256: String,
+    val preview: String?,
 )
 
 /**
@@ -37,10 +41,12 @@ internal object OnlineEmojiCatalog {
     private const val BASE_URL =
         "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/emoji/"
     private const val INDEX = "emoji.json"
+    private const val PREVIEW_DIR = "preview/"
     private const val SUPPORTED_VERSION = 1
     private const val CONNECT_TIMEOUT_MS = 15_000
     private const val READ_TIMEOUT_MS = 30_000
     private const val MAX_INDEX_BYTES = 256L * 1024L
+    private const val MAX_PREVIEW_BYTES = 1024L * 1024L
     private val SAFE_NAME = Regex("[A-Za-z0-9._-]+")
     private val SHA256 = Regex("[0-9a-fA-F]{64}")
 
@@ -75,7 +81,21 @@ internal object OnlineEmojiCatalog {
         require(SAFE_NAME.matches(file) && !file.startsWith(".")) { "Bad file $file" }
         require(size in 1..ExternalEmojiInstaller.MAX_EMOJI_BYTES) { "Bad size $size" }
         require(SHA256.matches(sha256)) { "Bad sha256" }
-        return OnlineEmoji(id, o.optString("name").ifEmpty { id }, file, size, sha256.lowercase())
+        val preview = o.optString("preview").takeIf { SAFE_NAME.matches(it) && !it.startsWith(".") }
+        return OnlineEmoji(
+            id, o.optString("name").ifEmpty { id }, file, size, sha256.lowercase(), preview
+        )
+    }
+
+    /** Downloads the preview font [name] to [target]. Throws when it can't be read. Blocking. */
+    fun downloadPreview(name: String, target: File) {
+        val bytes = fetchBytes(PREVIEW_DIR + name, MAX_PREVIEW_BYTES)
+        val temp = File(target.parentFile, "${target.name}.part")
+        temp.writeBytes(bytes)
+        if (!temp.renameTo(target)) {
+            temp.delete()
+            throw DownloadException("Can't move $name")
+        }
     }
 
     /**
@@ -186,10 +206,11 @@ internal class OnlineEmojiStore(context: Context) {
             .getOrDefault(emptyList())
     }
 
-    /** True when the saved catalog is missing or more than a day old. */
+    /** True when the saved catalog is missing or a day old, or a preview font is missing. */
     fun isStale(): Boolean {
         val file = File(dir, INDEX)
-        return !file.isFile || System.currentTimeMillis() - file.lastModified() >= MAX_AGE_MS
+        return !file.isFile || System.currentTimeMillis() - file.lastModified() >= MAX_AGE_MS ||
+            saved().any { !previewFile(it).isFile }
     }
 
     /** Downloads the catalog and saves it. Throws when it can't be read. Blocking. */
@@ -201,7 +222,9 @@ internal class OnlineEmojiStore(context: Context) {
         temp.writeText(raw)
         if (!temp.renameTo(File(dir, INDEX))) temp.delete()
         // Entries that left the catalog, and files that changed, are no use any more.
-        val keep = saved().filter { isDownloaded(it) }.mapTo(HashSet()) { it.file }
+        val entries = saved()
+        val keep = entries.filter { isDownloaded(it) }.mapTo(HashSet()) { it.file }
+        entries.mapTo(keep) { previewFile(it).name }
         dir.listFiles()
             ?.filter {
                 it.name != INDEX && !it.name.endsWith(".part") && it.name !in keep &&
@@ -210,7 +233,24 @@ internal class OnlineEmojiStore(context: Context) {
             ?.forEach { it.delete() }
     }
 
+    /**
+     * Downloads the preview fonts that aren't here yet and returns whether any came in. One
+     * that fails is left out. Blocking.
+     */
+    fun refreshPreviews(): Boolean {
+        val missing = saved().filter { it.preview != null && !previewFile(it).isFile }
+        return missing.count { entry ->
+            runCatching { OnlineEmojiCatalog.downloadPreview(entry.preview!!, previewFile(entry)) }
+                .onFailure { Log.w(TAG, "No preview of ${entry.id}", it) }
+                .isSuccess
+        } > 0
+    }
+
     fun file(entry: OnlineEmoji) = File(dir, entry.file)
+
+    /** The preview font of [entry], which may not be there. A changed font gets a new one. */
+    fun previewFile(entry: OnlineEmoji) =
+        File(dir, "${entry.id}-${entry.sha256.take(8)}.preview")
 
     fun isDownloaded(entry: OnlineEmoji): Boolean =
         file(entry).let { it.isFile && it.length() == entry.size }

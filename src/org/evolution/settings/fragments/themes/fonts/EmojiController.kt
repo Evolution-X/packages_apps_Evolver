@@ -107,8 +107,8 @@ class EmojiController(private val context: Context) {
     }
 
     /**
-     * The custom font first, then Stock, then the online styles: those that are downloaded
-     * with their own look, the others as a download. Blocks on binder calls.
+     * The custom font first, then Stock, then the online styles, which are drawn in their
+     * preview font until they are downloaded. Blocks on binder calls.
      */
     fun loadOptions(): List<StyleOption> {
         installer.dropLegacyInstall()
@@ -135,7 +135,7 @@ class EmojiController(private val context: Context) {
                     StyleOption(
                         key = ONLINE_PREFIX + style.id,
                         label = style.name,
-                        typeface = typefaceOf(local),
+                        typeface = typefaceOf(local ?: online.previewFile(style)),
                         download = DownloadInfo(style.size, local != null)
                     )
                 )
@@ -202,9 +202,9 @@ class EmojiController(private val context: Context) {
     }
 
     /**
-     * Loads the online catalog when the saved one is missing or a day old, or at once when
-     * [force] is set, then calls [onChanged]. Leaves a saved catalog alone when the network
-     * fails.
+     * Loads the online catalog when the saved one is missing, incomplete or a day old, or at
+     * once when [force] is set, then calls [onChanged], and again once the previews of the
+     * styles are in. Leaves a saved catalog alone when the network fails.
      */
     fun refreshCatalog(force: Boolean = false, onChanged: () -> Unit) {
         if (catalogLoading) return
@@ -216,9 +216,11 @@ class EmojiController(private val context: Context) {
                     .onFailure { Log.w(TAG, "Emoji catalog unavailable", it) }
                     .isFailure && online.saved().isEmpty()
             }
-            catalogLoading = false
             catalogFailed = failed
             onChanged()
+            val previews = withContext(Dispatchers.IO) { online.refreshPreviews() }
+            catalogLoading = false
+            if (previews) onChanged()
         }
     }
 
