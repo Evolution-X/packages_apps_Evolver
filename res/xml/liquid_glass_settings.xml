@@ -76,6 +76,212 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="liquid_glass_look_category"
+        android:title="@string/liquid_glass_look_category">
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_tint"
+            android:title="@string/liquid_glass_tint_title"
+            android:summary="@string/liquid_glass_tint_summary"
+            android:max="100"
+            settings:min="-100"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="0" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_highlight"
+            android:title="@string/liquid_glass_highlight_title"
+            android:summary="@string/liquid_glass_highlight_summary"
+            android:max="200"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_qs_blur"
+            android:title="@string/liquid_glass_qs_blur_title"
+            android:summary="@string/liquid_glass_qs_blur_summary"
+            android:max="200"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_qs_frost"
+            android:title="@string/liquid_glass_qs_frost_title"
+            android:summary="@string/liquid_glass_qs_frost_summary"
+            android:max="200"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_qs_dim"
+            android:title="@string/liquid_glass_qs_dim_title"
+            android:summary="@string/liquid_glass_qs_dim_summary"
+            android:max="200"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="liquid_glass_notif_category"
+        android:title="@string/liquid_glass_notif_category">
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_notif_blur"
+            android:title="@string/liquid_glass_notif_blur_title"
+            android:summary="@string/liquid_glass_notif_blur_summary"
+            android:max="200"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_notif_tint"
+            android:title="@string/liquid_glass_notif_tint_title"
+            android:summary="@string/liquid_glass_notif_tint_summary"
+            android:max="100"
+            settings:min="-100"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="0" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_notif_header_size"
+            android:title="@string/liquid_glass_notif_header_size_title"
+            android:summary="@string/liquid_glass_notif_header_size_summary"
+            android:max="130"
+            settings:min="80"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_notif_header_weight"
+            android:title="@string/liquid_glass_notif_header_weight_title"
+            android:summary="@string/liquid_glass_notif_header_weight_summary"
+            android:max="900"
+            settings:min="300"
+            settings:interval="50"
+            android:dependency="liquid_glass"
+            android:defaultValue="650" />
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_notif_title_weight"
+            android:title="@string/liquid_glass_notif_title_weight_title"
+            android:summary="@string/liquid_glass_notif_title_weight_summary"
+            android:max="900"
+            settings:min="300"
+            settings:interval="50"
+            android:dependency="liquid_glass"
+            android:defaultValue="650" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="liquid_glass_lock_category"
+        android:title="@string/liquid_glass_lock_category">
+
+        <org.evolution.settings.preferences.SecureSettingSeekBarPreference
+            android:key="liquid_glass_lock_blur"
+            android:title="@string/liquid_glass_lock_blur_title"
+            android:summary="@string/liquid_glass_lock_blur_summary"
+            android:max="200"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="liquid_glass"
+            android:defaultValue="100" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="blur_edge_category"
+        android:title="@string/blur_edge_category">
+
+        <org.evolution.settings.preferences.GlobalSettingSwitchPreference
+            android:key="ax_blur_rim_enabled"
+            android:title="@string/blur_edge_title"
+            android:summary="@string/blur_edge_summary"
+            android:defaultValue="false" />
+
+        <org.evolution.settings.preferences.GlobalSettingListPreference
+            android:key="ax_blur_rim_style"
+            android:title="@string/blur_edge_style_title"
+            android:summary="%s"
+            android:dialogTitle="@string/blur_edge_style_title"
+            android:entries="@array/blur_edge_style_entries"
+            android:entryValues="@array/blur_edge_style_values"
+            android:dependency="ax_blur_rim_enabled"
+            android:defaultValue="0" />
+
+        <org.evolution.settings.preferences.GlobalSettingSeekBarPreference
+            android:key="ax_blur_rim_strength"
+            android:title="@string/blur_edge_strength_title"
+            android:max="100"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="ax_blur_rim_enabled"
+            android:defaultValue="100" />
+
+        <org.evolution.settings.preferences.GlobalSettingSeekBarPreference
+            android:key="ax_blur_rim_light_angle"
+            android:title="@string/blur_edge_angle_title"
+            android:summary="@string/blur_edge_angle_summary"
+            android:max="355"
+            settings:min="0"
+            settings:interval="1"
+            settings:units="°"
+            android:dependency="ax_blur_rim_enabled"
+            android:defaultValue="131" />
+
+        <org.evolution.settings.preferences.GlobalSettingSwitchPreference
+            android:key="ax_blur_tint_override_enabled"
+            android:title="@string/blur_tint_title"
+            android:summary="@string/blur_tint_summary"
+            android:defaultValue="false" />
+
+        <org.evolution.settings.preferences.GlobalSettingListPreference
+            android:key="ax_blur_tint_override_mode"
+            android:title="@string/blur_tint_color_title"
+            android:summary="%s"
+            android:dialogTitle="@string/blur_tint_color_title"
+            android:entries="@array/blur_tint_color_entries"
+            android:entryValues="@array/blur_tint_color_values"
+            android:dependency="ax_blur_tint_override_enabled"
+            android:defaultValue="0" />
+
+        <org.evolution.settings.preferences.GlobalSettingSeekBarPreference
+            android:key="ax_blur_tint_override_alpha"
+            android:title="@string/blur_tint_strength_title"
+            android:max="100"
+            settings:min="0"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="ax_blur_tint_override_enabled"
+            android:defaultValue="50" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="liquid_glass_tab_bars_category"
         android:title="@string/liquid_glass_tab_bars_category">
 

@@ -83,7 +83,8 @@ class LiquidGlassTabBarApps : SettingsPreferenceFragment() {
         return Settings.Secure.getString(resolver, key)
             ?.split(",")
             ?.filter { it.isNotEmpty() }
-            ?.toMutableSet() ?: mutableSetOf()
+            ?.toMutableSet()
+            ?: if (key == KEY_EXCLUDED) mutableSetOf(DEFAULT_EXCLUDED) else mutableSetOf()
     }
 
     private fun putList(key: String, list: Set<String>) {
@@ -107,6 +108,8 @@ class LiquidGlassTabBarApps : SettingsPreferenceFragment() {
         const val KEY_CATEGORY = "liquid_glass_tab_bars_apps_category"
         const val KEY_EXCLUDED = "liquid_glass_tab_bars_excluded"
         const val KEY_FLOAT = "liquid_glass_tab_bars_float"
+        // Same as in LiquidTabBars of the framework.
+        const val DEFAULT_EXCLUDED = "com.google.android.apps.photos"
         const val MODE_OFF = 0
         const val MODE_GLASS = 1
         const val MODE_FLOAT = 2
