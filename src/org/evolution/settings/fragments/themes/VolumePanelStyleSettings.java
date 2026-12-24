@@ -41,7 +41,7 @@ public class VolumePanelStyleSettings extends SettingsPreferenceFragment impleme
     private ListPreference mStylePref;
     private VolumePanelPreviewView mPreview;
     private final VolumePanelPreviewView[] mThumbs =
-            new VolumePanelPreviewView[VolumePanelPreviewView.COLOR_OS + 1];
+            new VolumePanelPreviewView[VolumePanelPreviewView.MOTOROLA + 1];
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -73,12 +73,14 @@ public class VolumePanelStyleSettings extends SettingsPreferenceFragment impleme
         final int[] thumbIds = {
             R.id.volume_panel_thumb_stock, R.id.volume_panel_thumb_expandable,
             R.id.volume_panel_thumb_oneui, R.id.volume_panel_thumb_myui,
-            R.id.volume_panel_thumb_coloros,
+            R.id.volume_panel_thumb_coloros, R.id.volume_panel_thumb_nothingos,
+            R.id.volume_panel_thumb_motorola,
         };
         final int[] titleIds = {
             R.id.volume_panel_thumb_stock_title, R.id.volume_panel_thumb_expandable_title,
             R.id.volume_panel_thumb_oneui_title, R.id.volume_panel_thumb_myui_title,
-            R.id.volume_panel_thumb_coloros_title,
+            R.id.volume_panel_thumb_coloros_title, R.id.volume_panel_thumb_nothingos_title,
+            R.id.volume_panel_thumb_motorola_title,
         };
         for (int i = 0; i < mThumbs.length; i++) {
             final int thumbStyle = i;
@@ -108,8 +110,8 @@ public class VolumePanelStyleSettings extends SettingsPreferenceFragment impleme
         }
         final int style = Settings.Secure.getIntForUser(resolver, KEY_VOLUME_PANEL_STYLE, 0,
                 UserHandle.USER_CURRENT);
-        return style >= 0 && style < VolumePanelPreviewView.COLOR_OS ? style
-                : VolumePanelPreviewView.STOCK;
+        return style >= 0 && style <= VolumePanelPreviewView.MOTOROLA
+                && style != VolumePanelPreviewView.COLOR_OS ? style : VolumePanelPreviewView.STOCK;
     }
 
     private void applyStyle(int style) {

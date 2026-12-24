@@ -69,6 +69,14 @@
                 style="@style/QsStylePreviewThumbTitle"
                 android:text="@string/volume_panel_style_myui" />
         </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
 
         <LinearLayout
             style="@style/QsStylePreviewThumbItem">
@@ -82,5 +90,34 @@
                 style="@style/QsStylePreviewThumbTitle"
                 android:text="@string/volume_panel_style_coloros" />
         </LinearLayout>
+
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.themes.VolumePanelPreviewView
+                android:id="@+id/volume_panel_thumb_nothingos"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/volume_panel_thumb_nothingos_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/volume_panel_style_nothingos" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.themes.VolumePanelPreviewView
+                android:id="@+id/volume_panel_thumb_motorola"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/volume_panel_thumb_motorola_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/volume_panel_style_motorola" />
+        </LinearLayout>
+
+        <Space
+            style="@style/QsStylePreviewThumbItem" />
     </LinearLayout>
 </LinearLayout>

@@ -24,7 +24,7 @@ import com.android.settings.R;
  * The SystemUI volume panel in one of its styles, the values of the volume_panel_style secure
  * setting. Sizes are SystemUI dp, drawn on a 200 by 240 dp area and scaled to the view. Mini mode
  * drops the margins for thumbnails. The drawing follows StyledVolumePanelLook and the volume_panel_*
- * resources in SystemUI, keep them in step.
+ * resources in SystemUI, and its axion/volume package for the last two, keep them in step.
  */
 public class VolumePanelPreviewView extends View {
     public static final int STOCK = 0;
@@ -32,6 +32,8 @@ public class VolumePanelPreviewView extends View {
     public static final int ONE_UI = 2;
     public static final int MYUI = 3;
     public static final int COLOR_OS = 4;
+    public static final int NOTHING_OS = 5;
+    public static final int MOTOROLA = 6;
 
     private static final float AREA_WIDTH = 200f;
     private static final float AREA_HEIGHT = 240f;
@@ -110,6 +112,12 @@ public class VolumePanelPreviewView extends View {
                 break;
             case COLOR_OS:
                 drawColorOs(canvas);
+                break;
+            case NOTHING_OS:
+                drawNothingOs(canvas);
+                break;
+            case MOTOROLA:
+                drawMotorola(canvas);
                 break;
             default:
                 drawStock(canvas);
@@ -242,6 +250,48 @@ public class VolumePanelPreviewView extends View {
         circle(canvas, cx - 6, 14 + height + 31, 2, 0xE6FFFFFF);
         circle(canvas, cx, 14 + height + 31, 2, 0xE6FFFFFF);
         circle(canvas, cx + 6, 14 + height + 31, 2, 0xE6FFFFFF);
+    }
+
+    // NothingOS: a round ringer button over a frosted card with one slim pill and an arrow that
+    // opens the other streams.
+    private void drawNothingOs(Canvas canvas) {
+        final float x = 76;
+        final float width = 48;
+        final float cx = x + width / 2;
+        circle(canvas, cx, 30, 24, 0xCC24272C);
+        circle(canvas, cx, 30, 6, 0xFFEDEEF0);
+        round(canvas, x, 60, width, 172, 24, 0xCC24272C);
+        pill(canvas, cx - 7, 76, 14, 102, 0x33FFFFFF, mPrimary, LEVELS[0], 0);
+        icon(canvas, cx, 191, 4, 0xFFEDEEF0);
+        mPaint.setStyle(Paint.Style.STROKE);
+        mPaint.setStrokeWidth(d(2));
+        mPaint.setColor(0xFFEDEEF0);
+        canvas.drawLine(d(cx + 2), d(207), d(cx - 3), d(212), mPaint);
+        canvas.drawLine(d(cx - 3), d(212), d(cx + 2), d(217), mPaint);
+        mPaint.setStyle(Paint.Style.FILL);
+    }
+
+    // Motorola: one rounded card with the ringer on top, a thin track with a round thumb and the
+    // more button under a divider, and the captions button below it.
+    private void drawMotorola(Canvas canvas) {
+        final float x = 76;
+        final float width = 48;
+        final float cx = x + width / 2;
+        round(canvas, x, 8, width, 176, 24, 0xCC24272C);
+        circle(canvas, cx, 28, 5, 0xFFEDEEF0);
+        final float top = 46;
+        final float height = 80;
+        final float fill = height * LEVELS[0];
+        round(canvas, cx - 2.5f, top, 5, height, 2.5f, 0xCC000000);
+        round(canvas, cx - 2.5f, top + height - fill, 5, fill, 2.5f, mPrimary);
+        circle(canvas, cx, top + height - fill, 8, mPrimary);
+        icon(canvas, cx, 141, 4, 0xFFEDEEF0);
+        round(canvas, cx - 10, 154, 20, 1, .5f, 0x29FFFFFF);
+        for (int i = -1; i <= 1; i++) {
+            circle(canvas, cx + i * 6, 168, 2, 0xFFEDEEF0);
+        }
+        circle(canvas, cx, 212, 20, 0xCC24272C);
+        round(canvas, cx - 7, 207, 14, 10, 3, 0xFFEDEEF0);
     }
 
     /** A pill with its fill rising from the bottom to the given fraction. */
