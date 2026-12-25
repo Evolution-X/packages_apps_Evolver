@@ -54,6 +54,15 @@
     <string name="screen_off_animation_desaturate">Zmniejsz nasycenie</string>
     <string name="screen_off_animation_shutter">Migawka</string>
     <string name="screen_off_animation_blackhole">Czarna dziura</string>
+    <string name="screen_off_animation_burn">Ogień</string>
+    <string name="screen_off_animation_particle">Cząsteczka</string>
+    <string name="screen_off_animation_shatter">Rozpad</string>
+    <string name="screen_off_animation_neon">Neonowy</string>
+    <string name="screen_off_animation_halftone">Półtony</string>
+    <string name="screen_off_animation_flash">Błysk</string>
+    <string name="screen_off_animation_thermal">Termiczny</string>
+    <string name="screen_off_animation_peel">Odklejanie</string>
+    <string name="screen_off_animation_ripple">Fala</string>
     <string name="themes_udfps_animation_title">Animacja odcisku palca</string>
     <string name="themes_udfps_animation_summary">Ustaw styl animacji odcisku palca</string>
     <string name="dialog_blur_title">Rozmycie dialogów i dymków</string>
@@ -377,6 +386,10 @@
     <string name="status_bar_icons_category">Ikony</string>
     <string name="status_bar_tuner_title">Edytor paska stanu</string>
     <string name="status_bar_tuner_summary">Wybierz, które ikony mogą być wyświetlane na pasku stanu</string>
+    <string name="theme_customization_signal_icon_title">Styl ikony sygnału</string>
+    <string name="theme_customization_signal_icon_summary">Ustaw niestandardowy styl ikony sygnału</string>
+    <string name="theme_customization_wifi_icon_title">Styl ikony Wi-Fi</string>
+    <string name="theme_customization_wifi_icon_summary">Ustaw niestandardowy styl ikony Wi-Fi</string>
     <string name="status_bar_hd_calling_indicator_title">Wskaźnik połączenia HD</string>
     <string name="status_bar_hd_calling_indicator_hidden">Ukryty</string>
     <string name="status_bar_hd_calling_indicator_signal">Ikona sygnału wewnątrz</string>
@@ -409,6 +422,8 @@
     <string name="status_bar_battery_style_filled_circle">Wypełniony okrąg</string>
     <string name="status_bar_battery_style_text">Tekst</string>
     <string name="status_bar_battery_style_hidden">Ukryty</string>
+    <string name="status_bar_battery_theme_title">Motyw ikony baterii</string>
+    <string name="status_bar_battery_theme_summary">Zastąp ikonę baterii motywem graficznym</string>
     <string name="status_bar_battery_percent_title">Procent baterii</string>
     <string name="status_bar_battery_percent_hidden">Ukryty</string>
     <string name="status_bar_battery_percent_text_inside">Wewnątrz ikony</string>
@@ -1019,7 +1034,9 @@
     <string name="common_clear_search">Wyczyść wyszukiwanie</string>
     <string name="common_system_badge">System</string>
     <!-- Miscellaneous/Smart Pixels -->
-    <string name="smart_pixels_warning_text">Inteligentne piksele to funkcja oszczędzania energii, która wyłącza określony procent pikseli, aby wydłużyć czas pracy baterii. W niektórych przypadkach może to spowodować, że obszary dotykowe na ekranie przestaną reagować</string>
+    <string name="smart_pixels_warning_text">Inteligentne piksele to funkcja oszczędzania energii, która może wydłużyć czas pracy baterii poprzez wyłączanie wybranych pikseli na ekranie.
+\nJednak w zależności od liczby wyłączonych pikseli może powodować niezamierzone skutki uboczne, takie jak brak reakcji na dotyk w niektórych obszarach ekranu, artefakty graficzne (np. kropki pojawiające się na zrzutach ekranu) lub inne nieoczekiwane problemy związane z wyświetlaniem.
+\nZachowaj ostrożność podczas korzystania z tej funkcji.</string>
     <string name="smart_pixels_title">Inteligentne piksele</string>
     <string name="smart_pixels_summary">Oszczędzaj baterię, wyłączając część pikseli ekranu</string>
     <string name="smart_pixels_percent">Procent pikseli do wyłączenia</string>
@@ -1117,7 +1134,28 @@
     <string name="pif_android_version">Android %1$d</string>
     <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
     <string name="pif_stable_build">Kompilacja stabilna</string>
-    <string name="pif_footer_body">Testowy odcisk palca jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy upłynie około dwa tygodnie od daty jego wygaśnięcia. Konfiguracje testowe wygasają po około 6 tygodniach od daty wydania — data wygaśnięcia jest wyświetlana w podsumowaniu aktywnej konfiguracji.\n\nKonfiguracja ręczna:\n1. Naciśnij Pobierz testowy odcisk palca Pixel i wybierz telefon.\n2. Jeśli nie znaleziono żadnych telefonów, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła.\nPliki konfiguracyjne nie są dostarczane.\n3. Sprawdź ponownie stan integralności Google Play.\n\nZawsze usuwaj aktywną konfigurację przed zaimportowaniem nowej. \nWczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje awarię silnej integralności TrickyStore, nawet z prawidłowym kluczem.\n\nZaawansowane fałszowanie:\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw wyłączone, chyba że zalecono inaczej. Fałszowanie odcisku palca w Sklepie Google Play jest rzadko potrzebne i może powodować problemy.\n• Fałszowanie SDK w Sklepie Google Play — wprowadza SDK 32 do Sklepu Google Play, aby wymusić ścieżkę werdyktu starszej wersji sprzed Androida 13.\nMoże to zakłócić działanie Sklepu Google Play, więc wyłącz tę opcję, chyba że jest to testowane.\n• Fałszowanie pól kompilacji i właściwości systemu — pozostaw włączone. Przekazują one odcisk palca do DroidGuard.\n• Fałszowanie dostawcy zestawu kluczy — wyłącz, gdy używany jest zestaw kluczy, ponieważ omija to atestację zestawu kluczy.\n• Fałszowanie podpisu ROM — eksperymentalne.</string>
+    <string name="pif_footer_body">Odcisk palca Canary jest sprawdzany maksymalnie raz dziennie i automatycznie zastępowany, gdy do jego wygaśnięcia pozostaje około dwóch tygodni.
+\nKonfiguracje Canary wygasają po około 6 tygodniach od daty wydania.
+\nData wygaśnięcia jest widoczna w podsumowaniu aktywnej konfiguracji.
+\n\nOdcisk palca Beta jest sprawdzany maksymalnie raz dziennie i zastępowany po opublikowaniu nowszej aktualizacji OTA Beta dla tego samego telefonu.
+\nUżywaj wersji Beta, gdy preferowany telefon nie jest już dostępny w Canary.
+\n\nKonfiguracja ręczna:
+\n1. Naciśnij Pobierz odcisk palca Pixel, wybierz Canary lub Beta, a następnie wybierz telefon.
+\n2. Jeśli nie znaleziono żadnych telefonów, zaimportuj działającą konfigurację poprawki integralności Google Play z zaufanego źródła.
+\nPliki konfiguracyjne nie są udostępniane.
+\n3. Ponownie sprawdź stan poprawki integralności Google Play.
+\n\nPrzed zaimportowaniem nowej konfiguracji zawsze usuń aktywną konfigurację.
+\nWczytanie wygasłej konfiguracji poprawki integralności Google Play spowoduje niepowodzenie weryfikacji silnej integralności przez TrickyStore, nawet przy użyciu prawidłowego zestawu kluczy.
+\n\nZaawansowane fałszowanie:
+\n• Fałszowanie odcisku palca Sklepu Google Play — pozostaw włączone.
+\nZapewnia w Sklepie Google Play taki sam odcisk palca jak DroidGuard.
+\nWyłącz tę opcję, jeśli Sklep Google Play działa nieprawidłowo.
+\n• Fałszowanie SDK dla Sklepu Google Play — ustawia w Sklepie Google Play wersję SDK 32, aby wymusić korzystanie ze starszej ścieżki weryfikacji sprzed Androida 13.
+\nMoże powodować nieprawidłowe działanie Sklepu Google Play, dlatego pozostaw tę opcję wyłączoną, chyba że przeprowadzasz testy.
+\n• Fałszowanie pól kompilacji i właściwości systemowu — pozostaw włączone.
+\nPrzekazuje odcisk palca do DroidGuard.
+\n• Fałszowanie dostawcy zestawu kluczy — pozostaw wyłączone, gdy używany jest zestaw kluczy, ponieważ omija poświadczanie zestawu kluczy.
+\n• Fałszowanie podpisu ROM — funkcja eksperymentalna.</string>
     <string name="pif_invalid_fingerprint">Nieprawidłowy format odcisku palca</string>
     <string name="pif_no_devices_found">Nie znaleziono urządzeń</string>
     <string name="pif_advanced_settings">Zaawansowane fałszowanie</string>
@@ -1135,9 +1173,13 @@
     <string name="pif_spoof_signature_summary">Eksperymentalne. Obejście blokady testowych kluczy ROM przez DroidGuard</string>
     <string name="pif_reset_advanced_title">Zresetuj zaawansowane fałszowanie</string>
     <string name="pif_reset_advanced_message">Zresetować wszystkie zaawansowane opcje fałszowania do ustawień domyślnych? Bieżący odcisk palca zostanie zachowany.</string>
-    <string name="pif_vending_finger_disabled">Wyłączone (domyślnie)</string>
-    <string name="pif_vending_finger_same">Tak samo jak odcisk palca DroidGuard</string>
+    <string name="pif_vending_finger_disabled">Wyłączony</string>
+    <string name="pif_vending_finger_same">Przekazuj odcisk palca DroidGuard do Sklepu Google Play</string>
     <string name="pif_fingerprint_spoofing">Fałszowanie</string>
+    <string name="pif_mismatch_title">Nie pasuje do odcisku palca</string>
+    <string name="pif_mismatch_summary">%1$s.
+\nNaciśnij, aby pobrać wartości z odcisku palca.</string>
+    <string name="pif_mismatch_fix">Napraw</string>
     <string name="pif_active_model">Aktywny: %1$s</string>
     <string name="pif_canary_fingerprint">Testowy odcisk palca</string>
     <string name="pif_beta_fingerprint">Odcisk palca beta</string>
@@ -1366,6 +1408,47 @@
     <string name="liquid_glass_shade_category">Cieniowanie</string>
     <string name="liquid_glass_dual_tone_title">Dwutonowy odcień</string>
     <string name="liquid_glass_dual_tone_summary">Delikatne zabarwienie tła powiadomień, dzięki któremu wyróżniają się na tle szybkich ustawień</string>
+    <string name="liquid_glass_look_category">Wygląd</string>
+    <string name="liquid_glass_tint_title">Odcień</string>
+    <string name="liquid_glass_tint_summary">Poniżej zera przyciemnia szkło, powyżej zera je rozjaśnia</string>
+    <string name="liquid_glass_highlight_title">Podświetlenie</string>
+    <string name="liquid_glass_highlight_summary">Ile światła pada na krawędź szkła</string>
+    <string name="liquid_glass_qs_blur_title">Rozmycie kafelków</string>
+    <string name="liquid_glass_qs_blur_summary">Rozmycie tła za kafelkami, suwakami i oknami dialogowymi</string>
+    <string name="liquid_glass_qs_frost_title">Matowienie kafelków</string>
+    <string name="liquid_glass_qs_frost_summary">Jak bardzo białe jest szkło kafelków i suwaków</string>
+    <string name="liquid_glass_qs_dim_title">Przyciemnienie tła</string>
+    <string name="liquid_glass_qs_dim_summary">Jak ciemny jest cień za szkłem.
+\nEfekt będzie widoczny przy następnym otwarciu</string>
+    <string name="liquid_glass_notif_category">Powiadomienia</string>
+    <string name="liquid_glass_notif_blur_title">Rozmycie wyskakujących okien</string>
+    <string name="liquid_glass_notif_blur_summary">Rozmycie tła za powiadomieniem wyświetlanym nad aplikacją</string>
+    <string name="liquid_glass_notif_tint_title">Odcień karty</string>
+    <string name="liquid_glass_notif_tint_summary">Poniżej zera przyciemnia karty, powyżej zera je rozjaśnia</string>
+    <string name="liquid_glass_notif_header_size_title">Rozmiar nazwy aplikacji</string>
+    <string name="liquid_glass_notif_header_size_summary">Rozmiar nazwy aplikacji powyżej powiadomienia</string>
+    <string name="liquid_glass_notif_header_weight_title">Grubość czcionki nazwy aplikacji</string>
+    <string name="liquid_glass_notif_header_weight_summary">Jak pogrubiona jest nazwa aplikacji</string>
+    <string name="liquid_glass_notif_title_weight_title">Grubość tytułu</string>
+    <string name="liquid_glass_notif_title_weight_summary">Jak pogrubiony jest tytuł powiadomienia</string>
+    <string name="liquid_glass_lock_category">Ekran blokady</string>
+    <string name="liquid_glass_lock_blur_title">Rozmycie ekranu blokady</string>
+    <string name="liquid_glass_lock_blur_summary">Rozmycie tła za powiadomieniami, ikoną kłódki i skrótami</string>
+    <string name="blur_edge_category">Podświetlenie krawędzi i odcień rozmycia</string>
+    <string name="blur_edge_title">Podświetlanie krawędzi</string>
+    <string name="blur_edge_summary">Podświetlona krawędź wokół szkła i rozmytych powierzchni zamiast krawędzi szkła</string>
+    <string name="blur_edge_style_title">Styl krawędzi</string>
+    <string name="blur_edge_style_frosted">Matowy</string>
+    <string name="blur_edge_style_directional">Kierunkowy</string>
+    <string name="blur_edge_strength_title">Siła krawędzi</string>
+    <string name="blur_edge_angle_title">Kąt światła</string>
+    <string name="blur_edge_angle_summary">Tylko dla stylu kierunkowego</string>
+    <string name="blur_tint_title">Odcień rozmycia</string>
+    <string name="blur_tint_summary">Nałóż kolor na szkło i rozmyte powierzchnie</string>
+    <string name="blur_tint_color_title">Odcień koloru</string>
+    <string name="blur_tint_color_accent">Akcent</string>
+    <string name="blur_tint_color_secondary">Drugi akcent</string>
+    <string name="blur_tint_strength_title">Siła odcienia</string>
     <string name="liquid_glass_tab_bars_category">W aplikacjach</string>
     <string name="liquid_glass_tab_bars_title">Szklane paski kart</string>
     <string name="liquid_glass_tab_bars_summary">Wyświetla dolne paski aplikacji jako szklane kapsuły w stylu iOS</string>
@@ -1397,6 +1480,8 @@
     <string name="volume_panel_style_oneui">One UI</string>
     <string name="volume_panel_style_myui">MyUI</string>
     <string name="volume_panel_style_coloros">ColorOS</string>
+    <string name="volume_panel_style_nothingos">NothingOS</string>
+    <string name="volume_panel_style_motorola">Motorola</string>
     <!-- Fonts -->
     <string name="font_styles_title">Style czcionki</string>
     <string name="font_styles_summary">Zmień styl czcionki systemowej</string>
@@ -1493,6 +1578,8 @@
         <item quantity="many">Zastąpiono %1$d czcionkę emoji w danych aplikacji. \nAplikacje korzystające z emoji pobieranych z internetu będą teraz używać systemowych emoji.</item>
         <item quantity="other">Zastąpiono %1$d czcionkę emoji w danych aplikacji. \nAplikacje korzystające z emoji pobieranych z internetu będą teraz używać systemowych emoji.</item>
     </plurals>
+    <string name="theme_customization_icon_pack_title">Pakiet ikon systemowych</string>
+    <string name="theme_customization_icon_pack_summary">Ustaw niestandardowy styl pakietu ikon</string>
     <!-- About -->
     <string name="about_info">Evolution X to niestandardowy ROM Android, który ma odzwierciedlać wrażenia z Google Pixel z dodatkowymi możliwościami personalizacji. Oparty na projekcie LineageOS.</string>
     <string name="about_website_title">Strona internetowa</string>
@@ -1511,6 +1598,10 @@
     <string name="about_current_maintainers_search_hint">Wyszukaj opiekunów lub urządzenia…</string>
     <string name="about_current_maintainers_no_results">Brak opiekunów odpowiadających wyszukiwaniu</string>
     <string name="maintainer_link_forum">Forum</string>
+    <string name="about_donors_title">Darczyńcy</string>
+    <string name="about_donors_summary">Osoby, które pomagają w dalszym istnieniu Evolution X</string>
+    <string name="about_donors_sheet_subtitle">Dziękujemy za wsparcie Evolution X</string>
+    <string name="about_donors_empty">Nie udało się wczytać darczyńców</string>
     <!-- Changelog -->
     <string name="changelog_title">Dziennik zmian</string>
     <string name="changelog_summary">Wyświetl zmiany w źródle ROM</string>
@@ -1616,6 +1707,8 @@
     <string name="charging_animation_style_title">Typ efektu</string>
     <string name="charging_plug_animation_category_title">Wtyczka animacji</string>
     <string name="charging_plug_animation_title">Wtyczka animacji</string>
+    <string name="charging_plug_theme_title">Motyw animacji podłączania do zasilania</string>
+    <string name="charging_plug_theme_summary">Wybierz animację wyświetlaną po podłączeniu telefonu do zasilania.\nZastosowanie jednej z nich przywraca domyślną animację podłączania telefonu powyżej.</string>
     <string name="charging_preview_mode_lock">Ekran blokady</string>
     <string name="charging_preview_mode_plug">Wtyczka</string>
     <string name="charging_plug_default_hint">Domyślna wtyczka animacji jest odtwarzana na ekranie blokady i nie można jej tu zobaczyć w podglądzie</string>
