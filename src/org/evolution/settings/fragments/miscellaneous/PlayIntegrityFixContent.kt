@@ -75,6 +75,9 @@ internal class PifUiState {
     /** Security-patch age in days, null when unknown. */
     var patchAgeDays by mutableStateOf<Long?>(null)
 
+    /** Config keys that disagree with the fingerprint, see [PlayIntegrityFix]. */
+    var mismatches by mutableStateOf<List<String>>(emptyList())
+
     /** True when the active config came from the Beta channel. */
     var beta by mutableStateOf(false)
 
@@ -88,6 +91,7 @@ internal interface PifActions {
     fun onImport()
     fun onDelete()
     fun onResetAdvanced()
+    fun onFixMismatches()
     fun onFlagChange(name: String, value: Boolean)
     fun onVendingFingerChange(value: String)
     fun onVendingSdkChange(value: Boolean)
@@ -206,6 +210,20 @@ internal fun PlayIntegrityFixContent(state: PifUiState, actions: PifActions) {
                     if (!hasConfig) {
                         item { ExpressiveRow(title = stringResource(R.string.pif_no_config)) }
                     } else {
+                        if (state.mismatches.isNotEmpty()) {
+                            item {
+                                ExpressiveNavRow(
+                                    title = stringResource(R.string.pif_mismatch_title),
+                                    summary = stringResource(
+                                        R.string.pif_mismatch_summary,
+                                        state.mismatches.joinToString(", "),
+                                    ),
+                                    chip = stringResource(R.string.pif_mismatch_fix),
+                                    chipTone = ExpressiveTone.Warning,
+                                    onClick = actions::onFixMismatches,
+                                )
+                            }
+                        }
                         val days = state.daysLeft
                         if (days != null) {
                             item {

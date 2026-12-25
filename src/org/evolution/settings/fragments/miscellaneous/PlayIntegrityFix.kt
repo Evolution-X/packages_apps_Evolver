@@ -134,6 +134,8 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
 
         override fun onResetAdvanced() = showResetAdvancedDialog()
 
+        override fun onFixMismatches() = fixMismatches()
+
         override fun onFlagChange(name: String, value: Boolean) =
             updateConfigValue(name, if (value) "1" else "0")
 
@@ -233,8 +235,9 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
                     PixelDeviceRepository.findRefreshProfile(ctx, config)
                 } ?: return@launch
 
-                // Nothing to do when it is already the current fingerprint.
-                if (matched.fingerprint == config.optString("FINGERPRINT", "")) return@launch
+                // Nothing to do when it is already the current fingerprint, or an older one.
+                if (matched.fingerprint == config.optString("FINGERPRINT", "") ||
+                    PixelDeviceRepository.isDowngrade(config, matched)) return@launch
 
                 val toSave = buildProfileConfig(content, matched)
                 Settings.Secure.putString(
@@ -256,6 +259,7 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
         activeConfigData = if (!content.isNullOrEmpty()) readConfigData(content) else emptyMap()
         ui.enabled = isPifEnabled
         ui.config = activeConfigData
+        ui.mismatches = findMismatches(activeConfigData)
         ui.patchAgeDays = PixelDeviceRepository
             .getPatchAgeDays(activeConfigData["SECURITY_PATCH"] ?: "")
         ui.daysLeft = activeConfigData["_canary_month"]?.takeIf { it.isNotEmpty() }?.let {
@@ -294,6 +298,21 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             val json = JSONObject(existing ?: return)
             json.keys().asSequence().filter { it.startsWith("spoof") }.toList()
                 .forEach { json.remove(it) }
+            Settings.Secure.putString(
+                requireContext().contentResolver, PIF_CONFIG_KEY, json.toString(2))
+            stopGmsPackages()
+            refreshStatus()
+        } catch (e: Exception) {
+            toast(getString(R.string.pif_failed, e.message ?: ""))
+        }
+    }
+
+    /** Drops the mismatched keys, the framework then takes them from the fingerprint. */
+    private fun fixMismatches() {
+        try {
+            val json = JSONObject(Settings.Secure.getString(
+                requireContext().contentResolver, PIF_CONFIG_KEY) ?: return)
+            findMismatches(activeConfigData).forEach { json.remove(it) }
             Settings.Secure.putString(
                 requireContext().contentResolver, PIF_CONFIG_KEY, json.toString(2))
             stopGmsPackages()
@@ -563,6 +582,38 @@ class PlayIntegrityFix : SettingsPreferenceFragment() {
             val target = deviceInitialSdk.coerceAtLeast(MIN_PIXEL_INITIAL_SDK)
             val best = offered.minWith(compareBy<Int>({ abs(it - target) }, { it }))
             return levels.filterValues { it == best }.keys
+        }
+
+        /** Furthest the security patch may be from the date in the build ID. */
+        private const val MAX_PATCH_DISTANCE_DAYS = 60
+
+        /**
+         * Keys of [config] that say something else than its fingerprint, which happens when
+         * one of them is edited or imported alone. Missing keys are fine, the framework
+         * derives them. MODEL can't be checked, the fingerprint doesn't carry it.
+         */
+        private fun findMismatches(config: Map<String, String>): List<String> {
+            // brand/product/device:release/id/incremental:type/tags
+            val parts = config["FINGERPRINT"].orEmpty().split('/', ':')
+            if (parts.size != 8) return emptyList()
+            val expected = listOf(
+                "BRAND" to parts[0], "PRODUCT" to parts[1], "DEVICE" to parts[2],
+                "ID" to parts[4], "INCREMENTAL" to parts[5], "TYPE" to parts[6],
+                "TAGS" to parts[7],
+            )
+            val result = expected.filter { (key, value) ->
+                val configured = config[key]
+                !configured.isNullOrEmpty() && configured != value
+            }.map { it.first }.toMutableList()
+
+            val patchAge = PixelDeviceRepository.getPatchAgeDays(config["SECURITY_PATCH"].orEmpty())
+            val buildAge = PixelDeviceRepository.securityPatchFromBuildId(parts[4])
+                ?.let { PixelDeviceRepository.getPatchAgeDays(it) }
+            if (patchAge != null && buildAge != null &&
+                abs(patchAge - buildAge) > MAX_PATCH_DISTANCE_DAYS) {
+                result += "SECURITY_PATCH"
+            }
+            return result
         }
 
         private data class Flag(val name: String, val default: Boolean)
