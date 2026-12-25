@@ -384,6 +384,10 @@
     <string name="status_bar_icons_category">Іконки</string>
     <string name="status_bar_tuner_title">Налаштування панелі статусу</string>
     <string name="status_bar_tuner_summary">Виберіть, які значки в рядку стану можуть бути показані</string>
+    <string name="theme_customization_signal_icon_title">Стиль індикатора сигналу</string>
+    <string name="theme_customization_signal_icon_summary">Встановити користувацький стиль іконки сигналу</string>
+    <string name="theme_customization_wifi_icon_title">Стиль іконок Wi-Fi</string>
+    <string name="theme_customization_wifi_icon_summary">Встановити користувацький стиль Wi-Fi іконки</string>
     <string name="status_bar_hd_calling_indicator_title">Індикатор HD-дзвінка</string>
     <string name="status_bar_hd_calling_indicator_hidden">Приховано</string>
     <string name="status_bar_hd_calling_indicator_signal">Значок внутрішнього сигналу</string>
@@ -415,6 +419,8 @@
     <string name="status_bar_battery_style_filled_circle">Пунктирне коло</string>
     <string name="status_bar_battery_style_text">Текст</string>
     <string name="status_bar_battery_style_hidden">Приховано</string>
+    <string name="status_bar_battery_theme_title">Тема значка акумулятора</string>
+    <string name="status_bar_battery_theme_summary">Замінити піктограму акумулятора на тему дизайну</string>
     <string name="status_bar_battery_percent_title">Відсоток заряду батареї</string>
     <string name="status_bar_battery_percent_hidden">Приховано</string>
     <string name="status_bar_battery_percent_text_inside">Всередині іконки</string>
@@ -1024,7 +1030,7 @@
     <string name="common_clear_search">Очистити пошук</string>
     <string name="common_system_badge">SYS</string>
     <!-- Miscellaneous/Smart Pixels -->
-    <string name="smart_pixels_warning_text">Розумні пікселі - це функція енергозбереження, яка вимикає відсоток пікселів, щоб допомогти продовжити життя акумулятора. У деяких випадках це може призвести до того, що на екрані може не реагувати сенсорні області</string>
+    <string name="smart_pixels_warning_text">Розумні пікселі - це функція енергоощадження, яка вимикає відсоток пікселів, щоб допомогти продовжити життя акумулятора. У деяких випадках це може призвести до того, що на екрані може не реагувати сенсорні області.</string>
     <string name="smart_pixels_title">Розумні пікселі</string>
     <string name="smart_pixels_summary">Збереження заряду батареї шляхом вимкнення частини пікселів екрана</string>
     <string name="smart_pixels_percent">Відсоток пікселів для вимкнення</string>
@@ -1140,9 +1146,12 @@
     <string name="pif_spoof_signature_summary">Експериментально. Запрацюйте навколо тестового програмного забезпечення для DroidGuard</string>
     <string name="pif_reset_advanced_title">Скинути розширене спуфінг</string>
     <string name="pif_reset_advanced_message">Скинути всі розширені параметри Spoofing до значень за замовчуванням? Поточний відбиток пальця збережено.</string>
-    <string name="pif_vending_finger_disabled">Вимкнено (за замовчуванням)</string>
+    <string name="pif_vending_finger_disabled">Вимкнено</string>
     <string name="pif_vending_finger_same">Такий самий як відбиток DroidGuard</string>
     <string name="pif_fingerprint_spoofing">Підміна</string>
+    <string name="pif_mismatch_title">Не збігається з відбитком пальця</string>
+    <string name="pif_mismatch_summary">%1$s. Торкніться, щоб отримати значення з відбитка пальця.</string>
+    <string name="pif_mismatch_fix">Виправити</string>
     <string name="pif_active_model">Активно: %1$s</string>
     <string name="pif_canary_fingerprint">Користувацький відбиток</string>
     <string name="pif_beta_fingerprint">Відбиток бета-версії</string>
@@ -1371,6 +1380,46 @@
     <string name="liquid_glass_shade_category">Тінь</string>
     <string name="liquid_glass_dual_tone_title">Двоколірний відтінок</string>
     <string name="liquid_glass_dual_tone_summary">Легкий відтінок позаду сповіщень, щоб вони виділялися на тлі швидких налаштувань</string>
+    <string name="liquid_glass_look_category">Зовнішній вигляд</string>
+    <string name="liquid_glass_tint_title">Глибина тону</string>
+    <string name="liquid_glass_tint_summary">Нижче нуля скло темніє, вище нуля — світлішає</string>
+    <string name="liquid_glass_highlight_title">Виділення</string>
+    <string name="liquid_glass_highlight_summary">Скільки світла вловлює край скла</string>
+    <string name="liquid_glass_qs_blur_title">Розмиття плиток</string>
+    <string name="liquid_glass_qs_blur_summary">Розмиття за плитками, повзунками та діалоговими вікнами</string>
+    <string name="liquid_glass_qs_frost_title">Морозний візерунок на плитці</string>
+    <string name="liquid_glass_qs_frost_summary">Яке ж біле скло плиток і повзунків</string>
+    <string name="liquid_glass_qs_dim_title">Затемнення фону</string>
+    <string name="liquid_glass_qs_dim_summary">Яка темна тінь за склом. Вказано, коли воно відчиняється наступного разу</string>
+    <string name="liquid_glass_notif_category">Сповіщення</string>
+    <string name="liquid_glass_notif_blur_title">Розмиття спливаючого вікна</string>
+    <string name="liquid_glass_notif_blur_summary">Розмиття позаду сповіщення, що з’являється поверх програми</string>
+    <string name="liquid_glass_notif_tint_title">Відтінок картки</string>
+    <string name="liquid_glass_notif_tint_summary">Нижче нуля — затемнює картки, вище нуля — освітлює їх</string>
+    <string name="liquid_glass_notif_header_size_title">Розмір назви додатка</string>
+    <string name="liquid_glass_notif_header_size_summary">Розмір назви додатка над сповіщенням</string>
+    <string name="liquid_glass_notif_header_weight_title">Вага назви додатка</string>
+    <string name="liquid_glass_notif_header_weight_summary">Наскільки жирна назва додатка</string>
+    <string name="liquid_glass_notif_title_weight_title">Вага заголовка</string>
+    <string name="liquid_glass_notif_title_weight_summary">Наскільки жирний заголовок сповіщення</string>
+    <string name="liquid_glass_lock_category">Екран блокування</string>
+    <string name="liquid_glass_lock_blur_title">Розмиття экрана блокування</string>
+    <string name="liquid_glass_lock_blur_summary">Розмиття за сповіщеннями, значок блокування та ярлики</string>
+    <string name="blur_edge_category">Виділення та розмиття курсору</string>
+    <string name="blur_edge_title">Підсвічування країв</string>
+    <string name="blur_edge_summary">Підсвічений контур навколо скла та розмиті поверхні — замість краю самого скла</string>
+    <string name="blur_edge_style_title">Стиль країв</string>
+    <string name="blur_edge_style_frosted">Заморожений</string>
+    <string name="blur_edge_style_directional">Спрямований</string>
+    <string name="blur_edge_strength_title">Міцність краю</string>
+    <string name="blur_edge_angle_title">Кут освітлення</string>
+    <string name="blur_edge_angle_summary">Тільки для спрямованого стилю</string>
+    <string name="blur_tint_title">Розмиття відтінку</string>
+    <string name="blur_tint_summary">Нанесіть кольоровий шар на скло та розмиті поверхні</string>
+    <string name="blur_tint_color_title">Колір відтінку</string>
+    <string name="blur_tint_color_accent">Відтінок</string>
+    <string name="blur_tint_color_secondary">Додатковий акцент</string>
+    <string name="blur_tint_strength_title">Інтенсивність відтінку</string>
     <string name="liquid_glass_tab_bars_category">В додатках</string>
     <string name="liquid_glass_tab_bars_title">Скляні панелі вкладок</string>
     <string name="liquid_glass_tab_bars_summary">Розмістіть нижні панелі програм у вигляді скляної капсули в стилі iOS</string>
@@ -1402,6 +1451,8 @@
     <string name="volume_panel_style_oneui">One UI</string>
     <string name="volume_panel_style_myui">MyUI</string>
     <string name="volume_panel_style_coloros">ColorOS</string>
+    <string name="volume_panel_style_nothingos">NothingOS</string>
+    <string name="volume_panel_style_motorola">Motorola</string>
     <!-- Fonts -->
     <string name="font_styles_title">Стиль шрифту</string>
     <string name="font_styles_summary">Зміна стилю системного шрифту</string>
@@ -1496,6 +1547,8 @@
         <item quantity="many"></item>
         <item quantity="other">У даних програми замінено шрифти emoji %1$d застосунки, які використовують завантажувані emoji тепер повертаються до системних emoji.</item>
     </plurals>
+    <string name="theme_customization_icon_pack_title">Набір іконок</string>
+    <string name="theme_customization_icon_pack_summary">Встановити власний стиль пакету значків</string>
     <!-- About -->
     <string name="about_info">Evolution X — це кастомізована прошивка для Android, метою якої є відтворення роботи з Google Pixel з додатковими можливостями налаштування. Заснована на проекті LineageOS.</string>
     <string name="about_website_title">Сайт</string>
@@ -1514,6 +1567,10 @@
     <string name="about_current_maintainers_search_hint">Пошук супроводжувальних або пристроїв…</string>
     <string name="about_current_maintainers_no_results">Жоден супроводжувальний не відповідає вашому пошуку</string>
     <string name="maintainer_link_forum">Форум</string>
+    <string name="about_donors_title">Благодійники</string>
+    <string name="about_donors_summary">Люди, які допомагають зберегти Evolution X</string>
+    <string name="about_donors_sheet_subtitle">Дякуємо за підтримку Evolution X</string>
+    <string name="about_donors_empty">Не вдалося завантажити благодійників</string>
     <!-- Changelog -->
     <string name="changelog_title">Список змін</string>
     <string name="changelog_summary">Переглянути зміни в джерелі прошивки</string>
@@ -1619,6 +1676,8 @@
     <string name="charging_animation_style_title">Тип ефекту</string>
     <string name="charging_plug_animation_category_title">Анімація підключення зарядного пристрою</string>
     <string name="charging_plug_animation_title">Анімація підключення зарядного пристрою</string>
+    <string name="charging_plug_theme_title">Тема анімації для плагіна</string>
+    <string name="charging_plug_theme_summary">Виберіть анімацію, що показується, коли пристрій підключений. Застосування одного встановлює анімацію плагіна вище за замовчуванням.</string>
     <string name="charging_preview_mode_lock">Екран блокування</string>
     <string name="charging_preview_mode_plug">Плагін</string>
     <string name="charging_plug_default_hint">Стандартна анімація підключення відтворюється на екрані блокування і тут не відображається.</string>
