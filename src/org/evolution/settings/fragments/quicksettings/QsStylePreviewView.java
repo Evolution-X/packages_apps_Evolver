@@ -61,6 +61,7 @@ public class QsStylePreviewView extends View {
     public static final int LOOK_BLUEPRINT = 11;
     public static final int LOOK_DUO = 12;
     public static final int LOOK_SOFT = 13;
+    public static final int LOOK_ORIGIN = 14;
 
     // Values of Settings.System.QS_NOTHING_COLOR_STYLE.
     public static final int NOTHING_COLORS_CLASSIC = 0;
@@ -89,6 +90,8 @@ public class QsStylePreviewView extends View {
     private static final int ON_SURFACE = 0xFFEDEEF0;
     private static final int MUTED = 0xFFB4B8BE;
     private static final int SOFT_SURFACE = 0xFF1C1716;
+    private static final int ORIGIN_ON = 0xF2FFFFFF;
+    private static final int ORIGIN_VEIL = 0x40EBEBEB;
     // Lobes an on tile grows in Shapes, and how deep, as SystemUI picks them.
     private static final int[] LOBES = {8, 4, 6, 12, 5};
     private static final float[] DEPTHS = {.07f, .13f, .09f, .045f, .1f};
@@ -832,6 +835,9 @@ public class QsStylePreviewView extends View {
                 canvas.drawCircle(d(knob), d(15), d(4), mPaint);
                 return 30;
             }
+            case LOOK_ORIGIN:
+                pill(canvas, 0, 0, WIDTH, 48, 18, ORIGIN_VEIL, ORIGIN_ON);
+                return 48;
             default:
                 pill(canvas, 0, 0, WIDTH, 44, 22, SURFACE, mPrimary);
                 return 44;
@@ -840,7 +846,7 @@ public class QsStylePreviewView extends View {
 
     private void drawRemixTiles(Canvas canvas, float top, float bottom) {
         final boolean uniform = mRemixLook == LOOK_CLASSIC || mRemixLook == LOOK_CARDS
-                || mRemixLook == LOOK_SHAPES;
+                || mRemixLook == LOOK_SHAPES || mRemixLook == LOOK_ORIGIN;
         final int cols = (mRemixLook == LOOK_CLASSIC || mRemixLook == LOOK_SHAPES) ? 5
                 : mRemixLook == LOOK_CARDS ? 3 : 4;
         final float gap;
@@ -848,6 +854,7 @@ public class QsStylePreviewView extends View {
             case LOOK_CLASSIC: gap = 4; break;
             case LOOK_SHAPES: gap = 6; break;
             case LOOK_SOFT: gap = 14; break;
+            case LOOK_ORIGIN: gap = 20; break;
             case LOOK_CARDS:
             case LOOK_GLASS:
             case LOOK_NEON:
@@ -887,6 +894,7 @@ public class QsStylePreviewView extends View {
             case LOOK_SHAPES: return 88;
             case LOOK_BLUEPRINT: return 56;
             case LOOK_DUO: return 60;
+            case LOOK_ORIGIN: return 74;
             default: return 72;
         }
     }
@@ -913,6 +921,12 @@ public class QsStylePreviewView extends View {
                     return;
                 }
                 break;
+            case LOOK_ORIGIN:
+                mPaint.setColor(on ? ORIGIN_ON : ORIGIN_VEIL);
+                canvas.drawCircle(d(x + w / 2), d(y + 28), d(28), mPaint);
+                icon(canvas, i, x + w / 2, y + 28, 24, on ? mAccent600 : ON_SURFACE);
+                label(canvas, mLabels[i], x + w / 2, y + 71, w, 11.5f, true, ON_SURFACE, true);
+                return;
             case LOOK_CARDS: {
                 fill(canvas, on ? mPrimary : SURFACE, 26);
                 mPaint.setColor(on ? alpha(mOnPrimary, .14f) : SURFACE);
