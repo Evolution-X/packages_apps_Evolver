@@ -41,11 +41,10 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
     private static final String KEY_QS_PANEL_STYLE = "qs_panel_style";
     private static final String KEY_QS_PANEL_STYLE_THUMBS = "qs_panel_style_thumbs";
     private static final String KEY_QS_REMIX_STYLE = "qs_remix_style";
-    private static final String KEY_QS_TILE_ICON_SHAPE = "qs_tile_icon_shape";
-    private static final String KEY_QS_TILE_LABEL_HIDE = "qs_tile_label_hide";
     private static final String KEY_QS_TILE_SHAPE = "qs_tile_shape";
 
-    private static final int PANEL_STYLE_CLASSIC = 1;
+    private static final int PANEL_STYLE_AOSP = 0;
+    private static final int PANEL_STYLE_CLASSIC = 1; // Dropped
     private static final int PANEL_STYLE_COLOROS = 2;
     private static final int PANEL_STYLE_NOTHINGOS = 3;
     private static final int PANEL_STYLE_REMIX = 4;
@@ -60,8 +59,6 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
     private Preference mQsNothingColorStyle;
     private Preference mQsRemixStyle;
     private final ArrayList<QsRemixLookPreference> mRemixLooks = new ArrayList<>();
-    private Preference mQsTileIconShape;
-    private Preference mQsTileLabelHide;
     private Preference mQsTileShape;
 
     @Override
@@ -74,16 +71,14 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         mQsPanelStyle = findPreference(KEY_QS_PANEL_STYLE);
         mQsPanelStyle.setOnPreferenceChangeListener(this);
         mQsTileShape = findPreference(KEY_QS_TILE_SHAPE);
-        mQsTileIconShape = findPreference(KEY_QS_TILE_ICON_SHAPE);
-        mQsTileLabelHide = findPreference(KEY_QS_TILE_LABEL_HIDE);
         mQsColorOSMediaArtFill = findPreference(KEY_QS_COLOROS_MEDIA_ART_FILL);
         mQsNothingColorStyle = findPreference(KEY_QS_NOTHING_COLOR_STYLE);
         mQsNothingColorStyle.setOnPreferenceChangeListener(this);
         mQsRemixStyle = findPreference(KEY_QS_REMIX_STYLE);
         addRemixLooks(resolver);
 
-        final int panelStyle = Settings.System.getIntForUser(resolver,
-                Settings.System.QS_PANEL_STYLE, 0, UserHandle.USER_CURRENT);
+        final int panelStyle = getPanelStyle(resolver);
+        mQsPanelStyle.setValue(String.valueOf(panelStyle));
         updatePanelStylePrefs(panelStyle);
         bindStyleThumbs(resolver, panelStyle);
     }
@@ -102,8 +97,14 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
                 UserHandle.USER_CURRENT));
         mQsStylePreview.setRemixLook(Settings.System.getIntForUser(resolver,
                 KEY_QS_REMIX_STYLE, QsStylePreviewView.LOOK_STOCK, UserHandle.USER_CURRENT));
-        mQsStylePreview.setStyle(Settings.System.getIntForUser(resolver,
-                Settings.System.QS_PANEL_STYLE, 0, UserHandle.USER_CURRENT));
+        mQsStylePreview.setStyle(getPanelStyle(resolver));
+    }
+
+    /** The style in use, which is the AOSP one for those who had Classic. */
+    private static int getPanelStyle(ContentResolver resolver) {
+        final int style = Settings.System.getIntForUser(resolver, Settings.System.QS_PANEL_STYLE,
+                PANEL_STYLE_AOSP, UserHandle.USER_CURRENT);
+        return style == PANEL_STYLE_CLASSIC ? PANEL_STYLE_AOSP : style;
     }
 
     // One row per look, each drawn with its own preview, so a look can be told apart without
@@ -154,18 +155,21 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
         final int remixLook = Settings.System.getIntForUser(resolver,
                 KEY_QS_REMIX_STYLE, QsStylePreviewView.LOOK_STOCK, UserHandle.USER_CURRENT);
         final int[] thumbIds = {
-            R.id.qs_style_thumb_card, R.id.qs_style_thumb_classic,
+            R.id.qs_style_thumb_card, 0 /* Classic, which is gone */,
             R.id.qs_style_thumb_coloros, R.id.qs_style_thumb_nothingos,
             R.id.qs_style_thumb_remix, R.id.qs_style_thumb_myui, R.id.qs_style_thumb_harmony,
             R.id.qs_style_thumb_oneui,
         };
         final int[] titleIds = {
-            R.id.qs_style_thumb_card_title, R.id.qs_style_thumb_classic_title,
+            R.id.qs_style_thumb_card_title, 0,
             R.id.qs_style_thumb_coloros_title, R.id.qs_style_thumb_nothingos_title,
             R.id.qs_style_thumb_remix_title, R.id.qs_style_thumb_myui_title,
             R.id.qs_style_thumb_harmony_title, R.id.qs_style_thumb_oneui_title,
         };
         for (int i = 0; i < mQsStyleThumbs.length; i++) {
+            if (thumbIds[i] == 0) {
+                continue;
+            }
             final int style = i;
             final QsStylePreviewView thumb = thumbsPref.findViewById(thumbIds[i]);
             final TextView title = thumbsPref.findViewById(titleIds[i]);
@@ -226,25 +230,13 @@ public class QsPanelStyleSettings extends SettingsPreferenceFragment implements
     }
 
     private void updatePanelStylePrefs(int panelStyle) {
-        final boolean isClassic = panelStyle == PANEL_STYLE_CLASSIC;
         final boolean isColorOS = panelStyle == PANEL_STYLE_COLOROS;
         final boolean isNothingOS = panelStyle == PANEL_STYLE_NOTHINGOS;
         final boolean isRemix = panelStyle == PANEL_STYLE_REMIX;
-        final boolean isMyUi = panelStyle == PANEL_STYLE_MYUI
-                || panelStyle == PANEL_STYLE_HARMONY || panelStyle == PANEL_STYLE_ONEUI;
 
-        // ColorOS pins the tile shapes, but still lets the labels be hidden. MyUI, Harmony and One UI
-        // pin their own tiles and labels.
-        // NothingOS pins both the shapes and the labels.
+        // The other styles have tile shapes of their own.
         if (mQsTileShape != null) {
-            mQsTileShape.setVisible(!isClassic && !isColorOS && !isNothingOS && !isRemix
-                    && !isMyUi);
-        }
-        if (mQsTileIconShape != null) {
-            mQsTileIconShape.setVisible(isClassic);
-        }
-        if (mQsTileLabelHide != null) {
-            mQsTileLabelHide.setVisible(isClassic || isColorOS);
+            mQsTileShape.setVisible(panelStyle == PANEL_STYLE_AOSP);
         }
         if (mQsColorOSMediaArtFill != null) {
             mQsColorOSMediaArtFill.setVisible(isColorOS);

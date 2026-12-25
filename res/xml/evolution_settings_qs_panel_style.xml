@@ -33,16 +33,6 @@
         android:entryValues="@array/quick_settings_tile_shape_values"
         android:defaultValue="0" />
 
-    <org.evolution.settings.preferences.QSTileIconShapePreference
-        android:key="qs_tile_icon_shape"
-        android:title="@string/quick_settings_tile_shape_title" />
-
-    <org.evolution.settings.preferences.SystemSettingSwitchPreference
-        android:key="qs_tile_label_hide"
-        android:title="@string/quick_settings_tile_label_hide_title"
-        android:summary="@string/quick_settings_tile_label_hide_summary"
-        android:defaultValue="false" />
-
     <org.evolution.settings.preferences.SystemSettingSwitchPreference
         android:key="qs_coloros_media_art_fill"
         android:title="@string/qs_coloros_media_art_fill_title"

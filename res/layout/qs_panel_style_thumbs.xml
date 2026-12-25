@@ -35,19 +35,6 @@
             style="@style/QsStylePreviewThumbItem">
 
             <org.evolution.settings.fragments.quicksettings.QsStylePreviewView
-                android:id="@+id/qs_style_thumb_classic"
-                style="@style/QsStylePreviewThumb" />
-
-            <TextView
-                android:id="@+id/qs_style_thumb_classic_title"
-                style="@style/QsStylePreviewThumbTitle"
-                android:text="@string/qs_panel_style_classic" />
-        </LinearLayout>
-
-        <LinearLayout
-            style="@style/QsStylePreviewThumbItem">
-
-            <org.evolution.settings.fragments.quicksettings.QsStylePreviewView
                 android:id="@+id/qs_style_thumb_coloros"
                 style="@style/QsStylePreviewThumb" />
 

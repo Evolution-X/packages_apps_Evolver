@@ -39,7 +39,6 @@ import com.android.settings.R;
  */
 public class QsStylePreviewView extends View {
     public static final int CARD = 0;
-    public static final int CLASSIC = 1;
     public static final int COLOROS = 2;
     public static final int NOTHING = 3;
     public static final int REMIX = 4;
@@ -47,7 +46,7 @@ public class QsStylePreviewView extends View {
     public static final int HARMONY = 6;
     public static final int ONEUI = 7;
 
-    // The Remix looks, the values of Settings.System.QS_REMIX_STYLE and QsStyle in SystemUI.
+    // The Remix looks, the values of "qs_remix_style" and QsStyle in SystemUI.
     // 7 belonged to RR's Catalyxx glass, which Liquid Glass replaces.
     public static final int LOOK_STOCK = 0;
     public static final int LOOK_REMIX = 1;
@@ -185,7 +184,7 @@ public class QsStylePreviewView extends View {
         }
     }
 
-    /** The Remix look, as the values of Settings.System.QS_REMIX_STYLE. */
+    /** The Remix look, as the values of "qs_remix_style". */
     public void setRemixLook(int look) {
         if (mRemixLook != look) {
             mRemixLook = look;
@@ -314,9 +313,6 @@ public class QsStylePreviewView extends View {
             case REMIX:
                 drawRemixTiles(canvas, top, bottom);
                 break;
-            case CLASSIC:
-                drawClassic(canvas, top, bottom);
-                break;
             case COLOROS:
                 drawColorOS(canvas, top, bottom);
                 break;
@@ -368,32 +364,6 @@ public class QsStylePreviewView extends View {
                         ink, on ? alpha(mOnPrimary, .8f) : MUTED);
             }
             col += span;
-        }
-    }
-
-    // Classic: every tile is a round icon with its label below.
-    private void drawClassic(Canvas canvas, float top, float bottom) {
-        final float gap = 8;
-        final float height = 88;
-        final float colWidth = (WIDTH - gap * 3) / 4;
-        float y = top;
-        int col = 0;
-        for (int i = 0; i < ICONS.length; i++) {
-            if (col == 4) {
-                col = 0;
-                y += height + gap;
-            }
-            if (y >= bottom) {
-                return;
-            }
-            final float cx = col * (colWidth + gap) + colWidth / 2;
-            final boolean on = ON[i];
-            mPaint.setColor(on ? mPrimary : SURFACE);
-            canvas.drawCircle(d(cx), d(y + 30), d(30), mPaint);
-            icon(canvas, i, cx, y + 30, 24, on ? mOnPrimary : ON_SURFACE);
-            label(canvas, mLabels[i], cx, y + 78, colWidth + gap, 11.5f, false, ON_SURFACE,
-                    true);
-            col++;
         }
     }
 
