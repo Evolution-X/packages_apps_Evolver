@@ -384,6 +384,10 @@
     <string name="status_bar_icons_category">アイコン</string>
     <string name="status_bar_tuner_title">ステータスバーをカスタマイズ</string>
     <string name="status_bar_tuner_summary">ステータスバーに表示するアイコンを選択します</string>
+    <string name="theme_customization_signal_icon_title">電波アイコンのスタイル</string>
+    <string name="theme_customization_signal_icon_summary">カスタム電波アイコンのスタイルを設定する</string>
+    <string name="theme_customization_wifi_icon_title">Wi-Fi アイコンスタイル</string>
+    <string name="theme_customization_wifi_icon_summary">カスタム Wi-Fi アイコンのスタイルを設定する</string>
     <string name="status_bar_hd_calling_indicator_title">HD 通話インジケーター</string>
     <string name="status_bar_hd_calling_indicator_hidden">非表示</string>
     <string name="status_bar_hd_calling_indicator_signal">電波アイコン内</string>
@@ -415,6 +419,8 @@
     <string name="status_bar_battery_style_filled_circle">円 (塗りつぶし)</string>
     <string name="status_bar_battery_style_text">文字</string>
     <string name="status_bar_battery_style_hidden">非表示</string>
+    <string name="status_bar_battery_theme_title">バッテリーアイコンのテーマ</string>
+    <string name="status_bar_battery_theme_summary">バッテリーアイコンをテーマに合わせたデザインに置き換えます</string>
     <string name="status_bar_battery_percent_title">バッテリー残量の表示</string>
     <string name="status_bar_battery_percent_hidden">非表示</string>
     <string name="status_bar_battery_percent_text_inside">アイコンの中</string>
@@ -1140,9 +1146,12 @@
     <string name="pif_spoof_signature_summary">試験的機能です。DroidGuard による test-keys 署名 ROM のブロックを回避します</string>
     <string name="pif_reset_advanced_title">高度な偽装をリセット</string>
     <string name="pif_reset_advanced_message">すべての高度な偽装オプションをデフォルトにリセットしますか？現在のフィンガープリントは保持されます。</string>
-    <string name="pif_vending_finger_disabled">無効 (デフォルト)</string>
+    <string name="pif_vending_finger_disabled">無効</string>
     <string name="pif_vending_finger_same">DroidGuard と同じフィンガープリントを使用</string>
     <string name="pif_fingerprint_spoofing">偽装</string>
+    <string name="pif_mismatch_title">フィンガープリントと一致しません</string>
+    <string name="pif_mismatch_summary">%1$s。タップしてフィンガープリントの値を使用します。</string>
+    <string name="pif_mismatch_fix">修正</string>
     <string name="pif_active_model">アクティブ: %1$s</string>
     <string name="pif_canary_fingerprint">Canary フィンガープリント</string>
     <string name="pif_beta_fingerprint">Beta フィンガープリント</string>
@@ -1371,6 +1380,46 @@
     <string name="liquid_glass_shade_category">シェード</string>
     <string name="liquid_glass_dual_tone_title">デュアルトーンシェード</string>
     <string name="liquid_glass_dual_tone_summary">通知の背景にうっすらと色をつけ、クイック設定と区別しやすくします</string>
+    <string name="liquid_glass_look_category">外観</string>
+    <string name="liquid_glass_tint_title">色合い</string>
+    <string name="liquid_glass_tint_summary">0 未満にするとガラスが暗くなり、0 を超えると明るくなります</string>
+    <string name="liquid_glass_highlight_title">ハイライト</string>
+    <string name="liquid_glass_highlight_summary">ガラスの縁に反射する光の強さを調整します</string>
+    <string name="liquid_glass_qs_blur_title">タイルのぼかし</string>
+    <string name="liquid_glass_qs_blur_summary">タイル、スライダー、ダイアログの背景をぼかします</string>
+    <string name="liquid_glass_qs_frost_title">タイルのすりガラス効果</string>
+    <string name="liquid_glass_qs_frost_summary">タイルやスライダーのガラスの白さを調整します</string>
+    <string name="liquid_glass_qs_dim_title">背景の減光</string>
+    <string name="liquid_glass_qs_dim_summary">ガラスの背後にあるシェードの暗さを調整します。次回開いたときに反映されます</string>
+    <string name="liquid_glass_notif_category">通知</string>
+    <string name="liquid_glass_notif_blur_title">ポップアップのぼかし</string>
+    <string name="liquid_glass_notif_blur_summary">アプリの上に表示されるポップアップ通知の背景をぼかします</string>
+    <string name="liquid_glass_notif_tint_title">カードの色合い</string>
+    <string name="liquid_glass_notif_tint_summary">0 未満にするとカードが暗くなり、0 を超えると明るくなります</string>
+    <string name="liquid_glass_notif_header_size_title">アプリ名のサイズ</string>
+    <string name="liquid_glass_notif_header_size_summary">通知の上部に表示されるアプリ名のサイズを調整します</string>
+    <string name="liquid_glass_notif_header_weight_title">アプリ名の太さ</string>
+    <string name="liquid_glass_notif_header_weight_summary">アプリ名の太さを調整します</string>
+    <string name="liquid_glass_notif_title_weight_title">タイトルの太さ</string>
+    <string name="liquid_glass_notif_title_weight_summary">通知のタイトルの太さを調整します</string>
+    <string name="liquid_glass_lock_category">ロック画面</string>
+    <string name="liquid_glass_lock_blur_title">ロック画面のぼかし</string>
+    <string name="liquid_glass_lock_blur_summary">通知、ロックアイコン、ショートカットの背景をぼかします</string>
+    <string name="blur_edge_category">縁のハイライトとぼかしの色合い</string>
+    <string name="blur_edge_title">縁のハイライト</string>
+    <string name="blur_edge_summary">ガラス本来の縁に代えて、ガラスやぼかし面の周囲に光る縁を表示します</string>
+    <string name="blur_edge_style_title">縁のスタイル</string>
+    <string name="blur_edge_style_frosted">すりガラス</string>
+    <string name="blur_edge_style_directional">指向性</string>
+    <string name="blur_edge_strength_title">縁の強さ</string>
+    <string name="blur_edge_angle_title">光の角度</string>
+    <string name="blur_edge_angle_summary">指向性スタイルでのみ有効です</string>
+    <string name="blur_tint_title">ぼかし</string>
+    <string name="blur_tint_summary">ガラスやぼかし面にうっすらと色を重ねます</string>
+    <string name="blur_tint_color_title">色</string>
+    <string name="blur_tint_color_accent">アクセント</string>
+    <string name="blur_tint_color_secondary">セカンダリアクセント</string>
+    <string name="blur_tint_strength_title">色の強さ</string>
     <string name="liquid_glass_tab_bars_category">アプリ内</string>
     <string name="liquid_glass_tab_bars_title">ガラスのタブバー</string>
     <string name="liquid_glass_tab_bars_summary">アプリのボトムバーを、iOS 風のガラスのカプセルとして浮かせて表示します</string>
@@ -1402,6 +1451,8 @@
     <string name="volume_panel_style_oneui">OneUI</string>
     <string name="volume_panel_style_myui">MyUI</string>
     <string name="volume_panel_style_coloros">ColorOS</string>
+    <string name="volume_panel_style_nothingos">NothingOS</string>
+    <string name="volume_panel_style_motorola">Motorola</string>
     <!-- Fonts -->
     <string name="font_styles_title">フォントスタイル</string>
     <string name="font_styles_summary">システムフォントのスタイルを変更します</string>
@@ -1492,6 +1543,8 @@
     <plurals name="emoji_apps_done">
         <item quantity="other">アプリデータ内の %1$d 個の絵文字フォントを置き換えました。ダウンロード可能な絵文字を使用するアプリでは、システムの絵文字が使用されるようになります。</item>
     </plurals>
+    <string name="theme_customization_icon_pack_title">システムアイコンパック</string>
+    <string name="theme_customization_icon_pack_summary">カスタムアイコンパックのスタイルを設定します</string>
     <!-- About -->
     <string name="about_info">Evolution X は、Google Pixel の体験を再現しつつカスタマイズ機能を追加することを目指したカスタム ROM です。LineageOS プロジェクトに基づいています。</string>
     <string name="about_website_title">ウェブサイト</string>
@@ -1510,6 +1563,10 @@
     <string name="about_current_maintainers_search_hint">メンテナーまたはデバイスを検索…</string>
     <string name="about_current_maintainers_no_results">検索に一致するメンテナーはいません</string>
     <string name="maintainer_link_forum">フォーラム</string>
+    <string name="about_donors_title">寄付者</string>
+    <string name="about_donors_summary">Evolution X の継続を支えてくださる方々</string>
+    <string name="about_donors_sheet_subtitle">Evolution X をご支援いただきありがとうございます</string>
+    <string name="about_donors_empty">寄付者一覧を読み込めませんでした</string>
     <!-- Changelog -->
     <string name="changelog_title">更新履歴</string>
     <string name="changelog_summary">ROM の変更点を表示します</string>
@@ -1615,6 +1672,8 @@
     <string name="charging_animation_style_title">効果の種類</string>
     <string name="charging_plug_animation_category_title">プラグインアニメーション</string>
     <string name="charging_plug_animation_title">プラグインアニメーション</string>
+    <string name="charging_plug_theme_title">プラグインアニメーションのテーマ</string>
+    <string name="charging_plug_theme_summary">充電器に接続したときに表示するアニメーションを選択します。適用すると、上のプラグインアニメーションはデフォルトに戻ります。</string>
     <string name="charging_preview_mode_lock">ロック画面</string>
     <string name="charging_preview_mode_plug">プラグイン</string>
     <string name="charging_plug_default_hint">デフォルトのプラグインアニメーションはロック画面で再生されるため、ここではプレビューされません</string>
