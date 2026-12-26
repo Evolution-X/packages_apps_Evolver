@@ -168,6 +168,12 @@
             android:summary="@string/usb_default_config_summary"
             android:fragment="com.android.settings.connecteddevice.usb.UsbDefaultFragment" />
 
+        <org.evolution.settings.preferences.SecureSettingSwitchPreference
+            android:key="usb_mode_picker_enabled"
+            android:title="@string/usb_mode_picker_enabled_title"
+            android:summary="@string/usb_mode_picker_enabled_summary"
+            android:defaultValue="true" />
+
         <org.evolution.settings.preferences.GlobalSettingSwitchPreference
             android:key="no_storage_restrict"
             android:title="@string/no_storage_restrict_title"
