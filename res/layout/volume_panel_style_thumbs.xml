@@ -117,7 +117,17 @@
                 android:text="@string/volume_panel_style_motorola" />
         </LinearLayout>
 
-        <Space
-            style="@style/QsStylePreviewThumbItem" />
+        <LinearLayout
+            style="@style/QsStylePreviewThumbItem">
+
+            <org.evolution.settings.fragments.themes.VolumePanelPreviewView
+                android:id="@+id/volume_panel_thumb_plasma"
+                style="@style/QsStylePreviewThumb" />
+
+            <TextView
+                android:id="@+id/volume_panel_thumb_plasma_title"
+                style="@style/QsStylePreviewThumbTitle"
+                android:text="@string/volume_panel_style_plasma" />
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>

@@ -11,6 +11,7 @@ import android.graphics.Color;
 import android.graphics.LinearGradient;
 import android.graphics.Outline;
 import android.graphics.Paint;
+import android.graphics.Path;
 import android.graphics.RadialGradient;
 import android.graphics.RectF;
 import android.graphics.Shader;
@@ -34,6 +35,7 @@ public class VolumePanelPreviewView extends View {
     public static final int COLOR_OS = 4;
     public static final int NOTHING_OS = 5;
     public static final int MOTOROLA = 6;
+    public static final int PLASMA = 7;
 
     private static final float AREA_WIDTH = 200f;
     private static final float AREA_HEIGHT = 240f;
@@ -41,6 +43,7 @@ public class VolumePanelPreviewView extends View {
     private static final float[] LEVELS = {.7f, .45f, .85f, .3f};
 
     private final Paint mPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Path mPath = new Path();
     private final RectF mRect = new RectF();
     private final int mPrimary;
     private final int mOnPrimary;
@@ -98,32 +101,36 @@ public class VolumePanelPreviewView extends View {
 
         final float pad = (mMini ? 8 : 16) * mDensity;
         mScale = Math.min((w - pad * 2) / AREA_WIDTH, (h - pad * 2) / AREA_HEIGHT);
-        canvas.save();
-        canvas.translate((w - AREA_WIDTH * mScale) / 2f, (h - AREA_HEIGHT * mScale) / 2f);
-        switch (mStyle) {
-            case EXPANDABLE:
-                drawExpandable(canvas);
-                break;
-            case ONE_UI:
-                drawOneUi(canvas);
-                break;
-            case MYUI:
-                drawMyUi(canvas);
-                break;
-            case COLOR_OS:
-                drawColorOs(canvas);
-                break;
-            case NOTHING_OS:
-                drawNothingOs(canvas);
-                break;
-            case MOTOROLA:
-                drawMotorola(canvas);
-                break;
-            default:
-                drawStock(canvas);
-                break;
+        if (mStyle == PLASMA) {
+            drawPlasma(canvas, w, h);
+        } else {
+            canvas.save();
+            canvas.translate((w - AREA_WIDTH * mScale) / 2f, (h - AREA_HEIGHT * mScale) / 2f);
+            switch (mStyle) {
+                case EXPANDABLE:
+                    drawExpandable(canvas);
+                    break;
+                case ONE_UI:
+                    drawOneUi(canvas);
+                    break;
+                case MYUI:
+                    drawMyUi(canvas);
+                    break;
+                case COLOR_OS:
+                    drawColorOs(canvas);
+                    break;
+                case NOTHING_OS:
+                    drawNothingOs(canvas);
+                    break;
+                case MOTOROLA:
+                    drawMotorola(canvas);
+                    break;
+                default:
+                    drawStock(canvas);
+                    break;
+            }
+            canvas.restore();
         }
-        canvas.restore();
 
         if (isSelected()) {
             mPaint.setShader(null);
@@ -292,6 +299,89 @@ public class VolumePanelPreviewView extends View {
         }
         circle(canvas, cx, 212, 20, 0xCC24272C);
         round(canvas, cx - 7, 207, 14, 10, 3, 0xFFEDEEF0);
+    }
+
+    // Plasma: thick black liquid flowing inward from the right edge with a glass tube inside.
+    private void drawPlasma(Canvas canvas, int w, int h) {
+        final float tubeWidth = 42f * mScale;
+        final float tubeHeight = 176f * mScale;
+        final float gap = 9f * mScale;
+        final float pad = 18f * mScale;
+        final float depth = gap * 2f + tubeWidth;
+        final float flare = Math.min(38f * mScale, (h - tubeHeight - pad * 2f) * 0.5f);
+        final float midY = h * 0.5f;
+        final float from = midY - tubeHeight * 0.5f - pad;
+        final float to = midY + tubeHeight * 0.5f + pad;
+        final float round = 0.6f;
+        final float across = Math.min(32f * mScale, 0.62f * depth);
+        final float along = Math.min(32f * mScale, (to - from) * 0.5f);
+        final float open = Math.min(flare, depth - across);
+        final float slope = 0.5f;
+        final float fall = slope * (depth - across - open);
+        final float beyond = 4f * mScale;
+
+        // Build contour flowing out from the left edge, then mirror onto the actual right edge.
+        mPath.rewind();
+        mPath.moveTo(-beyond, from - flare);
+        mPath.lineTo(0f, from - flare);
+        mPath.cubicTo(0f, from - flare + round * flare,
+                open - round * open, from - slope * round * open, open, from);
+        mPath.lineTo(depth - across, from + fall);
+        mPath.cubicTo(depth - across + round * across, from + fall + slope * round * across,
+                depth, from + along - round * along, depth, from + along);
+        mPath.lineTo(depth, to - along);
+        mPath.cubicTo(depth, to - along + round * along,
+                depth - across + round * across, to - fall - slope * round * across,
+                depth - across, to - fall);
+        mPath.lineTo(open, to);
+        mPath.cubicTo(open - round * open, to + slope * round * open,
+                0f, to + flare - round * flare, 0f, to + flare);
+        mPath.lineTo(-beyond, to + flare);
+        mPath.close();
+
+        canvas.save();
+        canvas.translate(w, 0f);
+        canvas.scale(-1f, 1f);
+        mPaint.setShader(null);
+        mPaint.setStyle(Paint.Style.FILL);
+        mPaint.setColor(Color.BLACK);
+        canvas.drawPath(mPath, mPaint);
+
+        // Subtle lit edge clipped to the inside of the liquid contour.
+        canvas.save();
+        canvas.clipPath(mPath);
+        mPaint.setStyle(Paint.Style.STROKE);
+        mPaint.setStrokeWidth(Math.max(1f, 1.5f * mScale));
+        mPaint.setShader(new LinearGradient(0f, from, 0f, to,
+                new int[]{0x73FFFFFF, 0x1AFFFFFF, 0x33FFFFFF},
+                new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP));
+        canvas.drawPath(mPath, mPaint);
+        mPaint.setShader(null);
+        mPaint.setStyle(Paint.Style.FILL);
+        canvas.restore();
+        canvas.restore();
+
+        // Glass tube with dark empty track, white liquid fill, and high-contrast dot markers.
+        final float tubeLeft = w - gap - tubeWidth;
+        final float tubeTop = midY - tubeHeight * 0.5f;
+        final float r = tubeWidth * 0.5f;
+        mPaint.setColor(0xFF2E2E2E);
+        mRect.set(tubeLeft, tubeTop, tubeLeft + tubeWidth, tubeTop + tubeHeight);
+        canvas.drawRoundRect(mRect, r, r, mPaint);
+
+        final float level = LEVELS[0];
+        canvas.save();
+        canvas.clipRect(tubeLeft, tubeTop + tubeHeight * (1f - level),
+                tubeLeft + tubeWidth, tubeTop + tubeHeight);
+        mPaint.setColor(Color.WHITE);
+        canvas.drawRoundRect(mRect, r, r, mPaint);
+        canvas.restore();
+
+        final float cx = tubeLeft + tubeWidth * 0.5f;
+        mPaint.setColor(Color.WHITE);
+        canvas.drawCircle(cx, tubeTop + 20f * mScale, 4f * mScale, mPaint);
+        mPaint.setColor(Color.BLACK);
+        canvas.drawCircle(cx, tubeTop + tubeHeight - 20f * mScale, 5f * mScale, mPaint);
     }
 
     /** A pill with its fill rising from the bottom to the given fraction. */
