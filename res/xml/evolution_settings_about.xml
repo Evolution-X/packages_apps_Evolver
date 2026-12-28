@@ -64,15 +64,6 @@
         android:key="founders"
         android:title="@string/about_founders_title">
 
-        <!-- Founder 1 -->
-        <Preference
-            android:title="@string/about_founder_1_title"
-            android:summary="@string/about_founder_1_summary">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://linktr.ee/joeyhuab" />
-        </Preference>
-
         <!-- Founder 2 -->
         <Preference
             android:title="@string/about_founder_2_title"
