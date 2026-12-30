@@ -1,0 +1,2021 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Evolver -->
+    <string name="evolver_dashboard_title">Evolver</string>
+    <string name="evolver_dashboard_summary">Yuragida Pixel. Dizayni sizniki</string>
+
+    <!-- Kategoriyalar -->
+    <string name="themes_title">Mavzular</string>
+    <string name="themes_summary">Monet dvigateli, shriftlar, ikonkalar, animatsiyalar</string>
+    <string name="lock_screen_title">Qulflangan ekran</string>
+    <string name="lock_screen_summary">Interfeys, Now Playing, barmoq izi</string>
+    <string name="status_bar_title">Holat paneli (Status bar)</string>
+    <string name="status_bar_summary">Imo-ishoralar, ikonkalar, logo, chekka bo\'shliqlari</string>
+    <string name="quick_settings_title">Tezkor sozlamalar</string>
+    <string name="quick_settings_summary">Interfeys, yorqinlik slayderi, joylashuv</string>
+    <string name="notifications_summary">Heads-up bildirishnomalari, shaffoflik, tovushlar</string>
+    <string name="power_menu_title">Quvvat menyusi</string>
+    <string name="power_menu_summary">Amallar, qulflangan ekran</string>
+    <string name="miscellaneous_title">Turli narsalar</string>
+    <string name="miscellaneous_summary">Spoofing markazi, dasturchi sozlamalari</string>
+    <string name="about_title">Evolution X</string>
+    <string name="about_summary">ROMimiz haqida</string>
+    <string name="gestures_category_title">Imo-ishoralar</string>
+
+    <!-- Qayta tashkil etilgan kategoriyalar -->
+    <string name="themes_monet_colors_category">Monet va ranglar</string>
+    <string name="themes_visual_effects_category">Vizual effektlar</string>
+    <string name="lock_screen_clock_category">Soat</string>
+    <string name="lock_screen_media_category">Media</string>
+    <string name="lock_screen_charging_effects_category">Quvvatlash effektlari</string>
+    <string name="status_bar_features_category">Xususiyatlar</string>
+
+    <!-- Mavzular -->
+    <string name="themes_monet_title">Monet sozlamalari</string>
+    <string name="themes_monet_summary">Android\'ning o\'rnatilgan mavzu dvigatelini sozlang</string>
+    <string name="themes_audio_category">Audio</string>
+    <string name="themes_lock_sound_title">Qulflash tovushi</string>
+    <string name="themes_unlock_sound_title">Qulfdan chiqarish tovushi</string>
+    <string name="themes_fonts_category">Shriftlar</string>
+    <string name="themes_lock_screen_clock_font_title">Qulflangan ekran soat shrifti</string>
+    <string name="themes_lock_screen_clock_font_summary">Qulflangan ekran soati shrift uslubini sozlang</string>
+    <string name="themes_icons_category">Ikonkalar</string>
+    <string name="themes_icon_shape_title">Ikonka shakli</string>
+    <string name="themes_navigation_bar_icons_title">Navigatsiya paneli ikonkalari</string>
+    <string name="themes_navigation_bar_icons_summary">Navigatsiya paneli ikonkalari uslubini sozlang</string>
+    <string name="themes_udfps_icon_title">UDFPS ikonkasi</string>
+    <string name="themes_udfps_icon_summary">UDFPS ikonkasi uslubini sozlang</string>
+    <string name="screen_off_animation_title">Ekran o\'chish animatsiyasi</string>
+    <string name="screen_off_animation_colorfade">ColorFade</string>
+    <string name="screen_off_animation_crt">CRT</string>
+    <string name="screen_off_animation_scale">Masshtab</string>
+    <string name="screen_off_animation_iris">Qorachiq (Iris)</string>
+    <string name="screen_off_animation_desaturate">To\'yinganlikni kamaytirish</string>
+    <string name="screen_off_animation_shutter">Shtor</string>
+    <string name="screen_off_animation_blackhole">Qora tuynuk</string>
+    <string name="screen_off_animation_burn">Yonish</string>
+    <string name="screen_off_animation_particle">Zarrachalar</string>
+    <string name="screen_off_animation_shatter">Sinish</string>
+    <string name="screen_off_animation_neon">Neon</string>
+    <string name="screen_off_animation_halftone">Yarimton</string>
+    <string name="screen_off_animation_flash">Yorug\'lik chaqnashi</string>
+    <string name="screen_off_animation_thermal">Issiqlik</string>
+    <string name="screen_off_animation_peel">Arshish</string>
+    <string name="screen_off_animation_ripple">To\'lqin</string>
+    <string name="themes_udfps_animation_title">UDFPS animatsiyasi</string>
+    <string name="themes_udfps_animation_summary">UDFPS animatsiyasi uslubini sozlang</string>
+    <string name="dialog_blur_title">Dialog va toast xiralashishi</string>
+    <string name="dialog_blur_summary">Tizim dialoglari va toastlari orqasini xiralashtiring</string>
+
+    <!-- Mavzular/Yuklash animatsiyasi -->
+    <string name="themes_boot_animation_title">Yuklash (boot) animatsiyasi</string>
+    <string name="boot_animation_applied_error">Yuklash animatsiyasini qo\'llab bo\'lmadi</string>
+    <string name="boot_animation_preview_title">Yuklash animatsiyasi ko\'rinishi</string>
+    <string name="boot_animation_no_preview">Ko\'rinish mavjud emas</string>
+    <string name="boot_animation_style_unknown">Noma\'lum</string>
+    <string name="boot_animation_custom_pick">Yuklash animatsiyasi zip faylini tanlang</string>
+    <string name="boot_animation_custom_replace">Boshqa zip faylni tanlash uchun bosing</string>
+    <string name="boot_animation_download_size">Yuklab olish · %1$s</string>
+    <string name="boot_animation_downloaded_size">Yuklab olindi · %1$s</string>
+    <string name="boot_animation_downloading">Yuklanmoqda · %1$d%%</string>
+    <string name="boot_animation_delete_download">Yuklamani o\'chirish</string>
+    <string name="boot_animation_catalog_retry">Qayta urinish</string>
+    <string name="boot_animation_catalog_error">Onlayn yuklash animatsiyalarini yuklab bo\'lmadi. Aloqangizni tekshiring.</string>
+    <string name="boot_animation_error_download">Yuklash animatsiyasini yuklab bo\'lmadi. Aloqangizni tekshirib, qayta urinib ko\'ring.</string>
+    <string name="boot_animation_error_checksum">Yuklab olingan yuklash animatsiyasi kutilgan faylga mos kelmadi. Keyinroq qayta urinib ko\'ring.</string>
+
+    <!-- Mavzular/Monet sozlamalari -->
+    <string name="monet_settings_title">Ranglarni sozlash</string>
+    <string name="color_settings_category">Rang sozlamalari</string>
+    <string name="advanced_settings_category">Kengaytirilgan sozlamalar</string>
+    <string name="use_wallpaper_colors_title">Fon rasmi ranglaridan foydalanish</string>
+    <string name="use_wallpaper_colors_desc">Fon rasmingizdan ranglarni ajratib oling</string>
+    <string name="custom_seed_color_title">Maxsus urug\' (seed) rangi</string>
+    <string name="theme_style_title">Mavzu uslubi</string>
+    <string name="fidelity_title">Rang aniqligi</string>
+    <string name="fidelity_desc">Asl urug\' rangini aniqroq saqlaydi</string>
+    <string name="contrast_level_title">Kontrast darajasi</string>
+    <string name="chroma_boost_title">Chroma kuchaytirgich</string>
+    <string name="about_color_customization_title">Ranglarni sozlash haqida</string>
+    <string name="about_color_customization_desc">Rang o\'zgarishlari Material You mavzusini qo\'llab-quvvatlaydigan barcha ilovalarga butun tizim bo\'ylab qo\'llaniladi.\nUshbu ranglarni sozlash qurilmangizdagi ilovalarning ko\'rinishiga ta\'sir qilishi mumkin.</string>
+    <string name="wallpaper_seed_color_title">Fon rasmdan tanlash</string>
+    <string name="wallpaper_seed_color_desc">Joriy fon rasmingizdan rangni ajratib oling</string>
+    <string name="monet_engine_style_tonal_spot">Tonal nuqta (Standart)</string>
+    <string name="monet_engine_style_vibrant">Yorqin</string>
+    <string name="monet_engine_style_expressive">Ijodiy</string>
+    <string name="monet_engine_style_spritz">Spritz</string>
+    <string name="monet_engine_style_rainbow">Kamalak</string>
+    <string name="monet_engine_style_fruit_salad">Meva salatasi</string>
+    <string name="monet_engine_style_content">Kontent</string>
+    <string name="monet_engine_style_monochromatic">Monoxromatik</string>
+    <string name="monet_engine_color_source_both">Ikkalasi ham (Standart)</string>
+    <string name="monet_engine_color_source_home">Bosh sahifa foni</string>
+    <string name="monet_engine_color_source_lock">Qulflangan ekran foni</string>
+
+    <!-- Har bir palitra uchun chroma qoplamasi -->
+    <string name="chroma_accent1_title">Asosiy chroma</string>
+    <string name="chroma_accent2_title">Ikkilamchi chroma</string>
+    <string name="chroma_accent3_title">Uchlamchi chroma</string>
+    <string name="chroma_neutral1_title">Neytral chroma</string>
+    <string name="chroma_neutral2_title">Neytral variant chroma</string>
+
+    <!-- Rang / ohang toifasi -->
+    <string name="hue_tone_settings_category">Rang va yorqinlik</string>
+
+    <!-- Rangni aylantirish -->
+    <string name="hue_shift_title">Rangni aylantirish</string>
+    <string name="hue_shift_desc">Urug\' rangining ohangini aylantiring. Urug\' rangini qo\'lda o\'zgartirmasdan, uyg\'un qo\'shni ohanglarni hosil qiladi.</string>
+
+    <!-- Ohang siljishlari -->
+    <string name="tone_shift_light_title">Yorqinlik og\'ishi (yorug\' rejim)</string>
+    <string name="tone_shift_light_desc">Barcha yorug\' rejimli ranglarni kontrastdan mustaqil ravishda yorug\'roq (+) yoki qorong\'iroq (−) qilib siljitadi.</string>
+    <string name="tone_shift_dark_title">Yorqinlik og\'ishi (qorong\'i rejim)</string>
+    <string name="tone_shift_dark_desc">Barcha qorong\'i rejimli ranglarni kontrastdan mustaqil ravishda yorug\'roq (+) yoki qorong\'iroq (−) qilib siljitadi.</string>
+ 
+    <!-- Ikkilamchi urug\' -->
+    <string name="secondary_seed_category">Ikkilamchi urug\' rangi</string>
+    <string name="use_secondary_seed_title">Ikkilamchi urug\'dan foydalanish</string>
+    <string name="use_secondary_seed_desc">Ikki ohangli mavzu uchun ikkilamchi va uchlamchi palitralarni alohida urug\' rangi bilan boshqaradi.</string>
+    <string name="secondary_seed_color_title">Ikkilamchi urug\' rangi</string>
+
+    <!-- Qulflangan ekran -->
+    <string name="lock_screen_interface_category">Interfeys</string>
+    <string name="lock_screen_widgets_category">Vidjetlar</string>
+    <string name="create_my_widget_title">Mening vidjetimni yaratish</string>
+    <string name="create_my_widget_summary">Maxsus vidjetni tasvirlang va uni Gemini siz uchun qursin</string>
+    <string name="face_unlock_animation_title">Yuz orqali qulf ochish animatsiyasi</string>
+    <string name="face_unlock_animation_summary">Yuzingiz bilan qulf ochilayotganda, qulflangan ekranda skanerlash, muvaffaqiyat va xatolik animatsiyasini ko\'rsating</string>
+    <string name="lock_screen_charging_stats_title">Quvvatlash statistikasi</string>
+    <string name="lock_screen_charging_stats_summary">Quvvatlanayotganda tok kuchi, voltaj, vatt va haroratni ko\'rsating</string>
+    <string name="lock_screen_charging_time_title">Quvvatlash vaqti</string>
+    <string name="lock_screen_charging_time_summary">To\'liq quvvatlanishgacha qolgan taxminiy vaqtni ko\'rsating</string>
+    <string name="lock_screen_fingerprint_category">Barmoq izi</string>
+    <string name="lock_screen_fingerprint_ripple_title">To\'lqin animatsiyasi</string>
+    <string name="lock_screen_fingerprint_ripple_summary">Barmoq izi bilan qulf ochilganda to\'lqin animatsiyasini ko\'rsating</string>
+    <string name="lock_screen_fingerprint_success_vibration_title">Autentifikatsiya muvaffaqiyati tebranishi</string>
+    <string name="lock_screen_fingerprint_success_vibration_summary">Barmoq izi autentifikatsiyasi muvaffaqiyatli bo\'lganda tebrating</string>
+    <string name="lock_screen_fingerprint_error_vibration_title">Autentifikatsiya xatoligi tebranishi</string>
+    <string name="lock_screen_fingerprint_error_vibration_summary">Barmoq izi autentifikatsiyasi muvaffaqiyatsiz bo\'lganda tebrating</string>
+
+    <!-- Qulflangan ekran/Pulse musiqa vizualizatori -->
+    <string name="pulse_settings_title">Pulse vizualizatori</string>
+    <string name="pulse_settings_summary">Musiqa ijro etilayotganda qulflangan ekranda ustunli vizualizatorni ko\'rsating</string>
+    <string name="pulse_bass_haptics_title">Bas tebranishlari</string>
+    <string name="pulse_bass_haptics_none">Keskin bas zarbalarida nozik tebranish yo\'q</string>
+    <string name="pulse_bass_haptics_running">Faqat pulse ko\'rsatilayotganda</string>
+    <string name="pulse_bass_haptics_always">Media ijrosi faol bo\'lganda har doim</string>
+    <string name="pulse_bass_haptics_disabled_amplitude">Amplituda qayd qilish rejimida mavjud emas</string>
+    <string name="pulse_rounded_bars_title">Yumaloq ustunlar</string>
+    <string name="pulse_rounded_bars_summary">Vizualizator ustunlarini yumaloq burchakli ko\'rsating</string>
+    <string name="pulse_color">Vizualizator rangi</string>
+    <string name="pulse_color_lavalamp">Lava chirog\'i</string>
+    <string name="pulse_color_album">Albom muqovasi</string>
+    <string name="pulse_color_accent">Urg\'utli (accent) rang</string>
+    <string name="pulse_bar_count_title">Ustunlar soni</string>
+    <string name="pulse_bar_count_summary">Vizualizatorda nechta ustun ko\'rsatilishini sozlang</string>
+    <string name="pulse_bar_count_units">ustun</string>
+    <string name="pulse_renderer">Vizualizator uslubi</string>
+    <string name="pulse_renderer_solid">To\'liq chiziqlar</string>
+    <string name="pulse_renderer_fading">So\'nuvchi bloklar</string>
+    <string name="pulse_renderer_neon_glow">Neon nur</string>
+    <string name="pulse_renderer_retro_vu_meter">Retro VU metr</string>
+    <string name="pulse_renderer_minimal_wave">Minimal to\'lqin</string>
+    <string name="pulse_renderer_sparkle">Yaltiroq</string>
+    <string name="pulse_renderer_matrix">Matritsa</string>
+    <string name="pulse_renderer_particle">Zarrachalar</string>
+    <string name="pulse_renderer_waveform">To\'lqin shakli</string>
+    <string name="pulse_renderer_dot_wave">Nuqtali to\'lqin</string>
+    <string name="pulse_capture_mode_title">Audio qayd qilish rejimi</string>
+    <string name="pulse_capture_mode_fft">FFT (Chastota)</string>
+    <string name="pulse_capture_mode_amplitude">Amplituda (To\'lqin shakli)</string>
+    <string name="pulse_show_on_ambient_title">Ambient ekranda ko\'rsatish</string>
+    <string name="pulse_show_on_ambient_summary">Vizualizatorni doimiy yoqilgan (always-on) ekran va ambient rejimda ko\'rsating. Faqat qulflangan ekranda ko\'rsatish uchun o\'chiring.</string>
+    <string name="pulse_show_on_ambient_disabled_player">Media pleyer foni yoqilganda, ambient ekran uchun vizualizator mavjud emas</string>
+    <string name="pulse_show_on_media_player_title">Media pleyer fonida ko\'rsatish</string>
+    <string name="pulse_show_on_media_player_summary">Vizualizatorni qulflangan ekran va tezkor sozlamalar uchun media pleyer fonida ko\'rsating</string>
+    <string name="pulse_height_multiplier_title">Pulse balandligi</string>
+    <string name="pulse_height_multiplier_summary">Vizualizatsiya balandligini sozlang</string>
+
+    <!-- Qulflangan ekran soati qo\'llanmasi -->
+    <string name="ls_clock_title">Qulflangan ekran soatlari</string>
+    <string name="ls_clock_summary">Soat uslubingizni va vidjetlaringizni sozlang</string>
+    <string name="clock_styles_disclaimer_title">Davom etishdan oldin</string>
+    <string name="clock_styles_disclaimer_message">Soat yuzalari va vidjetlar bilan eng yaxshi tajriba uchun iltimos, quyidagilarni bajaring:\n\n• Qulflangan ekran Smartspace\'ini o\'chiring\n• Qulflangan ekran ob-havosini o\'chiring\n• Katta soat uslubini o\'chiring\n\nBu sozlamalarni qulflangan ekran sozlamalarida topasiz.</string>
+
+    <!-- Qulflangan ekran/Maxsus soat -->
+    <string name="lockscreen_custom_clock_style_title">Maxsus soat uslubi</string>
+    <string name="lockscreen_custom_clock_style_summary">Qulflangan ekran soat uslublari sozlang</string>
+    <string name="lockscreen_custom_clock_style_highlight_text">Soat uslublarini ko\'rish uchun chapga yoki o\'ngga suring</string>
+    <string name="lockscreen_custom_clock_style_info">Maxsus soat uslubi AOSP soat uslublarini maxsus soatlar bilan almashtiradi. Smartspace o\'chiriladi. Buning o\'rniga maxsus ob-havoni yoqib ishlatishingiz mumkin.</string>
+    <string name="lockscreen_custom_clock_opacity_title">Soat shaffofligi</string>
+    <string name="lockscreen_custom_clock_opacity_summary">Maxsus soat uslubining shaffofligini sozlang</string>
+    <string name="lockscreen_custom_clock_frame_margin_top_title">Yuqori chekka</string>
+    <string name="lockscreen_custom_clock_frame_margin_top_summary">Maxsus soat uslubining balandligini sozlang</string>
+    <string name="lockscreen_custom_clock_color_mode_title">Rang rejimi</string>
+    <string name="lockscreen_custom_clock_aod_anim_title">AOD animatsiyasi</string>
+    <string name="lockscreen_custom_clock_aod_anim_summary">Maxsus soat uslubi uchun AOD animatsiyasini yoqing</string>
+    <string name="lockscreen_custom_clock_wobble_on_charge_title">Tebranish quvvatlash effekti</string>
+    <string name="lockscreen_custom_clock_wobble_on_charge_summary">Zaryadlagichga ulanganda soatda tebranish effektini ko\'rsating</string>
+    <string name="lockscreen_custom_clock_frame_margin_start_title">Gorizontal siljish</string>
+    <string name="lockscreen_custom_clock_frame_margin_start_summary">Chapga/O\'ngga joylashuv</string>
+    <string name="lockscreen_custom_clock_gradient_enabled_title">Gradientli matn</string>
+    <string name="lockscreen_custom_clock_gradient_enabled_summary">Soat matniga tekis rang o\'rniga ikki rangli gradient qo\'llang. Boshqa rang rejimlarini bekor qiladi</string>
+    <string name="lockscreen_custom_clock_gradient_start_title">Gradient boshlang\'ich rangi</string>
+    <string name="lockscreen_custom_clock_gradient_end_title">Gradient yakuniy rangi</string>
+    <string name="lockscreen_custom_clock_gradient_anchor_y_title">Gradient tayanch nuqtasi</string>
+    <string name="lockscreen_custom_clock_gradient_anchor_y_summary">Gradient vertikal markazlashadigan joyini boshqaring</string>
+    <string name="lockscreen_custom_clock_gradient_radius_title">Gradient tarqalishi</string>
+    <string name="lockscreen_custom_clock_gradient_radius_summary">Gradient tayanch nuqtasidan qanchalik uzoqqa tarqalishini boshqaring</string>
+    <string name="lockscreen_custom_clock_color_category_title">Rang</string>
+    <string name="lockscreen_custom_clock_gradient_category_title">Gradient</string>
+    <string name="lockscreen_custom_clock_layout_category_title">O\'lcham va joylashuv</string>
+    <string name="lockscreen_custom_clock_animation_category_title">Animatsiya</string>
+    <string name="lockscreen_custom_clock_browse_all_clocks">Barcha soatlarni ko\'rish</string>
+    <string name="lockscreen_custom_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> qo\'llanildi</string>
+
+    <!-- Qulflangan ekran soati o\'lchami -->
+    <string name="clock_size_title">O\'lcham</string>
+    <string name="clock_size_summary">Qulflangan ekran soatini masshtablang (50–150%)</string>
+    <string name="lockscreen_custom_clock_dynamic_size_title">Dinamik soat o\'lchami</string>
+    <string name="lockscreen_custom_clock_dynamic_size_summary">Qulflangan ekranda bildirishnoma yoki media bo\'lmasa soatni kattalashtiring. Juda katta soat uslublari o\'z o\'lchamini saqlab qoladi</string>
+
+    <!-- Qulflangan ekran soati: albom muqovasi rang qoplamasi -->
+    <string name="clock_album_art_color_title">Albom muqovasi rangiga ergashish</string>
+    <string name="clock_album_art_color_summary">Media ijro etilayotganda soat rangini albom muqovasi palitrasi bilan almashtirish</string>
+
+    <!-- Qulflangan ekran vidjetlari -->
+    <string name="lockscreen_widgets_title">Vidjetlar</string>
+    <string name="lockscreen_widgets_enabled_title">Qulflangan ekran vidjetlaridan foydalanish</string>
+    <string name="lockscreen_widgets_enabled_summary">Qulflangan ekranga vidjet qo\'shing</string>
+    <string name="lockscreen_display_widgets_title">Qurilma ma\'lumotlari vidjeti</string>
+    <string name="lockscreen_widgets_color_mode_title">Ma\'lumot vidjeti rang rejimi</string>
+    <string name="lockscreen_display_widgets_summary">Qulflangan ekranda qurilma ma\'lumotlari vidjetini ko\'rsating</string>
+    <string name="main_custom_widgets1">Katta vidjet 1</string>
+    <string name="main_custom_widgets2">Katta vidjet 2</string>
+    <string name="custom_widgets1">Mini vidjet 1</string>
+    <string name="custom_widgets2">Mini vidjet 2</string>
+    <string name="custom_widgets3">Mini vidjet 3</string>
+    <string name="custom_widgets4">Mini vidjet 4</string>
+    <string name="clock_timer">Soat/Timer</string>
+    <string name="calculator">Kalkulyator</string>
+    <string name="media">Media pleyer</string>
+    <string name="torch">Fonarik</string>
+    <string name="weather">Ob-havo</string>
+    <string name="data">Ma\'lumot</string>
+    <string name="ringer">Qo\'ng\'iroq</string>
+    <string name="bt">Bluetooth</string>
+    <string name="hotspot">Hotspot</string>
+    <string name="wallet">Hamyon (Wallet)</string>
+    <string name="qr_scanner">QR skaner</string>
+
+    <!-- Qulflangan ekran vidjet uslublari -->
+    <string name="lockscreen_widgets_style_title">Qulflangan ekran vidjet uslubi</string>
+    <string name="lockscreen_widgets_style1">Material yumaloq</string>
+    <string name="lockscreen_widgets_style2">Material kvadrat</string>
+    <string name="lockscreen_widgets_style3">Shaffof kvadrat</string>
+    <string name="lockscreen_widgets_style4">Shaffof yumaloq</string>
+    <string name="lockscreen_widgets_style5">Kvadrat xiralashgan</string>
+    <string name="lockscreen_widgets_style6">Yumaloq xiralashgan</string>
+    <string name="lockscreen_widgets_transparency_title">Shaffof uslub shaffofligi</string>
+    <string name="lockscreen_widgets_transparency_summary">Shaffof uslubli vidjetning shaffoflik darajasini sozlang</string>
+
+    <!-- Qulflangan ekran ob-havosi -->
+
+    <!-- Qulflangan ekran/Media muqovasi -->
+    <string name="ls_media_art_title">Media muqovasi rasmi</string>
+    <string name="ls_media_art_summary">Mavjud bo\'lganda media muqovasi rasmini ko\'rsating</string>
+    <string name="ls_media_art_status_bar_above_title">Muqovadan yuqorida holat paneli</string>
+    <string name="ls_media_art_status_bar_above_summary">Batareya, signal va soatni muqova ustida ko\'rinib turishini saqlang</string>
+    <string name="ls_media_art_filter_title">Muqova filtri</string>
+    <string name="ls_media_art_filter_none">Yo\'q</string>
+    <string name="ls_media_art_filter_blur">Xiralashtirish</string>
+    <string name="ls_media_art_filter_grayscale">Kulrang</string>
+    <string name="ls_media_art_filter_sepia">Sepiya</string>
+    <string name="ls_media_art_filter_tint">Urg\'utli rang bilan</string>
+    <string name="ls_media_art_filter_invert">Invert</string>
+    <string name="ls_media_art_filter_grayblur">Kulrang va xiralashtirish</string>
+    <string name="ls_media_art_fade_level_title">Muqova so\'nish darajasi</string>
+    <string name="ls_media_art_fade_level_summary">Media muqovasi uchun so\'nish darajasini sozlang</string>
+    <string name="ls_media_art_blur_level_title">Muqova xiralashish darajasi</string>
+    <string name="ls_media_art_blur_level_summary">Xiralashtirish filtri qo\'llanganda xiralashish kuchi</string>
+    <string name="ls_media_art_pixel_size_title">Media rasmi piksel o\'lchami</string>
+    <string name="ls_media_art_pixel_size_summary">Qulflangan ekranda ko\'rsatiladigan media rasmi piksel o\'lchamini sozlang</string>
+
+    <!-- AOD media sozlamalari -->
+    <string name="show_on_aod_title">AOD da ko\'rsatish</string>
+    <string name="show_on_aod_summary">Media rasmini doimiy yoqilgan (always-on) ekranda ko\'rsating</string>
+    <string name="aod_brightness_title">AOD yorqinligi</string>
+
+    <!-- Qulflangan ekran/Now Playing -->
+    <string name="nowplaying_title">Now Playing</string>
+    <string name="nowplaying_summary">Telefon yaqinida qo\'yilayotgan musiqani tinglang va qo\'shiqni qulflangan ekran hamda AOD da ko\'rsating. Standart holatda o\'chiq.</string>
+    <string name="nowplaying_on_demand_title">Talab bo\'yicha yorliq</string>
+    <string name="nowplaying_on_demand_summary">Qulflangan ekranda qidiruv ikonkasini ko\'rsating. Uzoq bosish qidiruvni boshlaydi.</string>
+    <string name="nowplaying_lyrics_mode_title">Matn (lyrics) rejimi</string>
+    <string name="nowplaying_lyrics_mode_summary">Ushbu telefonda qo\'yilayotgan musiqa matnini qulflangan ekranda ko\'rsating</string>
+    <string name="nowplaying_saved_title">Saqlangan qo\'shiqlar</string>
+    <string name="nowplaying_saved_summary">Qulflangan ekranda yurak belgisi bilan saqlagan qo\'shiqlaringiz</string>
+    <string name="nowplaying_saved_empty_title">Hali saqlangan qo\'shiq yo\'q</string>
+    <string name="nowplaying_saved_empty_summary">Tan olingan qo\'shiqdagi yurak belgisini bosib, uni bu yerga saqlang</string>
+    <string name="nowplaying_saved_remove">Olib tashlash</string>
+    <string name="nowplaying_saved_no_music_app">Ushbu qo\'shiqni ijro etish uchun musiqa ilovasi topilmadi</string>
+    <string name="nowplaying_pixel_native_summary">Bu qurilma Now Playing xususiyatini Pixel\'ning ambient indikatsiyasi orqali allaqachon taqdim etadi</string>
+
+    <!-- Qulflangan ekran/Ob-havo -->
+    <string name="weather_settings_title">Ob-havo sozlamalari</string>
+    <string name="weather_settings_summary">Ikonka to\'plami va ob-havo xizmatini sozlang</string>
+    <string name="lockscreen_weather_category">Ob-havo</string>
+    <string name="lockscreen_weather_title">Ob-havo</string>
+    <string name="lockscreen_weather_summary">Qulflangan ekranda joriy ob-havoni ko\'rsating</string>
+    <string name="lockscreen_weather_enabled_info">Ob-havo xizmati yoqilishini talab qiladi</string>
+    <string name="lockscreen_weather_location_title">Joylashuvni ko\'rsatish</string>
+    <string name="lockscreen_weather_location_summary">Joriy ob-havo joylashuvini ko\'rsating</string>
+    <string name="lockscreen_weather_text_title">Holatni ko\'rsatish</string>
+    <string name="lockscreen_weather_text_summary">Joriy ob-havo holatini ko\'rsating</string>
+    <string name="lockscreen_weather_wind_info_title">Shamol ma\'lumoti</string>
+    <string name="lockscreen_weather_wind_info_summary">Joriy shamol tezligi va yo\'nalishini ko\'rsating</string>
+    <string name="lockscreen_weather_humidity_info_title">Namlik ma\'lumoti</string>
+    <string name="lockscreen_weather_humidity_info_summary">Joriy namlik foizini ko\'rsating</string>
+
+    <!-- Qulflangan ekran/AOD -->
+    <string name="lockscreen_custom_image_enabled_title">AOD rasmi</string>
+    <string name="lockscreen_custom_image_title">AOD rasmini tanlash</string>
+    <string name="lockscreen_custom_image_summary">Doimiy yoqilgan (Always-on) ekran uchun maxsus rasm sozlang</string>
+    <string name="lockscreen_custom_image_pick_summary">Galereyadan rasm tanlang</string>
+    <string name="ambient_display_category_title">Ambient ekran</string>
+    <string name="ambient_bottom_title">AOD pastki mazmuni</string>
+    <string name="ambient_battery_disable_title">O\'chirilgan</string>
+    <string name="ambient_battery_percent_title">Batareya darajasi</string>
+    <string name="ambient_battery_both_title">Batareya darajasi va harorati</string>
+    <string name="ambient_battery_cpu_battery_temperature_title">Batareya darajasi, harorat (batareya va CPU)</string>
+    <string name="ambient_user_name_title">Foydalanuvchi nomi</string>
+    <string name="display_icon_title">Ikonkalar</string>
+    <string name="display_icon_summary">Daraja va harorat yonida ikonkalarni ko\'rsating</string>
+    <string name="ambient_wallpaper_title">Ambient fon rasmi</string>
+    <string name="doze_always_on_wallpaper_summary">Qulflangan ekran fon rasmini ambient ekranda ko\'rsating</string>
+
+    <!-- Qulflangan ekran/Scrim -->
+    <string name="keyguard_scrim_transparent_title">Shaffof qulflangan ekran scrimi</string>
+    <string name="keyguard_scrim_transparent_summary">Qulflangan ekran fon rasmini xiralashtiruvchi qatlamni yashiring</string>
+
+    <!-- Qulflangan ekran/Smartspace -->
+    <string name="lockscreen_smartspace_title">Smartspace</string>
+    <string name="lockscreen_smartspace_summary">Mavjud bo\'lganda Google Smartspace\'ni ko\'rsating</string>
+    <string name="lockscreen_smartspace_custom_clock_info">Maxsus soat uslubi yoqilganda mavjud emas</string>
+
+    <!-- Qulflangan ekran/Chuqurlik foni -->
+    <string name="depthwall_file_header_select_title">Chuqurlik foni obyekti tanlang</string>
+    <string name="depthwall_file_header_select_summary">Xotiradan chuqurlik foni obyekt rasmini tanlang.</string>
+    <string name="depthwall_wallpaper_enabled_title">Chuqurlik foni (Depth wallpaper)</string>
+    <string name="depthwall_wallpaper_enabled_summary">iOS\'dan ilhomlangan chuqurlik fonini yoqing. Obyekt rasmi talab qilinadi.</string>
+    <string name="depthwall_wallpaper_opacity_title">Chuqurlik foni shaffofligi</string>
+    <string name="depth_wallpaper_bottom_fade_title">Pastki so\'nish</string>
+    <string name="depth_wallpaper_bottom_fade_summary">Fon rasmini pastdan so\'ndiring</string>
+    <string name="depth_wallpaper_fade_curve_title">So\'nish egri chizig\'i</string>
+    <string name="depth_wallpaper_fade_curve_summary">Fon rasmining so\'nish egri chizig\'ini sozlang</string>
+    <string name="depth_wallpaper_bottom_inset_title">Pastki chekka</string>
+    <string name="depth_wallpaper_bottom_inset_summary">Fon rasmining pastki chekkasini sozlang</string>
+    <string name="depthwall_auto_subject_title">Chuqurlik foni avtomatik obyekti</string>
+    <string name="depthwall_auto_subject_summary">Chuqurlik effekti uchun obyektni fondan avtomatik ajratib oling</string>
+    <string name="depthwall_extract_now_title">Obyektni hozir ajratish</string>
+    <string name="depthwall_extract_now_summary">Obyektni fondan darhol ajratishni boshlang (qulflangan ekran uchun fon rasmini alohida sozlang)</string>
+    <string name="depthwall_extracting_toast">Obyekt fondan ajratilmoqda…</string>
+    <string name="depthwall_storage_permission_denied">Fon rasmlaridan obyektlarni avtomatik ajratish uchun xotira ruxsati talab qilinadi.</string>
+    <string name="depthwall_clear_subject_title">Obyekt rasmini tozalash</string>
+    <string name="depthwall_clear_subject_summary">Joriy ajratilgan yoki qo\'lda tanlangan obyektni olib tashlang</string>
+    <string name="depthwall_clear_subject_confirm_message">Bu joriy chuqurlik foni obyekt rasmini olib tashlaydi. Davom etilsinmi?</string>
+    <string name="depthwall_clear_subject_done_toast">Obyekt rasmi tozalandi</string>
+    <string name="depthwall_spatial_effect_title">Fazoviy effekt</string>
+    <string name="depthwall_spatial_effect_summary">Qurilmani egayotganda qulflangan ekran chuqurlik foniga 3D fazoviy effekt qo\'shadi.</string>
+    <string name="depthwall_spatial_sensitivity_title">Fazoviy sezuvchanlik</string>
+    <string name="depthwall_spatial_sensitivity_summary">3D fazoviy effekt harakat sezuvchanligini sozlang</string>
+    <string name="dw_footer_text">Chuqurlik foni iOS fon obyekti bo\'linishidan ilhomlanib, obyekt rasmini qulflangan ekran soati ustiga qoplaydi.\n\nSozlash:\n1. Obyekt orqasida istagan fonga ega fon rasmini sozlang.\n2. Qulflangan ekran soati ustiga qo\'yish uchun obyekt rasmini tanlang.\n3. Siljish va shaffoflikni o\'zingizga moslab sozlang.</string>
+
+    <!-- Holat paneli -->
+    <string name="status_bar_triple_tap_freeform_title">Freeform oynada ochish uchun uch marta bosish</string>
+    <string name="status_bar_triple_tap_freeform_summary">Joriy ilovani freeform oynada ochish uchun holat paneliga uch marta bosing</string>
+    <string name="status_bar_toggle_brightness_title">Yorqinlik boshqaruvi</string>
+    <string name="status_bar_toggle_brightness_summary">Holat paneli bo\'ylab surib yorqinlikni sozlang</string>
+    <string name="status_bar_toggle_brightness_lockscreen_title">Qulflangan ekranda yorqinlik boshqaruvi</string>
+    <string name="status_bar_toggle_brightness_lockscreen_summary">Qulflangan ekran holat panelida yorqinlik boshqaruviga ruxsat bering</string>
+    <string name="status_bar_quick_qs_pulldown_title">Tez pastga tortish</string>
+    <string name="status_bar_quick_qs_pulldown_summary">Holat panelining %1$s tomoni tezkor sozlamalarni pastga tortadi</string>
+    <string name="status_bar_quick_qs_pulldown_summary_left">Chap</string>
+    <string name="status_bar_quick_qs_pulldown_summary_right">O\'ng</string>
+    <string name="status_bar_quick_qs_pulldown_off">O\'chiq</string>
+    <string name="status_bar_quick_qs_pulldown_left">Chap</string>
+    <string name="status_bar_quick_qs_pulldown_right">O\'ng</string>
+    <string name="status_bar_quick_qs_pulldown_always">Holat panelini pastga tortganda tezkor sozlamalarni doim ko\'rsating</string>
+    <string name="status_bar_icons_category">Ikonkalar</string>
+    <string name="status_bar_tuner_title">Holat paneli sozlagichi</string>
+    <string name="status_bar_tuner_summary">Qaysi tizim ikonkalari ko\'rsatilishini tanlang</string>
+    <string name="theme_customization_signal_icon_title">Signal ikonkasi uslubi</string>
+    <string name="theme_customization_signal_icon_summary">Maxsus signal ikonkasi uslubini sozlang</string>
+    <string name="theme_customization_wifi_icon_title">Wi-Fi ikonkasi uslubi</string>
+    <string name="theme_customization_wifi_icon_summary">Maxsus Wi-Fi ikonkasi uslubini sozlang</string>
+    <string name="status_bar_hd_calling_indicator_title">HD qo\'ng\'iroq indikatori</string>
+    <string name="status_bar_hd_calling_indicator_hidden">Yashirilgan</string>
+    <string name="status_bar_hd_calling_indicator_signal">Signal ikonkasi ichida</string>
+    <string name="status_bar_hd_calling_indicator_badge">Alohida belgi</string>
+    <string name="status_bar_hd_calling_indicator_signal_stacked">Signal ikonkasi ichida. Ikki SIM faol bo\'lganda belgi sifatida ko\'rsatiladi</string>
+    <string name="status_bar_colored_icons_title">Rangli ikonkalar</string>
+    <string name="status_bar_colored_icons_summary">Ilova bildirishnomalari uchun launcher ikonkalaridan foydalaning</string>
+    <string name="status_bar_notif_count_title">Bildirishnoma soni</string>
+    <string name="status_bar_notif_count_summary">Har bir ilova ikonkasida kutilayotgan bildirishnomalar sonini ko\'rsating</string>
+    <string name="status_bar_lyric_title">Holat paneli qo\'shiq matni</string>
+    <string name="status_bar_lyric_summary">Holat panelida qo\'shiq matnini ko\'rsating</string>
+
+    <!-- Holat paneli/Operator -->
+    <string name="status_bar_carrier_category_title">Operator yozuvi</string>
+    <string name="lockscreen_show_carrier_title">Operator yozuvini ko\'rsatish</string>
+    <string name="carrier_show_lockscreen_only">Faqat qulflangan ekran</string>
+    <string name="carrier_show_statusbar_only">Faqat holat paneli</string>
+    <string name="carrier_show_both">Qulflangan ekran va holat paneli</string>
+    <string name="custom_carrier_label_title">Maxsus operator yozuvi</string>
+    <string name="custom_carrier_label_summary">Maxsus operator yozuvini sozlash uchun bosing</string>
+    <string name="custom_carrier_label_dialog_message">Operator yozuvini maxsus matn bilan almashtiring. Haqiqiy operator yozuvidan foydalanish uchun bo\'sh qoldiring.</string>
+
+    <!-- Holat paneli/Batareya -->
+    <string name="status_bar_battery_category_title">Batareya</string>
+    <string name="status_bar_battery_style_title">Batareya uslubi</string>
+    <string name="status_bar_battery_style_icon_portrait">Vertikal ikonka</string>
+    <string name="status_bar_battery_style_icon_rlandscape">Gorizontal ikonka (o\'ng)</string>
+    <string name="status_bar_battery_style_icon_landscape">Gorizontal ikonka (chap)</string>
+    <string name="status_bar_battery_style_circle">Doira</string>
+    <string name="status_bar_battery_style_dotted_circle">Nuqtali doira</string>
+    <string name="status_bar_battery_style_filled_circle">To\'ldirilgan doira</string>
+    <string name="status_bar_battery_style_text">Matn</string>
+    <string name="status_bar_battery_style_hidden">Yashirilgan</string>
+    <string name="status_bar_battery_theme_title">Batareya ikonkasi mavzusi</string>
+    <string name="status_bar_battery_theme_summary">Batareya ikonkasini mavzuli dizayn bilan almashtiring</string>
+    <string name="status_bar_battery_percent_title">Batareya foizi</string>
+    <string name="status_bar_battery_percent_hidden">Yashirilgan</string>
+    <string name="status_bar_battery_percent_text_inside">Ikonka ichida</string>
+    <string name="status_bar_battery_percent_text_next">Ikonka yonida</string>
+    <string name="status_bar_battery_text_charging_title">Quvvatlanayotganda foizni doim ko\'rsating</string>
+    <string name="status_bar_battery_text_charging_summary">Qurilma quvvatlanayotganda batareya foizini doim ko\'rsating</string>
+    <string name="battery_bar_title">Batareya chizig\'i</string>
+    <string name="battery_bar_summary">Holat paneli ustida batareya chizig\'ini ko\'rsating va sozlang</string>
+    <string name="battery_bar_color">Chiziq rangi</string>
+    <string name="battery_bar_charging_color">Quvvatlash rangi</string>
+    <string name="battery_bar_battery_low_color">Kam quvvat rangi</string>
+    <string name="battery_bar_style_title">Tekislash</string>
+    <string name="battery_bar_thickness_title">Qalinlik</string>
+    <string name="battery_bar_animate_title">Quvvatlash animatsiyasi</string>
+    <string name="battery_bar_style_regular">Oddiy</string>
+    <string name="battery_bar_style_center_mirrored">Markazdan oyna</string>
+    <string name="battery_bar_style_reversed">Teskari</string>
+    <string name="battery_bar_use_charging_color">Maxsus quvvatlash rangi</string>
+    <string name="battery_bar_blend_color_title">Ranglarni aralashtirish</string>
+    <string name="battery_bar_blend_color_summary">Batareya foiziga qarab ranglarni aralashtirish</string>
+    <string name="battery_bar_blend_color_reverse_title">Rang yo\'nalishini teskarisiga</string>
+    <string name="battery_bar_blend_color_reverse_summary_off">To\'la → bo\'sh: qizil ← yashil ← ko\'k ← qizil</string>
+    <string name="battery_bar_blend_color_reverse_summary_on">To\'la → bo\'sh: qizil → yashil → ko\'k → qizil</string>
+    <string name="battery_bar_use_gradient_color">Gradient rangdan foydalanish</string>
+    <string name="battery_bar_gradient_color_summary">Batareya darajasiga mos gradientdan foydalaning</string>
+    <string name="battery_bar_high_color">Yuqori daraja rangi</string>
+    <string name="battery_bar_low_color">Past daraja rangi</string>
+    <string name="battery_bar_animate_color">Quvvatlash animatsiyasi rangi</string>
+
+    <!-- Holat paneli/Soat va sana -->
+    <string name="status_bar_clock_and_date_title">Soat va sana</string>
+    <string name="status_bar_clock_and_date_summary">Soat va sanani sozlang</string>
+    <string name="status_bar_clock_position_title">Soat joylashuvi</string>
+    <string name="status_bar_clock_position_right">O\'ng</string>
+    <string name="status_bar_clock_position_left">Chap</string>
+    <string name="status_bar_clock_position_center">Markaz</string>
+    <string name="status_bar_clock_seconds_title">Soat soniyalari</string>
+    <string name="status_bar_clock_seconds_summary">Holat panelida soat yonida soniyalarni ko\'rsating</string>
+    <string name="status_bar_clock_auto_hide_title">Avto-yashirish</string>
+    <string name="status_bar_clock_auto_hide_summary">Launcher ko\'rinib turganda soatni yashiring</string>
+    <string name="status_bar_am_pm_title">AM/PM uslubi</string>
+    <string name="status_bar_am_pm_info">24 soatlik soat yoqilgan</string>
+    <string name="status_bar_am_pm_normal">Oddiy</string>
+    <string name="status_bar_am_pm_small">Kichik</string>
+    <string name="status_bar_am_pm_hidden">Yashirilgan</string>
+    <string name="status_bar_date_title">Sana</string>
+    <string name="status_bar_date_none">Yashirilgan</string>
+    <string name="status_bar_date_small">Kichik</string>
+    <string name="status_bar_date_normal">Oddiy</string>
+    <string name="status_bar_date_format_title">Sana formati</string>
+    <string name="status_bar_date_style">Sana uslubi</string>
+    <string name="status_bar_date_style_normal">Oddiy</string>
+    <string name="status_bar_date_style_lowercase">Kichik harflar</string>
+    <string name="status_bar_date_style_uppercase">Katta harflar</string>
+    <string name="status_bar_date_format_custom">Maxsus Java formati</string>
+    <string name="status_bar_date_string_edittext_title">DateFormat formatida bo\'lishi kerak, masalan MM/dd/yy</string>
+    <string name="status_bar_date_string_edittext_summary">Format matnini kiriting</string>
+    <string name="status_bar_clock_date_position">Sana joylashuvi</string>
+    <string name="status_bar_clock_date_right">Vaqt o\'ng tomonida</string>
+    <string name="status_bar_clock_date_left">Vaqt chap tomonida</string>
+    <string name="status_bar_clock_period_separator_title">Nuqta ajratgichi</string>
+    <string name="status_bar_clock_period_separator_summary">Vaqtni ikki nuqta o\'rniga nuqta bilan ko\'rsating (10:45 o\'rniga 10.45)</string>
+    <string name="status_bar_clock_bold_title">Qalin soat</string>
+    <string name="status_bar_clock_bold_summary">Holat paneli soatini qalin matnda ko\'rsating</string>
+    <string name="statusbar_clock_chip_title">Soat orqa fon chipi</string>
+    <string name="solid_accent">To\'la urg\'utli</string>
+    <string name="outline">Kontur</string>
+    <string name="solid_accent_gradient">To\'la urg\'utli gradient</string>
+    <string name="solid_gradient">To\'la gradient (yon)</string>
+    <string name="solid_gradient_corner">To\'la urg\'utli gradient (o\'tkir)</string>
+    <string name="solid_gradient_void">Gradient bo\'shliq</string>
+    <string name="solid_gradient_neumorph">Neumorph gradient</string>
+    <string name="solid_gradient_stroke">O\'tkir gradient chizig\'i</string>
+    <string name="solid_accent_transperent">Urg\'utli shaffof</string>
+    <string name="solid_gradient_light">Yorug\' gradient</string>
+    <string name="solid_gradient_shape">O\'tkir gradient burchak</string>
+    <string name="solid_gradient_void_light">Yorug\' gradient bo\'shliq</string>
+    <string name="clock_chip_custom_gradient">Maxsus gradient</string>
+    <string name="clock_chip_gradient_start_color_title">Gradient boshlang\'ich rangi</string>
+    <string name="clock_chip_gradient_start_color_summary">Gradient boshidagi rang</string>
+    <string name="clock_chip_gradient_end_color_title">Gradient yakuniy rangi</string>
+    <string name="clock_chip_gradient_end_color_summary">Gradient oxiridagi rang</string>
+    <string name="clock_chip_gradient_angle_title">Gradient burchagi</string>
+    <string name="clock_chip_gradient_angle_summary">Gradient yo\'nalishi (0° = chapdan o\'ngga, 90° = pastdan yuqoriga)</string>
+    <string name="clock_chip_gradient_mask_text_title">Soat matni uslubi</string>
+    <string name="clock_chip_gradient_mask_text_default">Standart</string>
+    <string name="clock_chip_gradient_mask_text_mask">Shaffof (maska)</string>
+
+    <!-- Holat paneli/Logo -->
+    <string name="status_bar_logo_title">Logo</string>
+    <string name="status_bar_logo_summary">Holat panelida maxsus logoni ko\'rsating</string>
+    <string name="status_bar_logo_position_title">Logo joylashuvi</string>
+    <string name="status_bar_logo_position_left">Chap</string>
+    <string name="status_bar_logo_position_right">O\'ng</string>
+    <string name="status_bar_logo_style_title">Logo uslubi</string>
+    <string name="status_bar_logo_style_summary">Ko\'rsatish uchun maxsus logoni tanlang</string>
+    <string name="status_bar_logo_style_evolution">Evolution X</string>
+    <string name="status_bar_logo_style_android">Android</string>
+    <string name="status_bar_logo_style_adidas">Adidas</string>
+    <string name="status_bar_logo_style_alien">Yovg\'oy</string>
+    <string name="status_bar_logo_style_apple">Apple</string>
+    <string name="status_bar_logo_style_avengers">Qasoskorlar</string>
+    <string name="status_bar_logo_style_batman">Batman</string>
+    <string name="status_bar_logo_style_batman_tdk">Batman: Qora ritsar</string>
+    <string name="status_bar_logo_style_beats">Beats</string>
+    <string name="status_bar_logo_style_biohazard">Biologik xavf</string>
+    <string name="status_bar_logo_style_blackberry">BlackBerry</string>
+    <string name="status_bar_logo_style_cannabis">Kannabis</string>
+    <string name="status_bar_logo_style_emoticon_cool">Emotsikon: Xavfli</string>
+    <string name="status_bar_logo_style_emoticon_devil">Emotsikon: Iblis</string>
+    <string name="status_bar_logo_style_fire">Olov</string>
+    <string name="status_bar_logo_style_heart">Yurak</string>
+    <string name="status_bar_logo_style_nike">Nike</string>
+    <string name="status_bar_logo_style_pacman">Pac-Man</string>
+    <string name="status_bar_logo_style_puma">Puma</string>
+    <string name="status_bar_logo_style_rog">ROG</string>
+    <string name="status_bar_logo_style_spiderman">O\'rgimchak-odam</string>
+    <string name="status_bar_logo_style_superman">Supermen</string>
+    <string name="status_bar_logo_style_windows">Windows</string>
+    <string name="status_bar_logo_style_xbox">Xbox</string>
+    <string name="status_bar_logo_style_ghost">Arvoq</string>
+    <string name="status_bar_logo_style_ninja">Ninja</string>
+    <string name="status_bar_logo_style_robot">Robot</string>
+    <string name="status_bar_logo_style_ironman">Temir odam</string>
+    <string name="status_bar_logo_style_captain_america">Kapitan Amerika</string>
+    <string name="status_bar_logo_style_flash">Flash</string>
+    <string name="status_bar_logo_style_tux">Tux</string>
+    <string name="status_bar_logo_style_ubuntu">Ubuntu</string>
+    <string name="status_bar_logo_style_mint">Linux Mint</string>
+    <string name="status_bar_logo_style_amogus">Amogus</string>
+    <string name="status_bar_logo_style_custom">Maxsus rasm</string>
+
+    <!-- Maxsus rasm logo uslubi -->
+    <string name="status_bar_logo_custom_image_title">Maxsus logo rasmini tanlash</string>
+    <string name="status_bar_logo_custom_image_pick_summary">Galereyadan rasm tanlang</string>
+    <string name="status_bar_logo_add">Logo qo\'shish</string>
+
+    <!-- Holat paneli logo rangi -->
+    <string name="status_bar_logo_color_title">Rang</string>
+    <string name="status_bar_logo_color_default">Standart (Oq)</string>
+    <string name="status_bar_logo_color_accent">Urg\'utli</string>
+    <string name="status_bar_logo_color_custom">Maxsus</string>
+
+    <!-- Holat paneli/Tarmoq harakati -->
+    <string name="status_bar_network_traffic_settings_title">Tarmoq harakati monitori</string>
+    <string name="status_bar_network_traffic_settings_summary">Joriy tarmoq harakati darajalarini ko\'rsating va sozlang</string>
+    <string name="network_traffic_mode_title">Ko\'rsatish rejimi</string>
+    <string name="network_traffic_mode_up">Faqat yuklash</string>
+    <string name="network_traffic_mode_down">Faqat yuklab olish</string>
+    <string name="network_traffic_mode_all">Yuklash va yuklab olish</string>
+    <string name="network_traffic_autohide">Avto-yashirish</string>
+    <string name="network_traffic_autohide_summary">Harakat yo\'q bo\'lganda tarmoq monitorini yashiring</string>
+    <string name="network_traffic_autohide_kilobytes" translatable="false">KB/s</string>
+    <string name="network_traffic_autohide_threshold">Faolsizlik bo\'sag\'asi</string>
+    <string name="network_traffic_refresh_interval_title">Yangilanish oralig\'i</string>
+    <string name="network_traffic_refresh_interval_summary">Tezlik o\'lchovi qanchalik tez-tez yangilanishi</string>
+    <string name="network_traffic_units_title">O\'lchov birliklari</string>
+    <string name="network_traffic_units_bits">Sekundiga bitlar (b/s)</string>
+    <string name="network_traffic_units_bytes">Sekundiga baytlar (B/s)</string>
+    <string name="network_traffic_hidearrow">Strelkalarni yashirish</string>
+    <string name="network_traffic_hidearrow_summary">Tarmoq harakati indikatori strelkalarini yashiring</string>
+
+    <!-- Holat paneli/Dynamic Bar -->
+    <string name="dynamic_bar">Dynamic Bar</string>
+    <string name="dynamic_bar_summary">Yozib olish, media, taymer va boshqa faol voqealar uchun aqlli holat paneli chipi</string>
+    <string name="dynamic_bar_enable_summary">Jonli voqealar uchun holat panelida dinamik chip ko\'rsating</string>
+    <string name="dynamic_bar_keyguard_enable">Qulflangan ekranda Dynamic Bar</string>
+    <string name="dynamic_bar_keyguard_enable_summary">Qulflangan ekranda keyguard indikatsiyasini Dynamic Bar chipi bilan almashtiring</string>
+    <string name="dynamic_bar_keyguard_battery_chip">Qulflangan ekranda batareya ma\'lumoti</string>
+    <string name="dynamic_bar_haptics">Bosish tebranishi</string>
+    <string name="dynamic_bar_haptics_summary">Chipni bosganda nozik tebrating</string>
+    <string name="dynamic_bar_chip_morph">Morf animatsiyasi</string>
+    <string name="dynamic_bar_chip_morph_summary">Chipni panelga kengaytiring va yopganda qayta yig\'ing</string>
+    <string name="dynamic_bar_center_island">Dynamic Island rejimi</string>
+    <string name="dynamic_bar_center_island_summary">Chipni old kamera atrofida qora tabletkasimon shaklda o\'rab, ikki tomoniga jonli mazmun qo\'ying</string>
+    <string name="dynamic_bar_card_style">Karta uslubi</string>
+    <string name="dynamic_bar_card_style_frosted">Qirovlangan shisha</string>
+    <string name="dynamic_bar_card_style_shade">Bildirishnoma soyasiga mos</string>
+    <string name="dynamic_bar_card_style_black">To\'la qora</string>
+    <string name="dynamic_bar_keyguard_battery_chip_disabled">Hech qachon ko\'rsatilmasin</string>
+    <string name="dynamic_bar_keyguard_battery_chip_charging">Faqat quvvatlanayotganda</string>
+    <string name="dynamic_bar_keyguard_battery_chip_always">Doim ko\'rsating</string>
+    <string name="dynamic_bar_events">Voqealar</string>
+    <string name="dynamic_bar_event_audio_recording">Audio yozib olish</string>
+    <string name="dynamic_bar_event_audio_recording_summary">Ovoz yozgich va audio qayd qilish</string>
+    <string name="dynamic_bar_event_call">Davom etayotgan qo\'ng\'iroq</string>
+    <string name="dynamic_bar_event_call_summary">Kiruvchi va faol qo\'ng\'iroqlar</string>
+    <string name="dynamic_bar_event_media">Media ijrosi</string>
+    <string name="dynamic_bar_event_media_summary">Hozir qo\'yilayotgan musiqa va audio boshqaruvlari</string>
+    <string name="dynamic_bar_event_lyrics">Qo\'shiq matni</string>
+    <string name="dynamic_bar_event_lyrics_summary">Kengaytirilgan media kartasidagi sinxronlangan qo\'shiq matni</string>
+    <string name="dynamic_bar_lyrics_title">Qo\'shiq matni</string>
+    <string name="dynamic_bar_lyrics_settings_summary">Til, ekran va qo\'shiq matni serverlari</string>
+    <string name="dynamic_bar_lyrics_language">Qo\'shiq matni tili</string>
+    <string name="dynamic_bar_lyrics_language_original">Asl</string>
+    <string name="dynamic_bar_lyrics_language_romanized">Lotin yozuviga o\'tkazilgan</string>
+    <string name="dynamic_bar_lyrics_language_translated">Tarjima qilish</string>
+    <string name="dynamic_bar_lyrics_translate_to">Tarjima qilish tili</string>
+    <string name="dynamic_bar_lyrics_translate_to_system">Tizim tili (%1$s)</string>
+    <string name="dynamic_bar_lyrics_device_languages">Qurilmadagi tillar</string>
+    <string name="dynamic_bar_lyrics_device_languages_summary">Qo\'shiqlaringiz tilini yuklab oling, shunda qo\'shiq matnini hech qayerga yubormasdan tarjima qilasiz</string>
+    <string name="dynamic_bar_lyrics_online_translation">Onlayn tarjima</string>
+    <string name="dynamic_bar_lyrics_online_translation_summary">Qurilmada tarjimon o\'rnatilmagan bo\'lsa, qo\'shiq matnini Google Translate ga yuboring</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on">Ekranni yoqib turish</string>
+    <string name="dynamic_bar_lyrics_keep_screen_on_summary">Kengaytirilgan karta qo\'yilayotgan qo\'shiq matnini ko\'rsatayotganda</string>
+    <string name="dynamic_bar_lyrics_sources">Maxsus qo\'shiq matni serverlari</string>
+    <string name="dynamic_bar_lyrics_sources_message">lrclib.net dan oldin, tartib bilan so\'raladi. Nuqtali-vergul bilan ajratilgan https manzillarini kiriting: /v1/lyrics va /v2/lyrics ga javob beradigan asosiy manzil yoki /lyrics bilan tugaydigan manzil. Har bir server har bir qo\'shiqning nomi, ijrochisi, davomiyligi va ilovasini oladi.</string>
+    <string name="dynamic_bar_lyrics_sources_none">Yo\'q, faqat lrclib.net</string>
+    <string name="dynamic_bar_event_notification">Bildirishnomalar</string>
+    <string name="dynamic_bar_event_notification_summary">Kiruvchi bildirishnoma ogohlantirishlari</string>
+    <string name="dynamic_bar_compact_notifications">Ixcham bildirishnomalar</string>
+    <string name="dynamic_bar_compact_notifications_summary">Bildirishnomalarni avval kichik chip sifatida ko\'rsating; ochish uchun bosing</string>
+    <string name="dynamic_bar_event_timer">Taymer</string>
+    <string name="dynamic_bar_event_timer_summary">Soat ilovasidagi hisoblagich taymer</string>
+    <string name="dynamic_bar_event_stopwatch">Sekundomer</string>
+    <string name="dynamic_bar_event_stopwatch_summary">Soat ilovasidagi ishlayotgan sekundomer</string>
+    <string name="dynamic_bar_event_alarm">Ma\'raka</string>
+    <string name="dynamic_bar_event_alarm_summary">Jingillayotgan va kelgusi ma\'rakalar</string>
+    <string name="dynamic_bar_event_charging">Quvvatlash boshlandi</string>
+    <string name="dynamic_bar_event_charging_summary">Ulangandagi batareya darajasi</string>
+    <string name="dynamic_bar_event_bluetooth">Bluetooth</string>
+    <string name="dynamic_bar_event_bluetooth_summary">Qurilma ulanish holati</string>
+    <string name="dynamic_bar_event_hotspot">Hotspot</string>
+    <string name="dynamic_bar_event_hotspot_summary">Mobil hotspot faol indikatori</string>
+    <string name="dynamic_bar_event_ringer">Qo\'ng\'iroq rejimi</string>
+    <string name="dynamic_bar_event_ringer_summary">Tinch, tebranish va qo\'ng\'iroq rejimi o\'zgarishlari</string>
+    <string name="dynamic_bar_event_vpn">VPN</string>
+    <string name="dynamic_bar_event_vpn_summary">Faol VPN ulanish indikatori</string>
+    <string name="dynamic_bar_event_clipboard">Vaqtinchalik xotira</string>
+    <string name="dynamic_bar_event_clipboard_summary">Nusxalangan matn va rasm ko\'rinishi</string>
+    <string name="dynamic_bar_event_torch">Fonarik</string>
+    <string name="dynamic_bar_event_torch_summary">Fonarik almashtirish va yorqinligi</string>
+    <string name="dynamic_bar_event_ongoing">Davom etayotgan faoliyatlar</string>
+    <string name="dynamic_bar_event_ongoing_summary">Navigatsiya, yetkazib berish va boshqa jonli faoliyatlar</string>
+    <string name="dynamic_bar_event_sports">Sport</string>
+    <string name="dynamic_bar_event_sports_summary">Jonli hisoblar va o\'yin yangiliklari</string>
+    <string name="dynamic_bar_event_app_switch">So\'nggi ilova almashinuvi</string>
+    <string name="dynamic_bar_event_app_switch_summary">So\'nggi ilovalar orasida almashganda chipni ko\'rsating</string>
+    <string name="dynamic_bar_event_biometric">Biometrik qulf ochish</string>
+    <string name="dynamic_bar_event_biometric_summary">Barmoq izi yoki yuz orqali qulf ochilganda chipni ko\'rsating</string>
+    <string name="dynamic_bar_guide_title">Dynamic Bar\'dan qanday foydalanish</string>
+    <!-- Dynamic Bar qo\'llanmasi: kengaytirilgan taymer demo yozuvlari -->
+    <string name="dynamic_bar_demo_running">Ishlayapti</string>
+    <string name="dynamic_bar_demo_add_minute">+1 daqiqa</string>
+    <string name="dynamic_bar_guide_chip">Yozib olish, media ijrosi va taymer kabi faol voqealar uchun voqealar holat panelida ko\'rinadi</string>
+    <string name="dynamic_bar_guide_swipe">Bir nechta voqea faol bo\'lganda, ular orasida almashish uchun chipda chapga yoki o\'ngga suring</string>
+    <string name="dynamic_bar_guide_expand">Boshqaruvlar va qo\'shimcha ma\'lumotli batafsil kartaga ochish uchun chipni bosing</string>
+    <string name="dynamic_bar_guide_dismiss">Yopish uchun kengaytirilgan kartani surib olib tashlang. Voqea fonda davom etadi</string>
+    <string name="dynamic_bar_guide_keyguard">Dynamic Bar chipi ijro boshqaruvlari va tezkor amallar bilan qulflangan ekran pastida ham ko\'rinadi</string>
+    <string name="dynamic_bar_guide_chip_title">Chip ko\'rinishi</string>
+    <string name="dynamic_bar_guide_swipe_title">Chiplar orasida surish</string>
+    <string name="dynamic_bar_guide_expand_title">Ochish uchun bosing</string>
+    <string name="dynamic_bar_guide_dismiss_title">Yopish uchun suring</string>
+    <string name="dynamic_bar_guide_keyguard_title">Qulflangan ekran chipi</string>
+    <string name="dynamic_bar_footer_title">Dynamic Bar haqida</string>
+    <string name="dynamic_bar_footer_body">Dynamic Bar holat panelingizni interaktiv markazga aylantiradi. Chiplar tizim voqealariga qarab paydo bo\'ladi va animatsiya qilinadi, ish jarayoningizni bo\'lmasdan, bir qarashda ma\'lumot beradi.\n\nHar bir voqea turining o\'z urg\'utli rangi va tezkor amallar bilan kengaytirilgan kartasi bor.</string>
+
+    <!-- Holat paneli/Kesim progress halqasi -->
+    <string name="cutout_progress_title">Kesim progress halqasi</string>
+    <string name="cutout_progress_summary">Kamera kesimi atrofidagi progress halqasini ko\'rsating</string>
+    <string name="cutout_progress_cat_behaviour">Xatti-harakat</string>
+    <string name="cutout_progress_cat_bg_ring">Orqa fon halqasi</string>
+    <string name="cutout_progress_cat_finish">Tugash animatsiyasi</string>
+    <string name="cutout_progress_cat_geometry">Halqa geometriyasi</string>
+    <string name="cutout_progress_cat_labels">Yozuvlar</string>
+    <string name="cutout_progress_cat_badge">Yuklab olish soni belgisi</string>
+    <string name="cutout_progress_cat_glow">Yorug\'lik effekti</string>
+    <string name="cutout_progress_cat_battery">Batareya halqasi</string>
+    <string name="cutout_progress_cat_music">Musiqa halqasi</string>
+    <string name="cutout_progress_ring_color_title">Halqa rangi</string>
+    <string name="cutout_progress_error_color_title">Xatolik rangi</string>
+    <string name="cutout_progress_finish_flash_color_title">Tugash chaqnash rangi</string>
+    <string name="cutout_progress_bg_ring_color_title">Orqa fon halqasi rangi</string>
+    <string name="cutout_progress_opacity_title">Halqa shaffofligi</string>
+    <string name="cutout_progress_stroke_width_title">Chiziq qalinligi</string>
+    <string name="cutout_progress_ring_gap_title">Halqa orasidagi bo\'shliq</string>
+    <string name="cutout_progress_clockwise_title">Soat yo\'nalishi</string>
+    <string name="cutout_progress_clockwise_summary">Halqani soat yo\'nalishida to\'ldiring; teskari yo\'nalish uchun o\'chiring</string>
+    <string name="cutout_progress_min_vis_title">Minimal ko\'rsatish vaqti</string>
+    <string name="cutout_progress_min_vis_summary">Halqani minimal davomiylik ko\'rinib turishini saqlang, shunda qisqa yuklamalar chaqnab ketmaydi</string>
+    <string name="cutout_progress_min_vis_ms_title">Minimal davomiylik</string>
+    <string name="cutout_progress_easing_title">Progress tekislanishi</string>
+    <string name="cutout_progress_bg_ring_enabled_title">Orqa fon halqasini ko\'rsatish</string>
+    <string name="cutout_progress_bg_ring_enabled_summary">Progress yoyi ortiga xira to\'liq halqa chizing</string>
+    <string name="cutout_progress_bg_ring_opacity_title">Orqa fon halqasi shaffofligi</string>
+    <string name="cutout_progress_finish_style_title">Tugash animatsiyasi uslubi</string>
+    <string name="cutout_progress_finish_hold_title">Ushlab turish davomiyligi</string>
+    <string name="cutout_progress_finish_exit_title">Chiqish davomiyligi</string>
+    <string name="cutout_progress_finish_flash_title">Tugashda chaqnash</string>
+    <string name="cutout_progress_finish_flash_summary">Tugaganda halqani tugash rangi bilan qisqa chaqtiring</string>
+    <string name="cutout_progress_pulse_title">Tugash pulsatsiyasi</string>
+    <string name="cutout_progress_pulse_summary">Tugash animatsiyasidan oldin qisqa yorqinlik pulsatsiyasi</string>
+    <string name="cutout_progress_path_mode_title">Tabletka rejimi</string>
+    <string name="cutout_progress_path_mode_summary">Cho\'ziroq kesimlar uchun tabletkasimon yo\'ldan foydalaning</string>
+    <string name="cutout_progress_scale_x_title">Gorizontal masshtab</string>
+    <string name="cutout_progress_scale_y_title">Vertikal masshtab</string>
+    <string name="cutout_progress_offset_x_title">Gorizontal siljish</string>
+    <string name="cutout_progress_offset_y_title">Vertikal siljish</string>
+    <string name="cutout_progress_percent_enabled_title">Foizni ko\'rsatish</string>
+    <string name="cutout_progress_percent_enabled_summary">Yuklab olish progressini foizda ko\'rsating</string>
+    <string name="cutout_progress_percent_size_title">Foiz matn o\'lchami</string>
+    <string name="cutout_progress_percent_bold_title">Qalin foiz</string>
+    <string name="cutout_progress_percent_position_title">Foiz joylashuvi</string>
+    <string name="cutout_progress_filename_enabled_title">Fayl nomini ko\'rsatish</string>
+    <string name="cutout_progress_filename_enabled_summary">Yuklab olinayotgan fayl nomini ko\'rsating</string>
+    <string name="cutout_progress_filename_size_title">Fayl nomi matn o\'lchami</string>
+    <string name="cutout_progress_filename_bold_title">Qalin fayl nomi</string>
+    <string name="cutout_progress_filename_position_title">Fayl nomi joylashuvi</string>
+    <string name="cutout_progress_filename_max_chars_title">Maksimal fayl nomi uzunligi</string>
+    <string name="cutout_progress_filename_truncate_title">Fayl nomini qisqartirish</string>
+    <string name="cutout_progress_badge_title">Yuklab olish soni belgisini ko\'rsatish</string>
+    <string name="cutout_progress_badge_summary">Faol yuklab olishlar soni bilan belgini ko\'rsating</string>
+    <string name="cutout_progress_badge_size_title">Belgi matn o\'lchami</string>
+    <string name="cutout_progress_badge_offset_x_title">Belgi gorizontal siljishi</string>
+    <string name="cutout_progress_badge_offset_y_title">Belgi vertikal siljishi</string>
+    <string name="cutout_progress_ring_color_mode_title">Halqa rang rejimi</string>
+    <string name="cutout_progress_ring_color_mode_accent">Urg\'utli</string>
+    <string name="cutout_progress_ring_color_mode_rainbow">Kamalak</string>
+    <string name="cutout_progress_ring_color_mode_custom">Maxsus</string>
+    <string name="cutout_progress_glow_enabled_title">Yorug\'lik effekti</string>
+    <string name="cutout_progress_glow_enabled_summary">Progress halqasi atrofiga halo qo\'shing</string>
+    <string name="cutout_progress_glow_radius_title">Yorug\'lik radiusi</string>
+    <string name="cutout_progress_battery_indicator_title">Batareya indikatori halqasi</string>
+    <string name="cutout_progress_battery_indicator_summary">Quvvatlanayotganda yoki to\'la quvvatlanganda batareya darajasini kesim atrofidagi halqa sifatida ko\'rsating</string>
+    <string name="cutout_progress_charging_ring_title">Quvvatlash halqasi</string>
+    <string name="cutout_progress_charging_ring_summary">Quvvatlanayotganda batareya darajasini kesim atrofidagi halqa sifatida ko\'rsating</string>
+    <string name="cutout_progress_charging_pulse_title">Quvvatlash pulsatsiyasi</string>
+    <string name="cutout_progress_charging_pulse_summary">Quvvatlanayotganda markazdan tashqariga takrorlanuvchi pulsatsiyani animatsiya qiling</string>
+    <string name="cutout_progress_music_title">Musiqa halqasi</string>
+    <string name="cutout_progress_music_summary">Media ijrosi progressini kuzatuvchi vizualizator halqasini ko\'rsating</string>
+    <string name="cutout_progress_music_color_mode_title">Rang rejimi</string>
+    <string name="cutout_progress_music_color_mode_album_icon">Albom ikonkasi rangi</string>
+    <string name="cutout_progress_music_color_mode_accent">Tizim urg\'utli rangi</string>
+    <string name="cutout_progress_music_color_mode_album_art">Albom muqovasi</string>
+    <string name="cutout_progress_music_color_mode_custom">Maxsus rang</string>
+    <string name="cutout_progress_music_custom_color_title">Maxsus rang</string>
+    <string name="cutout_progress_music_opacity_title">Halqa shaffofligi</string>
+    <string name="cutout_progress_music_stroke_title">Chiziq qalinligi</string>
+    <string name="cutout_progress_music_clockwise_title">Soat yo\'nalishi</string>
+
+    <!-- Holat paneli/Bluetooth -->
+    <string name="status_bar_bluetooth_battery_title">Bluetooth batareya holati</string>
+    <string name="status_bar_bluetooth_battery_summary">Mavjud bo\'lsa, ulangan Bluetooth qurilmasi batareya holatini ko\'rsating</string>
+
+    <!-- Holat paneli/Turli -->
+    <string name="statusbar_extra_padding_category">Qo\'shimcha chekka bo\'shliqlari</string>
+    <string name="statusbar_extra_padding_start_title">Boshlang\'ich chekka</string>
+    <string name="statusbar_extra_padding_top_title">Yuqori chekka</string>
+    <string name="statusbar_extra_padding_end_title">Yakuniy chekka</string>
+    <string name="qs_single_tone_title">Bir ohangli QS</string>
+    <string name="qs_single_tone_summary">Yagona ko\'rinishdagi tezkor sozlamalar uchun bildirishnoma scrimini yashiring</string>
+    <string name="qs_tile_alternate_color_title">Muqobil QS plitka rangi</string>
+    <string name="qs_tile_alternate_color_summary">QS plitkalari uchun muqobil orqa fon rangidan foydalaning</string>
+    <string name="qs_brightness_slider_shape_title">Yorqinlik slayderi shakli</string>
+    <string name="media_waveform_seekbar_title">To\'lqin shaklli izlash chizig\'i</string>
+    <string name="media_waveform_seekbar_summary">Media ijrosi progressi uchun animatsiyali to\'lqin shaklini ko\'rsating</string>
+
+    <!-- Media izlash chizig\'i uslubi -->
+    <string name="media_seekbar_style_title">Media izlash chizig\'i uslubi</string>
+    <string name="media_seekbar_style_default">Standart</string>
+    <string name="media_seekbar_style_waveform">To\'lqin shakli</string>
+    <string name="media_seekbar_style_glowing">Yorug\'</string>
+    <string name="media_seekbar_style_gradient_wave">Gradient to\'lqin</string>
+    <string name="media_seekbar_style_cos">ColorOS</string>
+    <string name="media_seekbar_style_comet_trail">Kuyruqli yulduz izi</string>
+    <string name="floating_rotation_button_title">Suzuvchi aylantirish tugmasi</string>
+    <string name="floating_rotation_button_summary">Qurilma yo\'nalishi o\'zgarganda aylantirish uchun suzuvchi tugmani ko\'rsating</string>
+
+    <!-- Tezkor sozlamalar -->
+    <string name="quick_settings_interface_category">Interfeys</string>
+    <string name="qs_panel_style_title">QS panel uslubi</string>
+    <string name="qs_style_preview_on">Yoqilgan</string>
+    <string name="qs_style_preview_off">O\'chiq</string>
+    <string name="qs_panel_style_card">Karta</string>
+    <string name="qs_panel_style_classic">Klassik</string>
+    <string name="qs_panel_style_coloros" translatable="false">ColorOS</string>
+    <string name="qs_panel_style_coloros_shade_title">ColorOS soyasidan ham foydanasizmi?</string>
+    <string name="qs_panel_style_coloros_shade_message">ColorOS paneli har qanday soyada ishlaydi. ColorOS soyasi soya ortiga shishani va bildirishnoma kartalarini qo\'shadi. Buni keyinchalik Mavzular, ColorOS tajribasi ostida o\'zgartirishingiz mumkin.</string>
+    <string name="qs_panel_style_coloros_shade_use">Undan foydalanish</string>
+    <string name="qs_panel_style_nothingos" translatable="false">NothingOS</string>
+    <string name="qs_panel_style_remix" translatable="false">Remix</string>
+    <string name="qs_panel_style_myui" translatable="false">MyUI</string>
+    <string name="qs_panel_style_harmony" translatable="false">Harmony</string>
+    <string name="qs_panel_style_oneui" translatable="false">One UI</string>
+    <string name="qs_remix_style_title">Remix uslubi</string>
+    <string name="qs_remix_style_stock" translatable="false">Stock</string>
+    <string name="qs_remix_style_remix" translatable="false">Remix</string>
+    <string name="qs_remix_style_compact" translatable="false">Compact</string>
+    <string name="qs_remix_style_glass" translatable="false">Glass</string>
+    <string name="qs_remix_style_circles" translatable="false">Circles</string>
+    <string name="qs_remix_style_classic" translatable="false">Classic</string>
+    <string name="qs_remix_style_cards" translatable="false">Cards</string>
+    <string name="qs_remix_style_neon" translatable="false">Neon</string>
+    <string name="qs_remix_style_bento" translatable="false">Bento</string>
+    <string name="qs_remix_style_shapes" translatable="false">Shapes</string>
+    <string name="qs_remix_style_blueprint" translatable="false">Blueprint</string>
+    <string name="qs_remix_style_duo" translatable="false">Duo</string>
+    <string name="qs_remix_style_soft" translatable="false">Soft</string>
+    <string name="quick_settings_layout_category_title">Joylashuv</string>
+
+    <!-- Soya xiralashishi -->
+    <string name="qs_shade_blur_title">Soya xiralashishi</string>
+    <string name="qs_shade_blur_summary">Tezkor sozlamalar va bildirishnomalar ortini xiralashtiring. O\'chiq bo\'lsa, panellar tekis. Boshqa xiralashishlar o\'z holicha qoladi</string>
+
+    <!-- Soya joylashuvi -->
+    <string name="shade_layout_title">Soya joylashuvi</string>
+    <string name="shade_layout_combined">Birlashtirilgan</string>
+    <string name="shade_layout_split">Bo\'lingan</string>
+    <string name="shade_layout_combined_summary">Tezkor sozlamalar va bildirishnomalarni birga ochish uchun ekranning istalgan yuqori qismidan pastga suring.</string>
+    <string name="shade_layout_split_summary">Tezkor sozlamalar uchun yuqori o\'ng burchakdan, bildirishnomalar uchun esa yuqoridagi istalgan joydan pastga suring. Ular orasida almashish uchun yon tomonga suring.</string>
+    <string name="shade_layout_split_area_title">Tezkor sozlamalar surish zonasi</string>
+    <string name="shade_layout_split_area_summary">Holat panelining o\'ng chetidan qancha qismi tezkor sozlamalarni ochadi</string>
+    <string name="shade_layout_quick_pulldown_unavailable">Bo\'lingan soya joylashuvida mavjud emas</string>
+    <string name="quick_settings_tile_label_hide_title">Yozuvni yashirish</string>
+    <string name="quick_settings_tile_label_hide_summary">Plitkada faqat ikonkani ko\'rsating</string>
+    <string name="qs_coloros_media_art_fill_title">Media kartasini rasm bilan to\'ldirish</string>
+    <string name="qs_coloros_media_art_fill_summary">Media kartasida kichik rasm o\'rniga albom muqovasini butun kartaga ko\'rsating</string>
+    <string name="qs_nothing_color_style_title">Nothing rang uslubi</string>
+    <string name="qs_nothing_color_style_flat">Nothing OS 5.0, tekis</string>
+    <string name="qs_nothing_color_style_translucent">Nothing OS 5.0, shaffof</string>
+    <string name="qs_nothing_color_style_classic">Klassik qorong\'i</string>
+    <string name="quick_settings_layout_columns_rows_title">Ustunlar va qatorlar</string>
+    <string name="quick_settings_layout_columns_rows_summary">QS ustun va qatorlarini sozlang</string>
+    <string name="quick_settings_layout_columns_rows_footer_text">QS qatorlari tezkor QS qatorlariga teng yoki ulardan katta bo\'lishi kerak. Doira yoki kvadrat plitka uslublari uchun ko\'proq ustun sonidan foydalaning.</string>
+    <string name="quick_settings_columns_portrait_title">Ustunlar (vertikal)</string>
+    <string name="quick_settings_columns_landscape_title">Ustunlar (gorizontal)</string>
+    <string name="quick_settings_rows_portrait_title">Qatorlar (vertikal)</string>
+    <string name="quick_settings_rows_landscape_title">Qatorlar (gorizontal)</string>
+    <string name="quick_settings_qqs_rows_portrait_title">Tezkor QS qatorlari (vertikal)</string>
+    <string name="quick_settings_qqs_rows_landscape_title">Tezkor QS qatorlari (gorizontal)</string>
+    <string name="quick_settings_tile_shape_title">Plitka shakli</string>
+    <string name="quick_settings_tile_shape_dynamic">Dinamik</string>
+    <string name="quick_settings_tile_shape_circle">Doira</string>
+    <string name="quick_settings_tile_shape_rounded_square_smooth">Yumaloq kvadrat (silliq)</string>
+    <string name="quick_settings_tile_shape_rounded_square">Yumaloq kvadrat</string>
+    <string name="quick_settings_tile_shape_square">Kvadrat</string>
+    <string name="quick_settings_tile_haptic_summary">QS plitkalarini bosganda tebrating</string>
+    <string name="shape_circle">Doira</string>
+    <string name="shape_square">Kvadrat</string>
+    <string name="shape_four_sided_cookie">4 tomonli cookie</string>
+    <string name="shape_seven_sided_cookie">7 tomonli cookie</string>
+    <string name="shape_arch">Arka</string>
+    <string name="shape_ios_rounded_square">iOS yumaloq kvadrati</string>
+    <string name="shape_meow">Meow</string>
+    <string name="shape_flower">Gul</string>
+    <string name="shape_heart">Yurak</string>
+    <string name="shape_hexagon">Olti burchak</string>
+    <string name="shape_leaf">Barg</string>
+    <string name="shape_cloudy">Bulutli</string>
+    <string name="shape_cylindrical">Silindrik</string>
+    <string name="shape_stretched">Cho\'zilgan</string>
+    <string name="shape_pebble">Toshcha</string>
+    <string name="shape_rice_balls">Guruch to\'plari</string>
+    <string name="shape_rounded_rect">Yumaloq to\'rtburchak</string>
+    <string name="shape_squircle">Kvadoira</string>
+    <string name="shape_tapered_rect">Toraygan to\'rtburchak</string>
+    <string name="shape_teardrop">Yosh tomchisi</string>
+    <string name="shape_vessel">Idish</string>
+    <string name="shape_rounded_hexagon">Yumaloq olti burchak</string>
+    <string name="shape_just_icons">Faqat ikonkalar</string>
+    <string name="shape_pokesign">Pokésign</string>
+    <string name="shape_ninja">Ninja</string>
+    <string name="shape_outline_style">Kontur</string>
+    <string name="shape_dotted_circle">Nuqtali doira</string>
+    <string name="shape_squaremedo">Squaremedo</string>
+
+    <!-- Tezkor sozlamalar/Yorqinlik slayderi -->
+    <string name="quick_settings_brightness_slider_category">Yorqinlik slayderi</string>
+    <string name="quick_settings_show_brightness_slider_title">Yorqinlik slayderi</string>
+    <string name="quick_settings_show_brightness_slider_never">Hech qachon ko\'rsatilmasin</string>
+    <string name="quick_settings_show_brightness_slider_expanded">Kengaytirilganda ko\'rsating</string>
+    <string name="quick_settings_show_brightness_slider_always">Doim ko\'rsating</string>
+    <string name="quick_settings_brightness_slider_position_title">Slayder joylashuvi</string>
+    <string name="quick_settings_brightness_slider_position_top">Yuqorida</string>
+    <string name="quick_settings_brightness_slider_position_bottom">Pastda</string>
+    <string name="quick_settings_auto_brightness_icon_title">Avto-yorqinlik ikonkasi</string>
+    <string name="quick_settings_auto_brightness_icon_summary">Moslashuvchan yorqinlik almashtirgichni slayder yonida ko\'rsating</string>
+    <string name="quick_settings_brightness_slider_haptic_title">Tebranish qaytari</string>
+    <string name="quick_settings_brightness_slider_haptic_summary">Slayder bilan yorqinlikni sozlaganda tebrating</string>
+
+    <!-- Tezkor sozlamalar/Animatsiyalar -->
+    <string name="qs_tile_animation_style_title">Plitka animatsiyasi</string>
+    <string name="qs_tile_animation_style_bounce">Sakrash</string>
+    <string name="qs_tile_animation_style_ripple">To\'lqin</string>
+    <string name="qs_tile_animation_style_flip">Aylantirish</string>
+    <string name="qs_tile_animation_style_fade">So\'nish</string>
+    <string name="qs_tile_animation_style_pulse">Puls</string>
+    <string name="qs_tile_animation_style_shake">Silkitish</string>
+    <string name="qs_tile_animation_style_wobble">Tebranish</string>
+    <string name="qs_tile_animation_style_spin">Aylanish</string>
+    <string name="qs_tile_animation_style_squish">Bosilish</string>
+    <string name="qs_tile_animation_style_tilt">Egilish</string>
+    <string name="qs_tile_animation_style_heartbeat">Yurak urishi</string>
+    <string name="qs_tile_animation_style_swing">Aynalish</string>
+
+    <!-- Tezkor sozlamalar/Sarlavha rasmi -->
+    <string name="quick_settings_header_image_title">Sarlavha rasmi</string>
+    <string name="quick_settings_header_image_summary">Tezkor sozlamalar uchun orqa fon rasmini tanlang</string>
+    <string name="quick_settings_header_image_error">Sarlavha rasmini saqlab bo\'lmadi</string>
+    <string name="quick_settings_header_daylight_pack_title">Rasm to\'plami</string>
+    <string name="quick_settings_header_shadow_title">Sarlavha rasmi soyasi</string>
+    <string name="quick_settings_header_shadow_summary">Yorug\' rasmlarda ko\'rinishni yaxshilang</string>
+    <string name="quick_settings_header_static_provider_title">Statik rasm</string>
+    <string name="quick_settings_header_daylight_provider_title">Rasm to\'plami</string>
+    <string name="quick_settings_header_file_provider_title">Maxsus rasm yoki animatsiyali GIF</string>
+    <string name="quick_settings_header_provider_title">Sarlavha provayderi</string>
+    <string name="quick_settings_header_browse_title">O\'rnatilgan sarlavhalarni ko\'rish</string>
+    <string name="quick_settings_header_browse_summary">Barcha mavjud sarlavha to\'plamlarini ko\'ring</string>
+    <string name="quick_settings_header_pick_title">Sarlavha rasmini tanlash</string>
+    <string name="quick_settings_header_pick_summary">Statik sarlavha sifatida ishlatish uchun rasm tanlang</string>
+    <string name="quick_settings_header_file_select_title">Rasm tanlash</string>
+    <string name="quick_settings_header_file_select_summary">Maxsus rasm yoki animatsiyali GIF tanlang</string>
+    <string name="quick_settings_header_needs_gallery">Galereya ilovasi talab qilinadi</string>
+    <string name="qs_header_preview_title">Sarlavha ko\'rinishi</string>
+    <string name="qs_header_preview_summary">Masshtablash uchun qisib, qayta joylash uchun suring yoki slayderlardan foydalaning. O\'zgarishlar Tezkor sozlamalarga darhol qo\'llaniladi.</string>
+    <string name="qs_header_preview_empty">Kesishni sozlash uchun rasm import qiling yoki OmniStyle\'dan statik sarlavha tanlang.</string>
+    <string name="qs_header_preview_zoom_value">Masshtab: %1$d%%</string>
+    <string name="qs_header_preview_horizontal_value">Gorizontal joylashuv: %1$d%%</string>
+    <string name="qs_header_preview_vertical_value">Vertikal joylashuv: %1$d%%</string>
+    <string name="qs_header_preview_reset">Tiklash</string>
+    <string name="quick_settings_header_offset_title">Sarlavha rasmi siljishi</string>
+    <string name="quick_settings_header_offset_summary">Sarlavha rasmi o\'lchamini sozlang</string>
+    <string name="quick_settings_header_file_failed">Tanlangan rasmni yuklab bo\'lmadi</string>
+
+    <!-- Tezkor sozlamalar/Turli -->
+    <string name="quick_settings_data_usage_title">Ma\'lumot sarfi</string>
+    <string name="quick_settings_data_usage_summary">Tezkor sozlamalar pastqismida ma\'lumot sarfini ko\'rsating</string>
+    <string name="quick_settings_data_usage_window_title">Ma\'lumot sarfi davri</string>
+    <string name="quick_settings_lock_screen_category">Qulflangan ekran</string>
+    <string name="quick_settings_secure_lock_screen_title">Xavfsiz qulflangan ekranda QS tortish</string>
+    <string name="quick_settings_secure_lock_screen_summary">Tezkor sozlamalarni ochish uchun qulflangan ekranda pastga surishga ruxsat bering</string>
+    <string name="quick_settings_require_unlock_title">Xavfsiz plitkalar qulf ochilishini talab qiladi</string>
+    <string name="quick_settings_require_unlock_summary">Quyidagi plitkalar bilan ishlashdan oldin qurilma qulfi ochilishini talab qiladi: Samolyat rejimi, Batareya tejamkori, Bluetooth, Ma\'lumot tejamkori, Hotspot, Internet, NFC va Aylanish qulfi</string>
+    <string name="quick_settings_footer_category">Pastqismi</string>
+    <string name="quick_settings_footer_edit_icon_title">Plitkalarni tahrirlash ikonkasi</string>
+    <string name="quick_settings_footer_show_power_menu_title">Quvvat menyusi yorlig\'i</string>
+    <string name="quick_settings_footer_settings_icon_title">Sozlamalar yorlig\'i</string>
+    <string name="qs_compact_media_player_title">Ixcham media pleyer</string>
+    <string name="qs_compact_media_player_mode_summary">Tezkor sozlamalar media pleyeri uchun ixcham rejimdan foydalaning</string>
+    <string name="qs_show_media_player_title">Media pleyer joylashuvi</string>
+    <string name="qs_show_media_player_hide">Yashirish</string>
+    <string name="qs_show_media_player_top">Yuqorida ko\'rsating</string>
+    <string name="qs_show_media_player_bottom">Pastda ko\'rsating</string>
+
+    <!-- QS vidjeti -->
+    <string name="qs_widget_panel_title">QS panelida vidjetni ko\'rsatish</string>
+       <string name="qs_widget_panel_summary">QS panelida media, ovoz va yorqinlik vidjetini ko'rsating</string>
+    <string name="qs_widget_ios_music_title">iOS musiqa vidjetini ko'rsatish</string>
+    <string name="qs_widget_ios_music_summary">iOS ga o'xshash media panelini ko'rsating</string>
+    <string name="qs_widget_slider_corner_title">Yumaloq vidjet slayderini ko'rsatish</string>
+    <string name="qs_widget_slider_corner_summary">QS panelida yumaloq uslubli vertikal vidjet slayderlarini ko'rsating</string>
+
+    <!-- Bildirishnomalar -->
+    <string name="notifications_heads_up_title">Heads-up</string>
+    <string name="notifications_interface_category">Interfeys</string>
+    <string name="notifications_kill_app_button_title">Ilovani to'xtatish</string>
+    <string name="notifications_kill_app_button_summary">Bildirishnomani uzoq bosish menyusida ilovani to'xtatish tugmasini ko'rsating</string>
+    <string name="notifications_sounds_vibration_category">Tovushlar va tebranish</string>
+    <string name="notifications_alert_display_on_title">Ekran yoqilganda ogohlantirish</string>
+    <string name="notifications_alert_display_on_summary">Ekran yoqilganda bildirishnomalar uchun tovush va tebranishni ijro eting</string>
+    <string name="compact_heads_up_notifications_enabled_title">Ixcham heads-up</string>
+    <string name="compact_heads_up_notifications_enabled_summary">Bildirishnomalarni ixcham o'lchamda ko'rsating</string>
+    <string name="notifications_less_boring_heads_up_title">Kamroq zerikarli</string>
+    <string name="notifications_less_boring_heads_up_summary">Pop-up bildirishnomalarni faqat ma'rakalar, qo'ng'iroqlar va xabar almashish ilovalari uchun ko'rsating</string>
+    <string name="notification_heads_up_timeout_title">Vaqt tugashi</string>
+    <string name="notification_heads_up_timeout_summary">Heads-up bildirishnomalarini ko'rsatish vaqti</string>
+    <string name="notification_use_app_icons_title">Bildirishnomalarda ilova ikonkalaridan foydalanish</string>
+    <string name="notification_use_app_icons_summary">Kichik bildirishnoma ikonkasi o'rniga ilova launcher ikonkasini ko'rsating</string>
+    <string name="notification_use_themed_app_icons_title">Mavzuli ilova ikonkalaridan foydalanish</string>
+    <string name="notification_use_themed_app_icons_summary">Bildirishnoma ilova ikonkalariga tizim rang mavzusini qo'llang (eksperimental)</string>
+    <string name="notification_bg_alternate_color_title">Muqobil bildirishnoma foni</string>
+    <string name="notification_bg_alternate_color_summary">Bildirishnomalar uchun muqobil fon rangidan foydalaning</string>
+    <string name="notification_row_transparency_title">Shaffof bildirishnomalar</string>
+    <string name="notification_row_transparency_summary">Tezkor sozlamalarda bildirishnomalar uchun shaffof fondan foydalaning</string>
+    <string name="notification_row_transparency_lockscreen_title">Shaffof qulflangan ekran bildirishnomalari</string>
+    <string name="notification_row_transparency_lockscreen_summary">Qulflangan ekranda bildirishnomalar uchun shaffof fondan foydalaning</string>
+    <string name="notification_bubble_apps_title">Pufakchali bildirishnomalar</string>
+    <string name="notification_bubble_apps_summary">Bildirishnomalarini bosganda ilovalarni suzuvchi pufakchada oching</string>
+    <string name="media_squiggle_animation_title">Squiggle animatsiyasi</string>
+    <string name="media_squiggle_animation_summary">Ijro vaqtida media panelida izlash chizig'i squiggle animatsiyasini ko'rsating</string>
+    <string name="essential_notifications">Muhim bildirishnomalar</string>
+    <string name="essential_notifications_summary">Bildirishnoma soyasida doimo ko'rinadigan ilovalarni tanlang</string>
+
+    <!-- Bildirishnomalar/Chet yorug'ligi -->
+    <string name="edge_light_title">Chet yorug'ligi</string>
+    <string name="edge_light_summary">Bildirishnomalarda yoki qulf ochilganda ekran chetlarini yoritish</string>
+    <string name="edge_light_display_mode_title">Ko'rsatish rejimi</string>
+    <string name="edge_light_trigger_unlock_only_title">Faqat qulf ochishda chet yorug'ligi</string>
+    <string name="edge_light_trigger_unlock_only_description">Yoqilganda, chet yorug'ligi faqat qurilma qulfi ochilganda ishga tushadi, bildirishnomalar uchun emas</string>
+    <string name="edge_light_display_mode_lockscreen">Faqat qulflangan ekran</string>
+    <string name="edge_light_display_mode_unlocked">Faqat qulfi ochilgan qurilma</string>
+    <string name="edge_light_display_mode_both">Ikkalasi ham</string>
+    <string name="edge_light_color_mode_title">Rang rejimi</string>
+    <string name="edge_light_pulse_count_title">Pulsatsiya soni</string>
+    <string name="edge_light_pulse_count_summary">Chet yorug'ligi uchun pulsatsiya soni</string>
+    <string name="edge_light_stroke_width_title">Chiziq qalinligi</string>
+    <string name="edge_light_stroke_width_summary">Chet yorug'ligi chiziqlari qalinligini sozlang</string>
+    <string name="edge_light_style_title">Ko'rsatish uslubi</string>
+    <string name="edge_light_style_default">Standart (chap/o'ng)</string>
+    <string name="edge_light_style_frame">Rama (barcha tomonlar)</string>
+    <string name="edge_light_animation_effect_title">Animatsiya effekti</string>
+    <string name="edge_light_animation_effect_none">Standart</string>
+    <string name="edge_light_animation_effect_breathing">Nafas olish</string>
+    <string name="edge_light_animation_effect_wave">To'lqin</string>
+    <string name="edge_light_animation_effect_sparkle">Yaltiroq</string>
+    <string name="edge_light_animation_effect_chase">Quvish</string>
+    <string name="edge_light_animation_effect_comet">Kuyruqli yulduz</string>
+    <string name="edge_light_design_chase_around">Atrofidan quvish</string>
+    <string name="edge_light_design_mirror_rain">Oynali yomg'ir</string>
+    <string name="edge_light_design_corner_out">Burchakdan tashqari</string>
+    <string name="edge_light_design_fire_dance">Olov raqsi</string>
+    <string name="edge_light_design_side_ripples">Yon to'lqinlar</string>
+    <string name="edge_light_design_flat_ripples">Tekis to'lqinlar</string>
+    <string name="edge_light_design_flat_bars">Tekis chiziqlar</string>
+    <string name="edge_light_design_side_bars">Yon chiziqlar</string>
+    <string name="edge_light_design_flat_streaks">Tekis chiziqlar</string>
+    <string name="edge_light_design_side_streaks">Yon chiziqlar</string>
+    <string name="edge_light_design_side_flutter">Yon tebranish</string>
+    <string name="edge_light_design_flat_flutter">Tekis tebranish</string>
+    <string name="edge_light_design_flat_waves">Tekis to'lqinlar</string>
+    <string name="edge_light_design_side_waves">Yon to'lqinlar</string>
+    <string name="edge_light_design_waves_around">Atrofidagi to'lqinlar</string>
+    <string name="edge_light_design_lights_around">Atrofidagi chiroqlar</string>
+    <string name="edge_light_design_bars_around">Atrofidagi chiziqlar</string>
+    <string name="edge_light_design_side_braids">Yon o'rimlar</string>
+    <string name="edge_light_design_side_lights">Yon chiroqlar</string>
+    <string name="edge_light_design_serial_lights">Ketma-ket chiroqlar</string>
+    <string name="edge_light_design_serials_around">Atrofidagi ketma-ket</string>
+    <string name="edge_light_design_snow_particles">Qor zarrachalari</string>
+    <string name="edge_light_design_bubble_particles">Pufak zarrachalari</string>
+    <string name="edge_light_design_dot_particles">Nuqta zarrachalari</string>
+    <string name="edge_light_design_strings_around">Atrofidagi iplar</string>
+    <string name="edge_light_animation_speed_title">Animatsiya tezligi</string>
+    <string name="edge_light_animation_speed_summary">Chet dizayni qanchalik tez harakatlanadi</string>
+    <string name="edge_light_design_length_title">Dizayn uzunligi</string>
+    <string name="edge_light_design_length_summary">Izlar uzunligi va zarrachalarning yetib borishi</string>
+    <string name="edge_light_design_size_title">Dizayn o'lchami</string>
+    <string name="edge_light_design_size_summary">Chiziqlar va to'lqinlar balandligi yoki zarrachalar o'lchami</string>
+    <string name="edge_light_design_density_title">Dizayn zichligi</string>
+    <string name="edge_light_design_density_summary">Chiroqlar, chiziqlar, to'lqinlar yoki zarrachalar soni</string>
+    <string name="edge_light_animation_direction_title">Animatsiya yo'nalishi</string>
+    <string name="edge_light_direction_normal">Oddiy</string>
+    <string name="edge_light_direction_reversed">Teskari</string>
+    <string name="edge_light_spread_title">Yorug'lik tarqalishi</string>
+    <string name="edge_light_spread_summary">Yorug'lik chetdan qanchalik ichkariga tarqaladi</string>
+    <string name="edge_light_intensity_title">Yorug'lik intensivligi</string>
+    <string name="edge_light_intensity_summary">Yorug'lik effektining maksimal yorqinligi</string>
+
+    <!-- Quvvat menyusi -->
+    <string name="power_menu_interface_category">Interfeys</string>
+    <string name="power_menu_actions_title">Quvvat menyusi amallari</string>
+    <string name="power_menu_actions_summary">Qaysi amallar ko'rsatilishini tanlang</string>
+    <string name="power_menu_lock_screen_secure_title">Xavfsiz qulflangan ekranda ko'rsatish</string>
+    <string name="power_menu_lock_screen_secure_summary">Qurilma qulflangan bo'lganda quvvat menyusini ko'rsating</string>
+    <string name="power_menu_actions_screenshot_title">Ekran rasmi</string>
+    <string name="power_menu_actions_onthego_title">On-The-Go rejimi</string>
+    <string name="power_menu_actions_airplane_title">Samolyot rejimi</string>
+    <string name="power_menu_actions_lockdown_title">Qattiq qulflash</string>
+    <string name="power_menu_actions_lockdown_unavailable">Qulflangan ekran xavfsiz bo'lmagani uchun qattiq qulflash mavjud emas</string>
+    <string name="power_menu_actions_users_title">Foydalanuvchilar</string>
+    <string name="power_menu_actions_emergency_title">Favqulodda holat</string>
+    <string name="power_menu_actions_devicecontrols_title">Qurilma boshqaruvlari</string>
+    <string name="power_menu_advanced_title">Kengaytirilgan qayta yuklash variantlari</string>
+    <string name="advanced_reboot_title">Kengaytirilgan qayta ishga tushirish</string>
+    <string name="advanced_reboot_summary">Qulf ochilganda, quvvat menyusiga recovery yoki bootloader ga qayta ishga tushirish variantlarini qo'shing</string>
+    <string name="advanced_reboot_secured_title">Xavfsiz qulflangan ekranda ko'rsatish</string>
+    <string name="advanced_reboot_secured_summary">Xavfsiz qulflangan ekranda kengaytirilgan qayta ishga tushirish variantlarini ko'rsating</string>
+
+    <!-- Turli narsalar -->
+    <string name="miscellaneous_spoofing_category">Spoofing markazi</string>
+    <string name="miscellaneous_developer_options_category">Dasturchi sozlamalari</string>
+    <string name="miscellaneous_app_downgrade_title">Ilovani eskirishiga ruxsat berish</string>
+    <string name="miscellaneous_app_downgrade_summary">Tizim ilovalarini eskirishiga ruxsat bering. Bu ishdan chiqish va ma'lumot yo'qotilishiga olib kelishi mumkin.</string>
+    <string name="miscellaneous_pairip_activity_block_title">PairIP litsenziya tekshiruvini bloklash</string>
+    <string name="miscellaneous_pairip_activity_block_summary">Play Store orqali o'rnatilmaganda ilovalarning "Bu ilovani Play'dan oling" ekranini ko'rsatishining oldini oling</string>
+    <string name="miscellaneous_block_wallpaper_dimming_title">Fon rasmini xiralashtirish so'rovlarini e'tiborsiz qoldirish</string>
+    <string name="miscellaneous_block_wallpaper_dimming_summary">Barcha ilovalarning fon rasmini xiralashtirishini bloklab, xiralashish darajasini 0 ga majburlang</string>
+    <string name="miscellaneous_ignore_window_secure_title">Xavfsiz oyna bayroqlarini e'tiborsiz qoldirish</string>
+    <string name="miscellaneous_ignore_window_secure_summary">Himoyalangan kontentni yashirishni aniqlamasdan ekran rasmi va ekran yozib olishiga ruxsat bering. Shaxsiy kontentni oshkor qilishi mumkin.</string>
+    <string name="miscellaneous_screenshot_flash_title">Ekran rasmi chaqnashini ko'rsatish</string>
+    <string name="miscellaneous_screenshot_flash_summary">Ekran rasmi olinganda ekranni qisqa chaqtiring</string>
+    <string name="miscellaneous_unlimit_screenrecord_title">Cheklanmagan ekran yozuvi</string>
+    <string name="miscellaneous_unlimit_screenrecord_summary">15 GiB fayl o'lchami cheklovini olib tashlang. Kerakli o'lchamdan kattaroq chiqish fayliga olib kelishi mumkin</string>
+    <string name="disable_flash_sms_title">Flash SMS ni o'chirish</string>
+    <string name="disable_flash_sms_summary">To'liq ekran flash xabarlarni standart bildirishnomalarga aylantiring.</string>
+    <string name="common_clear_search">Qidiruvni tozalash</string>
+    <string name="common_system_badge">TIZIM</string>
+
+    <!-- Turli narsalar/Aqlli piksellar -->
+    <string name="smart_pixels_warning_text">Aqlli piksellar batareya umrini uzaytirishga yordam berish uchun piksellarning foizini o'chiradigan quvvat tejash xususiyatidir. Ba'zi holatlarda, ekranda javobsiz sensorli hududlarga olib kelishi mumkin</string>
+    <string name="smart_pixels_title">Aqlli piksellar</string>
+    <string name="smart_pixels_summary">Ekran piksellerining bir qismini o'chirib batareyani tejang</string>
+    <string name="smart_pixels_percent">O'chiriladigan pikseller foizi</string>
+
+    <!-- Turli narsalar/Spoofing -->
+    <string name="spoofing_title">Spoofing markazi</string>
+    <string name="spoofing_summary">Play Integrity Fix, qurilma identifikatori va xususiyat spoofing</string>
+    <string name="spoofing_integrity_category">Play Integrity Fix</string>
+    <string name="spoofing_identity_category">Qurilma identifikatori</string>
+    <string name="spoofing_features_category">Apparat xususiyatlari</string>
+    <string name="spoofing_pixel_props_title">Pixel xususiyatlari</string>
+    <string name="spoofing_pixel_props_summary">Pixel-ga xos xususiyatlarni ochish uchun tanlangan ilovalarni Pixel qurilmasi sifatida spoof qiling</string>
+    <string name="spoofing_app_specific_category">Ilovaga xos qoplamalar</string>
+    <string name="spoofing_photos_title">Google Photos</string>
+    <string name="spoofing_photos_summary">Google Photos ni Pixel XL sifatida spoof qiling</string>
+    <string name="spoofing_snap_title">Snapchat</string>
+    <string name="spoofing_snap_summary">Mumkin bo'lgan chat muammolarini tuzatish uchun Snapchat ni Pixel XL sifatida spoof qiling</string>
+    <string name="spoofing_applying_changes">Spoof o'zgarishlari qo'llanilmoqda…</string>
+    <string name="spoofing_reset_defaults_title">Standartlarga qaytarish</string>
+    <string name="spoofing_reset_defaults_dialog_title">Spoofing sozlamalari qaytarilsinmi?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Bu Play Integrity konfiguratsiyasi, xavfsizlik patch qoplamasi va GameProps konfiguratsiyasini tozalaydi, va standart TrickyStore maqsad ro'yxatini tiklaydi. Keyboxingiz saqlanadi. Play Integrity va patch darajasi qisqa vaqtdan keyin qayta olinadi. Yoqish almashtirgichlari o'zgartirilmaydi.</string>
+    <string name="spoofing_reset_defaults_confirm">Qaytarish</string>
+    <string name="spoofing_reset_defaults_done">Spoofing sozlamalari qaytarildi</string>
+    <string name="tensor_spoof_title">Tensor spoofing</string>
+    <string name="tensor_spoof_summary">Tanlangan ilovalarga Pixel Tensor-ga xos xususiyatlarga kirish huquqini bering</string>
+    <string name="tensor_spoof_enable">Tensor spoofing</string>
+    <string name="tensor_targets_none_configured">Maqsadli ilovalar yo'q</string>
+    <string name="tensor_targets_count">%1$d ta ilova maqsad qilingan</string>
+    <string name="tensor_targets_empty_description">Tanlangan ilovalar AI va Pixel-ga xos funksionallikni ochish uchun Tensor apparat xususiyatlarini xabar qiladi</string>
+    <string name="tensor_spoof_timed_title">Vaqtinchalik (1 soat)</string>
+    <string name="tensor_spoof_timed_summary_off">Siz o'chirmaguningizcha yoqilgan holda qoladi</string>
+    <string name="tensor_spoof_timed_remaining">%1$d daqiqa qoldi</string>
+    <string name="user_selectable_app_spoofing_title">Ilova va o'yin spoofing</string>
+    <string name="user_selectable_app_spoofing_summary">Maxsus ilovalar va o'yinlar uchun qurilma xususiyatlarini spoof qiling</string>
+    <string name="user_select_spoofing_profile_title">Spoofing profilini tanlang</string>
+    <string name="app_spoofing_header_title">Spoofingdan foydalanish</string>
+    <string name="app_spoofing_configured_count">%1$d ta ilova va o'yin spoof qilingan</string>
+    <string name="app_spoofing_disabled">O'chirilgan</string>
+    <string name="app_spoofing_add_apps">Ilova va o'yinlar qo'shish</string>
+    <string name="app_spoofing_clear_all">Barchasini tozalash</string>
+    <string name="app_spoofing_configured_apps">Sozlangan ilovalar va o'yinlar</string>
+    <string name="app_spoofing_no_apps_configured">Hech qanday ilova yoki o'yin sozlanmagan</string>
+    <string name="app_spoofing_spoof_model">Modelni spoof qilish</string>
+    <string name="app_spoofing_select_spoof_model">Spoof modelini tanlang</string>
+    <string name="app_spoofing_change_app">Ilovani o'zgartirish</string>
+    <string name="app_spoofing_empty_description">Tanlangan ilovalar apparat tekshiruvlarini chetlab o'tish uchun spoof qilingan qurilma identifikatorini xabar qiladi</string>
+    <string name="app_spoofing_clear_all_confirm">Bu barcha sozlangan ilova spoofing yozuvlarini olib tashlaydi.</string>
+    <string name="app_spoofing_no_apps_available">Mavjud ilova yoki o'yin yo'q</string>
+    <string name="app_spoofing_no_apps_found">"%s" uchun natija topilmadi</string>
+    <string name="app_spoofing_longpress_hint">Profilni tezda qayta tayinlash uchun uzoq bosing</string>
+    <string name="app_spoofing_remove_title">Ilova olib tashlansinmi?</string>
+    <string name="app_spoofing_remove_confirm">%1$s spoofing ro'yxatidan olib tashlansinmi?</string>
+    <string name="add_new_spoof_profile">Yangi profil qo'shish</string>
+    <string name="add_custom_spoof_profile_title">Maxsus spoof profili qo'shish</string>
+    <string name="custom_spoof_profile_name">Profil nomi</string>
+    <string name="custom_spoof_profile_brand">Brend</string>
+    <string name="custom_spoof_profile_manufacturer">Ishlab chiqaruvchi</string>
+    <string name="custom_spoof_profile_device">Qurilma</string>
+    <string name="custom_spoof_profile_model">Model</string>
+    <string name="custom_spoof_profile_fingerprint">Barmoq izi (ixtiyoriy)</string>
+    <string name="custom_spoof_profile_product">Mahsulot (ixtiyoriy)</string>
+    <string name="pp_target_count">%1$d ta ilova Pixel sifatida spoof qilinmoqda</string>
+    <string name="pp_spoof_as">Sifatida spoof qilish</string>
+    <string name="pp_empty_description">Tanlangan ilovalar Pixel-ga xos xususiyatlarni ochish uchun tanlangan Pixel qurilma identifikatorini xabar qiladi</string>
+    <string name="pp_mainline_unsupported">Bu qurilma allaqachon Pixel. Mainline Pixel qurilmalarida spoofing mavjud emas.</string>
+
+    <!-- Turli narsalar/Sensor bloki -->
+    <string name="sensor_block_title">Ilovaga xos sensor bloki</string>
+    <string name="sensor_block_summary">Batareyani tejash uchun tanlangan ilovalarning ba'zi sensorlarga kirishini bloklash</string>
+
+    <!-- Turli narsalar/Play Integrity va TrickyStore -->
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Asosiy yaxlitlik uchun PIF konfiguratsiyasi va qurilma barmoq izlarini boshqarish</string>
+    <string name="pif_active_config">Faol konfiguratsiya</string>
+    <string name="pif_no_config">Hech qanday konfiguratsiya yuklanmagan</string>
+    <string name="pif_fetch_pixel_beta">Pixel barmoq izini olish</string>
+    <string name="pif_fetched_model">%s uchun barmoq izi olindi</string>
+    <string name="pif_imported_as">%s sifatida import qilindi</string>
+    <string name="pif_file_too_large">Konfiguratsiya fayli juda katta</string>
+    <string name="pif_not_a_config">Yaroqli PIF konfiguratsiyasi emas</string>
+    <string name="pif_write_failed">Konfiguratsiyani saqlab bo'lmadi</string>
+    <string name="pif_delete_title">%s o'chirilsinmi?</string>
+    <string name="pif_delete_message">Bu konfiguratsiya fayli butunlay o'chiriladi.</string>
+    <string name="pif_wipe_playstore_title">Play Store ma'lumotlari tozalansinmi?</string>
+    <string name="pif_wipe_playstore_message">Bu barmoq izini qo'llash yangi Play Store sessiyasi bilan eng yaxshi ishlaydi. Play Store ilova ma'lumotlarini hozir tozalaysizmi? Bu sizni tizimdan chiqaradi va mahalliy kesh hamda yuklab olish navbatini tozalaydi.</string>
+    <string name="pif_wipe_confirm">Ma'lumotlarni tozalash</string>
+    <string name="spoof_choice_select">Tanlash</string>
+    <string name="pif_deleted">%s o'chirildi</string>
+    <string name="pif_failed">Muvaffaqiyatsiz: %s</string>
+    <string name="pif_select_device">Qurilmani tanlang</string>
+    <string name="pif_recommended_suffix">Tavsiya etilgan</string>
+    <string name="pif_device_suggested">%1$s · Tavsiya etilgan</string>
+    <string name="pif_select_channel">Kanalni tanlang</string>
+    <string name="pif_channel_canary">Canary</string>
+    <string name="pif_channel_canary_summary">Eng yangi Flash Tool canary yig'indilari. Muddati tugashidan oldin avtomatik almashtiriladi</string>
+    <string name="pif_channel_beta">Beta</string>
+    <string name="pif_channel_beta_summary">Dasturchi beta OTA yig'indilari, Canary dan olib tashlangan qurilmalar bilan birga. Yangiroq beta e'lon qilinganda avtomatik yangilanadi</string>
+    <string name="pif_android_version">Android %1$d</string>
+    <string name="pif_android_version_qpr">Android %1$d QPR%2$d</string>
+    <string name="pif_stable_build">Barqaror yig'indi</string>
+    <string name="pif_footer_body">Canary barmoq izi kuniga bir marta tekshiriladi va muddati tugashiga taxminan ikki hafta qolganda avtomatik almashtiriladi. Canary konfiguratsiyalari chiqarilgan sanasidan taxminan 6 hafta o'tib muddati tugaydi — muddat tugashi faol konfiguratsiya xulosasida ko'rsatiladi.\n\nBeta barmoq izi kuniga bir marta tekshiriladi va bir xil qurilma uchun yangiroq beta OTA e'lon qilinganda almashtiriladi. Afzal qurilmangiz Canary da taklif qilinmay qolganda Beta dan foydalaning.\n\nQo'lda sozlash uchun:\n1. "Pixel barmoq izini olish" ni bosing, Canary yoki Beta ni tanlang va qurilmani tanlang.\n2. Agar hech qanday qurilma topilmasa, ishonchli manbadan ishlaydigan PIF konfiguratsiyasini import qiling. Konfiguratsiya fayllari taqdim etilmaydi.\n3. Play Integrity holatini qayta tekshiring.\n\nHar doim yangisini import qilishdan oldin faol konfiguratsiyani o'chiring. Muddati tugagan PIF konfiguratsiyasini yuklash yaroqli keybox bilan ham TrickyStore kuchli yaxlitligini muvaffaqiyatsiz qiladi.\n\nKengaytirilgan spoofing:\n• Play Store barmoq izi spoof — yoqib qo'ying. Bu Play Store ga DroidGuard bilan bir xil barmoq izini beradi. Play Store noto'g'ri ishlasa o'chiring.\n• Play Store ga SDK spoof — Play Store ga SDK 32 ni taqdim etib, Android 13 dan oldingi eski hukm yo'lini majburlaydi. Play Store xatti-harakatini buzishi mumkin, shuning uchun sinovdan tashqari o'chiring.\n• Build maydonlari va tizim xususiyatlarini spoof — yoqib qo'ying. Ular barmoq izini DroidGuard ga taqdim etadi.\n• Keystore provayderini spoof — keybox ishlatilganda o'chiring, chunki u keybox attestatsiyasini chetlab o'tadi.\n• ROM imzosini spoof — eksperimental.</string>
+    <string name="pif_invalid_fingerprint">Yaroqsiz barmoq izi formati</string>
+    <string name="pif_no_devices_found">Qurilmalar topilmadi</string>
+    <string name="pif_advanced_settings">Kengaytirilgan spoofing</string>
+    <string name="pif_spoof_vending_finger_title">Play Store barmoq izi spoof</string>
+    <string name="pif_spoof_vending_sdk_title">Play Store ga SDK spoof</string>
+    <string name="pif_spoof_vending_sdk_summary">Play Store ga SDK 32 ni taqdim etib, eski &lt;A13 hukm yo'lini majburlaydi. Hech qachon haqiqiy SDK dan yuqori ko'tarilmaydi. Play Store xatti-harakatini buzishi mumkin, shuning uchun sinovdan tashqari o'chiring</string>
+    <string name="pif_vending_finger_custom_summary">Maxsus barmoq izi: %1$s</string>
+    <string name="pif_spoof_build_title">Build maydonlarini spoof</string>
+    <string name="pif_spoof_build_summary">Barmoq izining Build maydonlarini (model, qurilma, barmoq izi, …) DroidGuard ga taqdim eting</string>
+    <string name="pif_spoof_props_title">Tizim xususiyatlarini spoof</string>
+    <string name="pif_spoof_props_summary">Barmoq izining build id, xavfsizlik patch, API darajasi va mahsulot identifikatorini DroidGuard ga taqdim eting</string>
+    <string name="pif_spoof_provider_title">Keystore provayderini spoof</string>
+    <string name="pif_spoof_provider_summary">DroidGuard sertifikat zanjiri so'rovini muvaffaqiyatsiz qiling. Bu keybox attestatsiyasini chetlab o'tadi, shuning uchun keybox ishlatilganda o'chiring</string>
+    <string name="pif_spoof_signature_title">ROM imzosini spoof</string>
+    <string name="pif_spoof_signature_summary">Eksperimental. DroidGuard uchun test-key ROM taqiqini chetlab o'ting</string>
+    <string name="pif_reset_advanced_title">Kengaytirilgan spoofing ni qaytarish</string>
+    <string name="pif_reset_advanced_message">Barcha kengaytirilgan spoofing variantlarini standartlariga qaytarilsinmi? Joriy barmoq izi saqlanadi.</string>
+    <string name="pif_vending_finger_disabled">O'chirilgan</string>
+    <string name="pif_vending_finger_same">DroidGuard barmoq izini Play Store ga taqdim eting</string>
+    <string name="pif_fingerprint_spoofing">Spoofing</string>
+    <string name="pif_active_model">Faol: %1$s</string>
+    <string name="pif_canary_fingerprint">Canary barmoq izi</string>
+    <string name="pif_beta_fingerprint">Beta barmoq izi</string>
+    <string name="pif_patch_age">Patch %1$s · %2$d kun oldin</string>
+    <string name="pif_days_left">%1$d kun qoldi</string>
+    <string name="pif_expired">Muddati tugagan</string>
+    <string name="pif_vending_finger_custom_clear_hint">O'chirish uchun bosing</string>
+    <string name="tricky_store_title">TrickyStore</string>
+    <string name="tricky_store_summary">Kuchli yaxlitlik attestatsiyasi uchun keybox va maqsadli ilovalarni boshqarish</string>
+    <string name="ts_keybox_management">Keybox boshqaruvi</string>
+    <string name="ts_no_keybox">Keybox o'rnatilmagan</string>
+    <string name="ts_keybox_installed">Keybox o'rnatilgan</string>
+    <string name="ts_keybox_imported">Keybox muvaffaqiyatli import qilindi</string>
+    <string name="ts_keybox_exported">Keybox saqlandi</string>
+
+    <!-- TrickyStore: keybox tafsilotlari -->
+    <string name="ts_kb_details_title">Keybox tafsilotlari</string>
+    <string name="ts_kb_manufacturer">Kim uchun berilgan</string>
+    <string name="ts_kb_manufacturer_unknown">Sertifikatlarda nomlanmagan</string>
+    <string name="ts_kb_source_rkp">Google tomonidan imzolangan RKP ta'minlash ma'lumotlaridan</string>
+    <string name="ts_kb_source_subject">Sertifikat mavzusidan</string>
+    <string name="ts_kb_source_subject_org">Sertifikat mavzusidan (O=%1$s)</string>
+    <string name="ts_kb_source_org_only">Sertifikatlar tashkilotni %1$s deb nomlaydi</string>
+    <string name="ts_kb_source_none">Google bergan keyboxlar odatda qurilma ishlab chiqaruvchisini nomlamaydi</string>
+    <string name="ts_kb_tee_vendor">TEE ishlab chiqaruvchisi</string>
+    <string name="ts_kb_security_level">Xavfsizlik darajasi</string>
+    <string name="ts_kb_level_strongbox">StrongBox</string>
+    <string name="ts_kb_level_tee">TEE</string>
+    <string name="ts_kb_level_software">Dasturiy ta'minot (AOSP)</string>
+    <string name="ts_kb_level_unknown">Ko'rsatilmagan</string>
+    <string name="ts_kb_level_note">Oraliq sertifikat mavzusidan</string>
+    <string name="ts_kb_level_software_note">Dasturiy attestatsiya keyboxi kuchli yaxlitlikdan o'ta olmaydi</string>
+    <string name="ts_kb_root">Attestatsiya ildizi</string>
+    <string name="ts_kb_root_unknown">Ma'lum Google attestatsiya ildizi emas</string>
+    <string name="ts_kb_rkp_title">%1$s · RKP ta'minlash ma'lumotlari</string>
+    <string name="ts_kb_rkp_certs">Oxirgi 30 kunda taxminan %1$d ta sertifikat berilgan</string>
+    <string name="ts_kb_rkp_issue">Qisman o'qib bo'lmadi: %1$s</string>
+    <string name="ts_kb_cert_attest_key">%1$s · Attestatsiya kaliti (%2$s)</string>
+    <string name="ts_kb_cert_intermediate">%1$s · Oraliq (%2$s)</string>
+    <string name="ts_kb_cert_root">%1$s · Ildiz (%2$s)</string>
+    <string name="ts_kb_cert_note">Seriya %1$s · yaroqli %2$s dan %3$s gacha</string>
+    <string name="ts_keybox_extract_failed">Shu fayldan keybox o'qib bo'lmadi: %s</string>
+    <string name="ts_wipe_playstore_message">Play Store yaxlitlik hukmlarini keshlaydi. Yangi keybox darhol kuchga kirishi uchun ma'lumotlarini hozir tozalaysizmi? Bu sizni tizimdan chiqaradi va mahalliy kesh hamda yuklab olish navbatini tozalaydi.</string>
+    <string name="ts_delete_keybox_title">Keybox o'chirilsinmi?</string>
+    <string name="ts_delete_keybox_message">Keybox fayli butunlay o'chiriladi.</string>
+    <string name="ts_keybox_deleted">Keybox o'chirildi</string>
+    <string name="ts_target_configuration">Maqsad konfiguratsiyasi</string>
+    <string name="ts_manage_target_apps">Maqsadli ilovalarni boshqarish</string>
+    <string name="ts_keybox_alerts">Keybox ogohlantirishlari</string>
+    <string name="ts_keybox_alerts_summary">Google keybox ni bekor qilganda yoki muddati tugayotganda yoki tugaganda xabar bering</string>
+    <string name="ts_auto_target">Yangi ilovalarni avtomatik qo'shish</string>
+    <string name="ts_auto_target_summary">Yangi o'rnatilgan ilovalarni avtomatik ravishda maqsad ro'yxatiga qo'shing. Do'konlar, root va tizim vositalari hamda proksi klientlari har doim o'tkazib yuboriladi.</string>
+    <string name="ts_no_targets">Maqsadli ilovalar sozlanmagan</string>
+    <string name="ts_target_apps_count">%d ta ilova sozlangan</string>
+    <string name="ts_target_apps_empty_description">Hech qanday ilova qidiruvingiz yoki konfiguratsiyangizga mos kelmaydi</string>
+    <string name="ts_import_target_list">Maqsad ro'yxatini import qilish</string>
+    <string name="ts_import_target_list_summary">target.txt ni fayldan import qilish</string>
+    <string name="ts_invalid_patch_date">Yaroqsiz sana formati. YYYY-MM-DD dan foydalaning</string>
+    <string name="ts_target_list_imported">Maqsad ro'yxati import qilindi</string>
+    <string name="ts_target_list_invalid">Maqsad ro'yxati rad etildi yaqinida: %s</string>
+    <string name="ts_failed">Muvaffaqiyatsiz: %s</string>
+    <string name="ts_file_too_large">Fayl juda katta</string>
+    <string name="ts_write_failed">Sozlamalarga saqlab bo'lmadi</string>
+    <string name="ts_footer_body">Keybox avtomatik ravishda olinadi va yaroqli saqlanadi. Bekor qilish holati har 24 soatda tekshiriladi va joriy keybox bekor qilingan yoki to'xtatilgan bo'lsa, rasmiy manbadan yangi keybox olinadi.\n\nQo'lda sozlash uchun:\n1. Avtomatik yuklab olish uchun "Eng so'nggi keybox ni olish" ni bosing yoki ishonchli manbadan o'zingiznikini import qiling.\n2. "Maqsadli ilovalarni boshqarish" ni oching va yaxlitlik tekshiruvlarini talab qiladigan ilovalarni tanlang.\n3. Qurilmangizda ishlaydigan TEE bo'lsa, maqsad rejimini "Leaf" ga sozlang; aks holda Auto da qoldiring.\n4. Play Integrity holatini qayta tekshiring.\n\nEslatma: Agar yaroqli eng so'nggi keybox mavjud bo'lmasa, avtomatik olish 24 soatga to'xtatiladi va qayta urinadi. Yangisini import qilishdan oldin har doim mavjud keybox ni o'chiring.</string>
+    <string name="ts_patch_date_hint" translatable="false">masalan 2026-07-05, YYYY-MM-05, YYYY-MM-DD, today yoki paketga xos bloklar</string>
+    <string name="ts_patch_resolves_to" translatable="false">%1$s ga yechiladi</string>
+    <string name="ts_patch_stale_warning">%1$s (eskirgan, 12+ oy oldin)</string>
+    <string name="ts_security_patch">Xavfsizlik patch sanasi</string>
+    <string name="ts_no_patch">O'rnatilmagan (qurilma standartidan foydalanilmoqda)</string>
+    <string name="ts_mode_auto">Avto</string>
+    <string name="ts_mode_leaf">Leaf</string>
+    <string name="ts_mode_cert">Cert</string>
+    <string name="ts_mode_skip">O'tkazib yuborish</string>
+    <string name="ts_verification_mode">Tekshirish rejimi</string>
+    <string name="ts_verification_mode_auto">Avto</string>
+    <string name="ts_verification_auto_count">%1$d avto</string>
+    <string name="ts_verification_cert_count">%1$d cert</string>
+    <string name="ts_verification_leaf_count">%1$d leaf</string>
+    <string name="ts_verification_skip_count">%1$d o'tkazib yuborish</string>
+    <string name="ts_fetch_keybox">Eng so'nggi keybox ni olish</string>
+    <string name="ts_fetch_keybox_summary">Keybox ni Evolution X serverlaridan yuklab olish</string>
+    <string name="ts_fetch_keybox_fetching">Keybox olinmoqda…</string>
+    <string name="ts_fetch_keybox_success">Eng so'nggi keybox muvaffaqiyatli olindi</string>
+    <string name="ts_fetch_keybox_failed">Olish muvaffaqiyatsiz: %s</string>
+    <string name="ts_fetch_keybox_same_file">Keybox allaqachon yangilangan</string>
+    <string name="ts_fetch_keybox_blocked">Keyboxingiz yaroqli — olish kerak emas</string>
+    <string name="ts_fetch_keybox_last_fetched">Oxirgi olingan: %1$s</string>
+    <string name="ts_fetch_keybox_auto_replaced">Keybox avtomatik ravishda yaroqli biri bilan almashtirildi</string>
+    <string name="ts_fetch_keybox_no_valid_found">Hali yaroqli keybox mavjud emas, ertaga qayta uriniladi</string>
+
+    <!-- Keybox ma'lumot qatori -->
+    <string name="ts_chain_invalid_title">Yaroqsiz sertifikat zanjiri</string>
+    <string name="ts_chain_invalid_message">Keybox sertifikat zanjiri yaroqsiz yoki tekshirib bo'lmadi. U buzilgan yoki o'zgartirilgan bo'lishi mumkin. Uni eng so'nggi keybox bilan almashtirmoqchimisiz?</string>
+    <string name="ts_expiring_soon_title">Keybox tez orada muddati tugaydi</string>
+    <string name="ts_expiring_soon_message">Bu keybox sertifikati %1$s da muddati tugaydi. Hozirda yaxlitlikdan o'tadi, lekin muddat tugagandan keyin ishlamaydi. Uni hozir eng so'nggi keybox bilan almashtirasizmi?</string>
+    <string name="ts_expiry_unknown">noma'lum muddat</string>
+    <string name="ts_untrusted_root_title">Tan olinmagan keybox ildizi</string>
+    <string name="ts_untrusted_root_message">Bu keybox Evolution X tomonidan tan olinmagan organga asoslangan sertifikat zanjiriga ega. Ba'zi qurilmalarda kuchli yaxlitlikdan o'tishi mumkin. Uni o'rnatilgan holda qoldirasizmi yoki eng so'nggi keybox bilan almashtirasizmi?</string>
+    <string name="ts_untrusted_root_keep">Qoldirish</string>
+    <string name="ts_untrusted_root_replace">Almashtirish</string>
+
+    <!-- Bekor qilish holati -->
+    <string name="ts_revocation_expiring_soon">Keybox tez orada muddati tugaydi — ko'rib chiqish uchun bosing</string>
+    <string name="ts_revocation_chain_invalid">Sertifikat zanjiri yaroqsiz — almashtirish uchun bosing</string>
+    <string name="ts_revocation_untrusted_root">Keybox zanjirida tan olinmagan ildiz bor — hali ham yaxlitlikdan o'tishi mumkin</string>
+    <string name="ts_revocation_status">Bekor qilish holatini tekshirish</string>
+    <string name="ts_revocation_checking">Bekor qilish holati tekshirilmoqda…</string>
+    <string name="ts_revocation_no_keybox">Keybox o'rnatilmagan</string>
+    <string name="ts_revocation_valid">Google bekor qilish ro'yxatida yo'q</string>
+    <string name="ts_revocation_revoked">Bekor qilingan%s</string>
+    <string name="ts_revocation_suspended">To'xtatilgan%s</string>
+    <string name="ts_revocation_error">Tekshiruv muvaffaqiyatsiz: %s</string>
+    <string name="ts_revocation_last_checked">Oxirgi tekshirilgan: %1$s</string>
+    <string name="ts_revocation_not_yet_checked">Hali tekshirilmagan — hozir tekshirish uchun bosing</string>
+
+    <!-- Yangi avto-almashtirish tetiklari uchun toastlar -->
+    <string name="ts_chip_valid">Yaroqli</string>
+    <string name="ts_chip_expiring">Muddati tugayapti</string>
+    <string name="ts_chip_invalid">Yaroqsiz zanjir</string>
+    <string name="ts_chip_unknown_root">Noma'lum ildiz</string>
+    <string name="ts_chip_checking">Tekshirilmoqda</string>
+    <string name="ts_chip_unchecked">Tekshirilmagan</string>
+    <string name="ts_fetch_keybox_revoked_refetch">Keybox bekor qilindi, yangiroq biri olinmoqda…</string>
+    <string name="ts_fetch_keybox_suspended_refetch">Keybox to'xtatildi, yangiroq biri olinmoqda…</string>
+
+    <!-- Fon rasmi uslublari -->
+    <string name="wallpaper_styles_title">Fon rasmi uslublari</string>
+    <string name="wallpaper_settings_summary">Fon rasmi uslublari va effektlarini sozlash</string>
+    <string name="wallpaper_blur_title">Xiralashtirish effekti</string>
+    <string name="wallpaper_blur_filter">Xiralashtirish turi</string>
+    <string name="wallpaper_effects_title">Vizual effektlar</string>
+    <string name="wallpaper_effect_type_title">Effekt turi</string>
+    <string name="wallpaper_effect_target_title">Effektni qo'llash</string>
+    <string name="wallpaper_dim_title">Xiralashtirish effekti</string>
+    <string name="wallpaper_dim_level_title">Xiralashtirish darajasi</string>
+    <string name="glass_blur">Shisha xiralashishi</string>
+    <string name="frosted_blur">Qirovlangan xiralashish</string>
+    <string name="wallpaper_dim_level_summary">Fon rasmi xiralashtirish darajasini sozlang</string>
+    <string name="wallpaper_styles_footer">Fon rasmi uslublari samarali ishlashi uchun qulflangan ekran va bosh sahifa fon rasmlarini alohida sozlang. Bir xil rasmni ishlatish yaxshi, lekin uni ikkalasiga bir vaqtda qo'llashdan saqlaning. Xiralashtirish yoki xiralashtirish uslublari uchun "Ikkalasi" variantini ishlatganda bu talab qilinmaydi.</string>
+    <string name="wallpaper_performance_warning">⚠ Ishlash ogohlantirmasi: Bu effektlar resurs talab qiladi va past darajali qurilmalarda ishlashga ta'sir qilishi mumkin. Effektlar eski telefonlarda kechikish, batareya sarfi yoki qotishga olib kelishi mumkin.</string>
+    <string name="wallpaper_saturation_title">To'yinganlik darajasi</string>
+    <string name="wallpaper_saturation_summary">Rang intensivligini kuchaytirish yoki kamaytirish</string>
+    <string name="wallpaper_pixelation_size_title">Piksellar o'lchami</string>
+    <string name="wallpaper_pixelation_size_summary">Katta qiymatlar ko'proq pikselli ko'rinish beradi</string>
+    <string name="wallpaper_vignette_intensity_title">Vignette intensivligi</string>
+    <string name="wallpaper_vignette_intensity_summary">Chetlar qorong'uligi</string>
+    <string name="wallpaper_posterize_levels_title">Posterize darajalari</string>
+    <string name="wallpaper_posterize_levels_summary">Rang chuqurligini kamaytirish</string>
+
+    <!-- Fon rasmi Glymps -->
+    <string name="lock_glymps_title">Fon rasmi Glymps</string>
+    <string name="lock_glymps_enable_summary">Ekran yoqilganda har safar fon rasmini o'zgartirish</string>
+    <string name="lock_glymps_wallpaper_target_title">Fon rasmini qo'llash</string>
+    <string name="lock_glymps_source_category">Fon rasmi manbasi</string>
+    <string name="lock_glymps_source_title">Fon rasmi manbasi</string>
+    <string name="lock_glymps_custom_urls_title">Maxsus URL manzillarini boshqarish</string>
+    <string name="lock_glymps_custom_urls_summary">Maxsus fon rasmi URL manzillarini qo'shish yoki olib tashlash</string>
+    <string name="lock_glymps_folder_title">Mahalliy papka</string>
+    <string name="lock_glymps_folder_summary">Papa joylashuvi va fon rasmlari sonini ko'rish (maksimal 10 ta fon rasmi)</string>
+    <string name="lock_glymps_download_category">Yuklab olish sozlamalari</string>
+    <string name="lock_glymps_wifi_only_title">Faqat Wi-Fi</string>
+    <string name="lock_glymps_wifi_only_summary">Fon rasmlarini faqat Wi-Fi ga ulangan holda yuklab olish</string>
+    <string name="lock_glymps_cache_size_title">Kesh o'lchami</string>
+    <string name="lock_glymps_cache_size_summary">Oldindan yuklab olinadigan fon rasmlari soni</string>
+    <string name="lock_glymps_advanced_category">Kengaytirilgan</string>
+    <string name="lock_glymps_clear_cache_title">Keshni tozalash</string>
+    <string name="lock_glymps_clear_cache_summary">Barcha keshlangan fon rasmlarini olib tashlash</string>
+    <string name="lock_glymps_folder_dialog_title">Mahalliy fon rasmi papkasi</string>
+    <string name="lock_glymps_folder_missing_message">Papa hali mavjud emas.\n\nJoylashuv: %1$s\n\nUni yaratmoqchimisiz?</string>
+    <string name="lock_glymps_folder_create">Papka yaratish</string>
+    <string name="lock_glymps_folder_created">Papka yaratildi: %1$s</string>
+    <string name="lock_glymps_folder_create_failed">Papka yaratib bo'lmadi</string>
+    <string name="lock_glymps_folder_info_message">Papka joylashuvi: %1$s\n\nTopilgan fon rasmlari: %2$d\n\nQo'llab-quvvatlanadigan formatlar: JPG, PNG, WEBP\n\nFon rasmlaringizni shu papkaga joylashtiring va ular tasodifiy ishlatiladi.</string>
+    <string name="lock_glymps_custom_urls_dialog_title">Maxsus fon rasmi URL manzillari</string>
+    <string name="lock_glymps_custom_urls_dialog_message">To'g'ridan-to'g'ri rasm URL manzillarini kiriting, har qatorga bitta</string>
+    <string name="lock_glymps_custom_urls_hint">https://example.com/image1.jpg\nhttps://example.com/image2.png</string>
+    <string name="lock_glymps_custom_urls_saved">Maxsus URL manzillari saqlandi</string>
+    <string name="lock_glymps_clear_cache_dialog_title">Keshni tozalash</string>
+    <string name="lock_glymps_clear_cache_dialog_message">Bu barcha keshlangan fon rasmlarini o'chiradi va ular qayta yuklab olinadi. Davom etilsinmi?</string>
+    <string name="lock_glymps_clear_cache_confirm">Tozalash</string>
+    <string name="lock_glymps_cache_cleared">Kesh tozalandi. Yangi fon rasmlari yuklab olinadi.</string>
+    <string name="lock_glymps_behavior_category">Xatti-harakat</string>
+    <string name="lock_glymps_change_on_title">Fon rasmini o'zgartirish</string>
+    <string name="lock_glymps_change_on_summary">Fon rasmini qachon o'zgartirish kerak</string>
+    <string name="lock_glymps_timer_interval_title">Taymer oralig'i</string>
+    <string name="lock_glymps_timer_interval_summary">Fon rasmini avtomatik qanchalik tez-tez o'zgartirish</string>
+    <string name="lock_glymps_footer_title">Ma'lumot</string>
+    <string name="lock_glymps_footer_text">📁 Mahalliy papka: /sdcard/Glymps\n\n⚠ Past darajali qurilmalar biroz kechikishni boshdan kechirishi mumkin.\n\n🎨 Maslahat: Barqaror ranglar uchun Monet sozlamalarida maxsus urg'u rangidan foydalaning.</string>
+    <string name="lock_glymps_preview_title">Fon rasmi ko'rinishi</string>
+    <string name="lock_glymps_preview_summary">Joriy qulflangan ekran va bosh sahifa fon rasmlari</string>
+    <string name="lock_glymps_lock_screen">Qulflangan ekran</string>
+    <string name="lock_glymps_home_screen">Bosh sahifa</string>
+    <string name="lock_glymps_apply_now">Yangi fon rasmini qo'llash</string>
+    <string name="lock_glymps_applying">Qo'llanilmoqda…</string>
+    <string name="lock_glymps_lock_preview_desc">Qulflangan ekran fon rasmi ko'rinishi</string>
+    <string name="lock_glymps_home_preview_desc">Bosh sahifa fon rasmi ko'rinishi</string>
+
+    <!-- Video fon rasmi -->
+    <string name="video_wallpaper_category">Fon rasmi sozlash</string>
+    <string name="video_wallpaper_category_title">Video fon rasmi</string>
+    <string name="video_wallpaper_category_summary">Animatsiyali fon rasmlarini o'rnatish (MP4, GIF, WebP)</string>
+
+    <!-- Gradient uslublari -->
+    <string name="gradient_settings_title">Gradientlarni sozlash</string>
+    <string name="gradient_settings_summary">Turli tizim elementlariga gradient ranglarini qo'llash</string>
+    <string name="gradient_elements_category">Tizim elementlari</string>
+    <string name="gradient_colors_category">Gradient ranglari</string>
+    <string name="qs_tile_gradient_title">QS plitkalari gradienti</string>
+    <string name="qs_tile_gradient_summary">QS plitkalari uchun gradient fonlarini yoqish</string>
+    <string name="qs_brightness_slider_gradient_title">QS yorqinlik slayderi gradienti</string>
+    <string name="qs_brightness_slider_gradient_summary">QS yorqinlik slayderi uchun gradient fonlarini yoqish</string>
+    <string name="volume_slider_gradient_title">Ovoz slayderi gradienti</string>
+    <string name="volume_slider_gradient_summary">Ovoz slayderi uchun gradient fonlarini yoqish</string>
+    <string name="custom_gradient_color_mode_title">Gradient rang rejimi</string>
+    <string name="custom_gradient_color_mode_auto">Avto rejim</string>
+    <string name="custom_gradient_color_mode_custom">Maxsus rejim</string>
+    <string name="custom_gradient_start_color_title">Gradient boshlang'ich rangi</string>
+    <string name="custom_gradient_end_color_title">Gradient yakuniy rangi</string>
+    <string name="custom_gradient_angle_title">Gradient burchagi</string>
+    <string name="custom_gradient_angle_summary">Gradientni soat yo'nalishiga teskari aylantiradi. 0° da boshdan oxiriga, slayderlar uchun to'ldirish yo'nalishi bo'ylab oqadi</string>
+
+    <!-- Liquid Glass -->
+    <string name="liquid_glass_title">Liquid Glass</string>
+    <string name="liquid_glass_summary">Xiralashtirilgan sirtlarni yoritilgan qirrasi bilan shisha sifatida chizish</string>
+    <string name="liquid_glass_use_title">Liquid Glass dan foydalanish</string>
+    <string name="liquid_glass_use_summary">Tizimning qirovlangan sirtlarini, masalan Dynamic Island kartalarini, shishaga aylantirish</string>
+    <string name="liquid_glass_use_summary_no_blur">Tezkor sozlamalar ostida soya xiralashishi kerak</string>
+    <string name="liquid_glass_style_title">Uslub</string>
+    <string name="liquid_glass_style_ios">iOS</string>
+    <string name="liquid_glass_style_coloros">ColorOS</string>
+    <string name="liquid_glass_style_summary">%s shisha sirtlar uchun ko'rinish. ColorOS soyasi o'z almashtirgichiga ega, ColorOS tajribasi ostida</string>
+    <string name="liquid_glass_refraction_title">Sinish</string>
+    <string name="liquid_glass_refraction_summary">Shisha qirrasi undan keyinroq narsalarni qanchalik bukadi</string>
+    <string name="liquid_glass_slider_style_title">Slayder ranglari</string>
+    <string name="liquid_glass_slider_style_theme">Mavzu</string>
+    <string name="liquid_glass_slider_style_ios">iOS</string>
+    <string name="liquid_glass_shade_category">Soya</string>
+    <string name="liquid_glass_dual_tone_title">Ikki ohangli soya</string>
+    <string name="liquid_glass_dual_tone_summary">Bildirishnomalar ortiga xira rang, shunda ular Tezkor sozlamalardan ajralib turadi</string>
+    <string name="liquid_glass_tab_bars_category">Ilovalarda</string>
+    <string name="liquid_glass_tab_bars_title">Shisha tab panellari</string>
+    <string name="liquid_glass_tab_bars_summary">Ilovalarning pastki panellarini iOS uslubidagi shisha kapsula sifatida suzdirish</string>
+    <string name="liquid_glass_tab_bars_apps_title">Ilovalarni tanlash</string>
+    <string name="liquid_glass_tab_bars_apps_summary">Ilova uchun shishani o'chirish yoki uning kontentini panel ostida ishlatish</string>
+    <string name="liquid_glass_tab_bar_mode_off">O'chiq</string>
+    <string name="liquid_glass_tab_bar_mode_glass">Shisha</string>
+    <string name="liquid_glass_tab_bar_mode_float">Suzuvchi</string>
+
+    <!-- ColorOS tajribasi -->
+    <string name="coloros_experience_title">ColorOS tajribasi</string>
+    <string name="coloros_experience_summary">ColorOS uslubidagi chiroqlar va harakat</string>
+    <string name="coloros_experience_all_title">Barcha ColorOS xususiyatlaridan foydalanish</string>
+    <string name="coloros_experience_all_summary">Quyidagi har bir qismni bir vaqtda yoqish yoki o'chirish</string>
+    <string name="coloros_experience_media_title">Media chiroqlari</string>
+    <string name="coloros_experience_media_summary">Orolda yonish, media karta yorug'ligi va izlash chizig'i yorug'ligi</string>
+    <string name="coloros_experience_shade_title">Soya</string>
+    <string name="coloros_experience_shade_summary">Liquid Glass uslubidan qat'i nazar, soya ortiga ColorOS shishasi va ColorOS bildirishnoma kartalari</string>
+    <string name="coloros_experience_volume_title">Ovoz paneli</string>
+    <string name="coloros_experience_volume_summary">ColorOS uslubidagi shisha ovoz slayderlari</string>
+    <string name="coloros_experience_mobile_icons_title">Mobil ikonkalar</string>
+    <string name="coloros_experience_mobile_icons_summary">Holat panelida ColorOS uslubidagi signal chiziqlari va tarmoq turi yozuvi</string>
+    <string name="coloros_experience_lockscreen_glass_title">Qulflangan ekran shishasi</string>
+    <string name="coloros_experience_lockscreen_glass_summary">ColorOS uslubidagi shisha qulf ikonkasi va yorliqlar</string>
+
+    <!-- Ovoz paneli uslubi -->
+    <string name="volume_panel_style_title">Ovoz paneli uslubi</string>
+    <string name="volume_panel_style_summary">Ovoz paneli ko'rinishi</string>
+    <string name="volume_panel_style_stock">Stock</string>
+    <string name="volume_panel_style_expandable">Kengaytiriladigan</string>
+    <string name="volume_panel_style_oneui">One UI</string>
+    <string name="volume_panel_style_myui">MyUI</string>
+    <string name="volume_panel_style_coloros">ColorOS</string>
+
+    <!-- Shriftlar -->
+    <string name="font_styles_title">Shrift uslublari</string>
+    <string name="font_styles_summary">Tizim shrifti uslubini o'zgartirish</string>
+    <string name="font_preview_dialog_title">Shrift ko'rinishi</string>
+    <string name="font_preview_quote">Qo'rquv innovatsiya dushmanidir.</string>
+    <string name="add_font">Shrift qo'shish</string>
+    <string name="font_applied">Qo'llanildi</string>
+    <string name="font_applying">Qo'llanilmoqda…</string>
+    <string name="font_tab_emoji">Emoji</string>
+    <string name="font_filter_all">Barchasi</string>
+    <string name="font_filter_sans">Sans</string>
+    <string name="font_filter_serif">Serif</string>
+    <string name="font_filter_display">Display</string>
+    <string name="font_filter_script">Script</string>
+    <string name="font_filter_mono">Mono</string>
+    <string name="font_filter_handwriting">Qo'lyozma</string>
+    <string name="font_online_title">Google Fonts</string>
+    <string name="font_online_search">Shriftlarni qidirish</string>
+    <string name="font_online_loading">Shriftlar yuklanmoqda…</string>
+    <string name="font_online_error">Shrift ro'yxatini yuklab bo'lmadi. Aloqangizni tekshiring.</string>
+    <string name="font_online_retry">Qayta urinish</string>
+    <string name="font_online_empty">Qidiruvingizga mos shrift yo'q</string>
+    <string name="font_filter_saved">Saqlandi</string>
+    <string name="font_online_sort_popular">Mashhur</string>
+    <string name="font_online_sort_az">A–Z</string>
+    <string name="font_online_save">Oflayn foydalanish uchun saqlash</string>
+    <string name="font_online_unsave">Saqlanganlardan olib tashlash</string>
+    <string name="font_online_save_failed">Shriftni saqlab bo'lmadi</string>
+    <string name="font_online_saved_marker">Saqlandi</string>
+    <string name="font_online_saved_empty">Hali hech narsa saqlanmagan. Shriftni tanlang va shu uslubni ushbu qurilmada saqlab qolish uchun "Oflayn foydalanish uchun saqlash" ni bosing.</string>
+    <string name="font_online_progress">%1$d%%</string>
+    <string name="font_online_style_italic">%1$s Kursiv</string>
+    <!-- Ikki harf, katta va kichik, shrift shaklini ko'rsatadi; skriptingizdan foydalaning -->
+    <string name="font_sample_glyphs">Aa</string>
+    <string name="font_sample_hint">O'z matningizni sinab ko'ring</string>
+    <string name="font_sample_clear">Matnni tozalash</string>
+    <string name="font_default">Standart</string>
+    <string name="font_install_message">Bu shrift boshqasini tanlamaguningizcha tizim va ilova matni uchun ishlatiladi. Faqat shu faylning uslubi o'rnatiladi, shuning uchun qalin va kursiv matn undan hosil qilinadi. Shrift uslubi Standart ga qaytadi va uni hamma joyda qo'llash uchun qayta yuklash kerak.</string>
+    <string name="font_error_updater_disabled">Maxsus shriftlar ushbu qurilmada mavjud emas. Ularga yadro va ma'lumotlar bo'limida fs-verity qo'llab-quvvatlashi kerak.</string>
+    <string name="font_error_invalid_file">Bu fayl tizim ishlatishi mumkin bo'lgan shrift emas. Faqat %1$d MB gacha bo'lgan .ttf va .otf shriftlari ishlaydi.</string>
+    <string name="font_error_invalid_name">Bu shriftning PostScript nomi yo'q, shuning uchun tizim uni ro'yxatga ola olmaydi.</string>
+    <string name="font_error_downgrading">Tizimda allaqachon bu shriftning yangiroq versiyasi mavjud.</string>
+    <string name="font_error_verification">Tizim shrift faylini fs-verity bilan himoya qila olmadi, shuning uchun u o'rnatilmadi.</string>
+    <string name="font_error_storage">Tizim shriftni saqlay olmadi. Bo'sh xotira borligini tekshirib, qayta urinib ko'ring.</string>
+    <string name="font_error_unreadable">Bu shrift faylini o'qib bo'lmadi. Shriftlar %1$d MB gacha bo'lgan .ttf yoki .otf fayllari bo'lishi kerak.</string>
+    <string name="font_install_failed">Shriftni o'rnatib bo'lmadi (xatolik %1$d)</string>
+    <string name="font_apply_systemui_message">Ilovalar darhol %1$s ga o'tadi. Holat paneli, qulflangan ekran va tezkor sozlamalar SystemUI qayta ishga tushgandan keyin o'tadi.</string>
+    <string name="font_apply_reboot_message">Bu maxsus shriftingizni olib tashlaydi va %1$s ga o'tadi. Har bir ilova yangi shriftdan foydalanishi uchun qayta yuklash kerak.</string>
+    <string name="font_apply_restart_now">Qo'llash va SystemUI ni qayta ishga tushirish</string>
+    <string name="font_apply_restart_later">Qo'llash, keyinroq qayta ishga tushirish</string>
+    <string name="font_apply_reboot_now">Qo'llash va qayta yuklash</string>
+    <string name="font_apply_reboot_later">Qo'llash, keyinroq qayta yuklash</string>
+    <string name="font_pending_systemui_title">Tugatish uchun SystemUI ni qayta ishga tushiring</string>
+    <string name="font_pending_reboot_title">Tugatish uchun qayta yuklang</string>
+    <string name="font_pending_systemui_body">Ilovalar allaqachon %1$s dan foydalanmoqda. Holat paneli, qulflangan ekran va tezkor sozlamalar SystemUI qayta ishga tushgandan keyin o'tadi.</string>
+    <string name="font_pending_reboot_body">Qayta yuklashdan keyin %1$s hamma joyda ishlatiladi.</string>
+    <string name="font_pending_systemui_action">SystemUI ni qayta ishga tushirish</string>
+    <string name="font_summary_pending_systemui">%1$s · SystemUI qayta ishga tushirish kutilmoqda</string>
+    <string name="font_summary_pending_reboot">%1$s · qayta yuklash kutilmoqda</string>
+    <string name="font_replace">Shriftni almashtirish</string>
+    <string name="font_remove">Shriftni olib tashlash</string>
+    <string name="sound_preview_play">Ko'rinishni ijro etish</string>
+    <string name="sound_preview_stop">Ko'rinishni to'xtatish</string>
+    <string name="reboot_required_custom_font_title">Maxsus shrift uchun qayta yuklash talab qilinadi</string>
+    <string name="toast_failed_apply_font">Shriftni qo'llab bo'lmadi</string>
+    <string name="toast_invalid_font_file">Yaroqsiz shrift fayli</string>
+    <string name="add_emoji_font">Emoji shrifti qo'shish</string>
+    <string name="emoji_preview_dialog_title">Emoji ko'rinishi</string>
+    <string name="emoji_preview_sample" translatable="false">😀 🎉 ❤️ 👍🏽 🏳️‍🌈</string>
+    <string name="emoji_preview_coverage">Bu shriftdagi eng yangi emoji (Unicode 15 va 16): %2$d dan %1$d</string>
+    <string name="toast_failed_apply_emoji">Emoji shriftini qo'llab bo'lmadi</string>
+    <string name="toast_emoji_updater_disabled">Bu qurilmada shrift yangilanishlari o'chirilgan</string>
+    <string name="toast_invalid_emoji_file">Yaroqsiz emoji shrift fayli</string>
+    <string name="toast_emoji_not_installed">Avval maxsus emoji shriftini qo'shing</string>
+    <string name="toast_emoji_busy">Boshqa emoji o'zgarishi hali ishlayapti</string>
+    <string name="emoji_restart_title">Emoji ni qo'llash uchun qayta ishga tushiring</string>
+    <string name="emoji_restart_message">Bu emoji tizim shriftidan foydalanadigan har bir ilovada tizim emoji ni almashtiradi. Hozir qayta ishga tushirish SystemUI ni qayta ishga tushiradi va barcha ishlayotgan ilovalarni yopadi, shunda ular yangi emoji ni oladi. Keyinroq qayta ishga tushirsangiz, har bir ilova keyingi marta ishga tushganda o'tadi.</string>
+    <string name="emoji_restart_now">Hozir qayta ishga tushirish</string>
+    <string name="emoji_pending_title">Emoji ni qo'llash uchun qayta ishga tushiring</string>
+    <string name="emoji_pending_body">%1$s SystemUI va har bir ilovada qayta ishga tushganda tizim emoji ni almashtiradi. Hozir qayta ishga tushirish barcha ishlayotgan ilovalarni yopadi.</string>
+    <string name="emoji_apps_reset">Uchinchi tomon ilovalarini qaytarish</string>
+    <string name="emoji_apps_reset_short">Ilovalarni qaytarish</string>
+    <string name="emoji_apps_confirm">Bu emoji shriftingizni ilova ma'lumotlarida saqlangan har bir emoji shriftiga nusxalaydi, Facebook va Messenger ning o'zlarini yuklab olishini to'xtatadi, shu ilovalar va Gboard keshlarini tozalaydi, va Google Play xizmatlari shrift provayderini o'chiradi. Ta'sirlangan ilovalar majburan to'xtatiladi. Shu ilovalar yangilangandan keyin yana ishga tushiring.</string>
+    <string name="emoji_apps_reset_button">Qaytarish</string>
+    <string name="emoji_apps_restore">Uchinchi tomon ilovalarini tiklash</string>
+    <string name="emoji_apps_restore_short">Ilovalarni tiklash</string>
+    <string name="emoji_apps_restore_confirm">Agar Gboard, Facebook yoki Messenger kabi ilovalar hali ham olib tashlangan shriftning emoji sini ko'rsatsa, bu ilova ma'lumotlarida saqlangan har bir emoji shriftini o'chiradi, shunda har bir ilova o'zini qayta oladi. Facebook va Messenger ga o'zlarini qayta yuklab olishga ruxsat beradi, shu ilovalar va Gboard keshlarini tozalaydi, va Google Play xizmatlari shrift provayderini qayta yoqadi. Ta'sirlangan ilovalar majburan to'xtatiladi.</string>
+    <string name="emoji_apps_restore_button">Tiklash</string>
+    <string name="emoji_apps_restored">Nusxalangan emoji shriftiga ega ilovalar endi o'zlarini qayta oladi.</string>
+    <plurals name="emoji_apps_done">
+        <item quantity="one">Ilova ma'lumotlarida %1$d emoji shrifti almashtirildi. Yuklab olinadigan emoji dan foydalanadigan ilovalar endi tizim emoji siga qaytadi.</item>
+        <item quantity="other">Ilova ma'lumotlarida %1$d emoji shrifti almashtirildi. Yuklab olinadigan emoji dan foydalanadigan ilovalar endi tizim emoji siga qaytadi.</item>
+    </plurals>
+    <string name="theme_customization_icon_pack_title">Tizim ikonka to'plami</string>
+    <string name="theme_customization_icon_pack_summary">Maxsus ikonka to'plami uslubini sozlang</string>
+
+    <!-- Haqida -->
+    <string name="about_info">Evolution X Google Pixel tajribasini qo'shimcha sozlash bilan takrorlashga intiladigan maxsus Android ROM. LineageOS loyihasiga asoslangan.</string>
+    <string name="about_website_title">Veb-sayt</string>
+    <string name="about_website_summary">Yangilanishlar uchun saytimizga tashrif buyuring</string>
+    <string name="about_x_title" translatable="false">X</string>
+    <string name="about_x_summary">Eng so'nggi yangiliklarimizni X da kuzatib boring</string>
+    <string name="about_discord_title" translatable="false">Discord</string>
+    <string name="about_discord_summary">Discord da biz bilan suhbatlashing</string>
+    <string name="about_github_title" translatable="false">GitHub</string>
+    <string name="about_github_summary">GitHub da kodimizni ko'rib chiqing</string>
+    <string name="about_founders_title">Asoschilar</string>
+    <string name="about_team_members_title">Jamoa a'zolari</string>
+    <string name="about_remembering_title">Xotirlash</string>
+    <string name="about_founder_3_title" translatable="false">Akito Mizukito</string>
+    <string name="about_founder_3_summary" translatable="false">Ham-asoschi / Loyiha menejeri</string>
+    <string name="about_member_1_title" translatable="false">TechPanelGM</string>
+    <string name="about_member_1_summary" translatable="false">Loyiha menejeri / Qo'llab-quvvatlovchi</string>
+    <string name="about_member_2_title" translatable="false">Aidan Warner</string>
+    <string name="about_member_2_summary" translatable="false">Infrastruktura menejeri</string>
+    <string name="about_member_3_title" translatable="false">Onelots</string>
+    <string name="about_member_3_summary" translatable="false">Qo'llab-quvvatlovchi munosabatlari / Qo'llab-quvvatlovchi</string>
+    <string name="about_member_4_title" translatable="false">Manidweep</string>
+    <string name="about_member_4_summary" translatable="false">Qo'llab-quvvatlovchi munosabatlari / Qo'llab-quvvatlovchi</string>
+    <string name="about_member_5_title" translatable="false">Apelete Seketeli</string>
+    <string name="about_member_5_summary" translatable="false">Qo'llab-quvvatlovchi (2025–2026)</string>
+    <string name="about_current_maintainers_title">Joriy qo'llab-quvvatlovchilar</string>
+    <string name="about_current_maintainers_loading_summary">OTA dan joriy qo'llab-quvvatlovchilarni olish</string>
+    <string name="about_current_maintainers_empty_title">Faol qo'llab-quvvatlovchilar topilmadi</string>
+    <string name="about_current_maintainers_tap_to_view">Faol qo'llab-quvvatlovchilarni ko'rish uchun bosing</string>
+    <string name="about_current_maintainers_sheet_subtitle">%1$d faol qo'llab-quvvatlovchi</string>
+    <string name="about_current_maintainers_search_hint">Qo'llab-quvvatlovchilar yoki qurilmalarni qidirish…</string>
+    <string name="about_current_maintainers_no_results">Qidiruvingizga mos qo'llab-quvvatlovchi yo'q</string>
+    <string name="maintainer_link_forum">Forum</string>
+    <string name="about_donors_title">Homiy</string>
+    <string name="about_donors_summary">Evolution X ni davom ettirishga yordam beradigan insonlar</string>
+    <string name="about_donors_sheet_subtitle">Evolution X ni qo'llab-quvvatlaganingiz uchun tashakkur</string>
+    <string name="about_donors_empty">Homiy yuklab bo'lmadi</string>
+
+    <!-- O'zgarishlar jurnali -->
+    <string name="changelog_title">O'zgarishlar jurnali</string>
+    <string name="changelog_summary">ROM dagi o'zgarishlarni ko'rish</string>
+    <string name="changelog_error_no_official">Bu qurilma yoki yig'indi uchun rasmiy o'zgarishlar jurnali mavjud emas. Ko'proq ma'lumot uchun %1$s ga tashrif buyuring.</string>
+
+    <!-- Rang tanlash -->
+    <string name="color_picker_hex" translatable="false">HEX</string>
+    <string name="color_picker_argb" translatable="false">ARGB</string>
+    <string name="color_picker_reset">Standartga qaytarish</string>
+    <string name="color_picker_apply">Qo'llash</string>
+    <string name="color_picker_clock_title">Soat rangi</string>
+    <string name="color_picker_tab_preset">Oldindan o'rnatilgan</string>
+    <string name="color_picker_tab_image">Rasm</string>
+    <string name="color_picker_tab_custom">Maxsus</string>
+    <string name="color_picker_import_gallery">Galereyadan import qilish</string>
+    <string name="color_picker_import_image">Rasm import qilish</string>
+    <string name="color_picker_selected_color">Tanlangan rang</string>
+    <string name="color_picker_title_image">Rasmdan rang tanlash</string>
+    <string name="color_picker_title_wallpaper">Fon rasmdan rang tanlash</string>
+    <string name="color_picker_wallpaper_error">Fon rasmini yuklab bo'lmadi</string>
+    <string name="color_picker_hint_image">Rang tanlash uchun rasmni bosing</string>
+    <string name="color_picker_hint_wallpaper">Rang tanlash uchun fon rasmini bosing</string>
+    <string name="accent_color">Urg'u rangi</string>
+    <string name="notification_color">Bildirishnoma rangi</string>
+    <string name="wallpaper_color">Fon rasmi rangi</string>
+    <string name="rainbow_color">Kamalak</string>
+    <string name="custom_color">Maxsus rang</string>
+    <string name="custom_color_summary">Ba'zi soat uslublari uchun maxsus rang</string>
+
+    <!-- SystemUI qayta ishga tushirish dialogi -->
+    <string name="systemui_restart_title">SystemUI ni qayta ishga tushirish</string>
+    <string name="systemui_restart_message">O'zgarishlar kuchga kirishi uchun SystemUI ni qayta ishga tushirish talab qilinadi. Hozir qayta ishga tushirilsinmi?</string>
+    <string name="systemui_restart_not_now">Hozir emas</string>
+    <string name="systemui_restart_process">SystemUI qayta ishga tushirilmoqda…</string>
+
+    <!-- Birliklar -->
+    <string name="unit_hz">Hz</string>
+    <string name="unit_pixels" translatable="false">dp</string>
+    <string name="unit_seconds">soniya</string>
+
+    <!-- Umumiy amallar va yozuvlar -->
+    <string name="action_enable">Yoqish</string>
+    <string name="action_apply">Qo'llash</string>
+    <string name="action_delete">O'chirish</string>
+    <string name="action_import">Import qilish</string>
+    <string name="action_export">Eksport qilish</string>
+    <string name="action_yes">Ha</string>
+    <string name="action_reset">Qaytarish</string>
+    <string name="action_search_apps">Ilovalarni qidirish</string>
+    <string name="action_select_all">Barchasini tanlash</string>
+    <string name="action_deselect_unnecessary">Keraksizlarni tanlovdan chiqarish</string>
+    <string name="action_reboot_now">Hozir qayta yuklash</string>
+    <string name="action_add_installed">O'rnatilganlarni qo'shish</string>
+    <string name="show_system_apps">Tizim ilovalarini ko'rsatish</string>
+    <string name="hide_system_apps">Tizim ilovalarini yashirish</string>
+    <string name="default_value">Standart</string>
+    <string name="never">Hech qachon</string>
+    <string name="boot_animation_applied">Yuklash animatsiyasi qo'llanildi</string>
+    <string name="reboot_required_title">Qayta yuklash talab qilinadi</string>
+    <string name="action_later">Keyinroq</string>
+
+    <!-- Apparat tugmalari amallari (tugmalar, imo-ishoralar tomonidan umumiy) -->
+    <string name="hardware_keys_action_nothing">Amal yo'q</string>
+    <string name="hardware_keys_action_menu">Menyuni ochish/yopish</string>
+    <string name="hardware_keys_action_app_switch">So'nggi ilovalar</string>
+    <string name="hardware_keys_action_search">Qidiruv yordamchisi</string>
+    <string name="hardware_keys_action_voice_search">Ovozli qidiruv</string>
+    <string name="hardware_keys_action_in_app_search">Ilova ichida qidirish</string>
+    <string name="hardware_keys_action_launch_camera">Kamerani ishga tushirish</string>
+    <string name="hardware_keys_action_sleep">Ekranni o'chirish</string>
+    <string name="hardware_keys_action_last_app">So'nggi ilova</string>
+    <string name="hardware_keys_action_split_screen">Bo'lingan ekran</string>
+    <string name="hardware_keys_action_close_app">Ilovani to'xtatish</string>
+    <string name="hardware_keys_action_play_pause_music">Musiqa ijrosi/pauza</string>
+    <string name="hardware_keys_action_torch">Fonarikni almashtirish</string>
+    <string name="hardware_keys_action_screenshot">Ekran rasmini olish</string>
+    <string name="hardware_keys_action_partial_screenshot">Qisman ekran rasmini olish</string>
+    <string name="hardware_keys_action_volume_panel">Ovoz panelini almashtirish</string>
+    <string name="hardware_keys_action_clear_all_notifications">Barcha bildirishnomalarni tozalash</string>
+    <string name="hardware_keys_action_notifications_panel">Bildirishnoma panelini almashtirish</string>
+    <string name="hardware_keys_action_expand_qs_panel">Tezkor sozlamalarni kengaytirish</string>
+    <string name="hardware_keys_action_ringer_modes">Qo'ng'iroq rejimini o'zgartirish</string>
+    <string name="hardware_keys_action_power_menu">Quvvat menyusi</string>
+    <string name="hardware_keys_action_contextual_search">Circle to Search</string>
+    <string name="hardware_keys_action_silence_call">Kiruvchi qo'ng'iroqni ovozsiz</string>
+    <string name="hardware_keys_action_launch_app">Ilovani ochish</string>
+    <string name="launch_app_summary"><xliff:g id="app" example="Chrome">%1$s</xliff:g> ni ochish</string>
+    <string name="launch_app_shortcut_summary"><xliff:g id="app" example="Chrome">%1$s</xliff:g> ni ochish: <xliff:g id="shortcut" example="New tab">%2$s</xliff:g></string>
+    <string name="launch_app_no_selection">Ilova tanlanmagan</string>
+    <string name="launch_app_not_installed">Ilova o'rnatilmagan</string>
+    <string name="launch_app_shortcuts_a11y"><xliff:g id="app" example="Chrome">%1$s</xliff:g> yorliqlari</string>
+
+    <!-- Imo-ishoralar -->
+    <string name="three_fingers_swipe_title">Uch barmoqli surish</string>
+    <string name="shake_gestures_enabled_title">Silkitish imo-ishoralari</string>
+    <string name="shake_gestures_enabled_summary">Amallarni bajarish uchun qurilmangizni silkitin</string>
+    <string name="shake_gestures_action_title">Silkitish imo-ishorasi amali</string>
+    <string name="shake_gestures_intensity_title">Silkitish sezgirligi</string>
+    <string name="shake_gestures_intensity_summary">Silkitish aniqlash sezgirligini sozlang</string>
+    <string name="flashlight_on_call_title">Kiruvchi qo'ng'iroqda fonarikni miltillatish</string>
+    <string name="flashlight_on_call_disabled">O'chirilgan</string>
+    <string name="flashlight_on_call_ringer">Jingillaganda</string>
+    <string name="flashlight_on_call_no_ringer">Qo'ng'iroq ovozsiz bo'lganda</string>
+    <string name="flashlight_on_call_silent">To'liq ovozsiz bo'lganda (qo'ng'iroq yoki tebranish yo'q)</string>
+    <string name="flashlight_on_call_always">Har doim</string>
+    <string name="flashlight_on_call_ignore_dnd_title">Bezovta qilmang ni e'tiborsiz qoldirish</string>
+    <string name="flashlight_on_call_ignore_dnd_summary">Bezovta qilmang faol bo'lganda ham miltillatish</string>
+    <string name="flashlight_on_call_rate_title">Miltillash tezligi</string>
+
+    <!-- Quvvatlash animatsiyasi -->
+    <string name="charging_animation_title">Quvvatlash animatsiyasi</string>
+    <string name="charging_animation_summary">Qulflangan ekran yoki AOD da quvvatlanayotganda vizual effektlarni ko'rsatish</string>
+    <string name="charging_animation_style_title">Effekt turi</string>
+    <string name="charging_plug_animation_category_title">Ulash animatsiyasi</string>
+    <string name="charging_plug_animation_title">Ulash animatsiyasi</string>
+    <string name="charging_plug_theme_title">Ulash animatsiyasi mavzusi</string>
+    <string name="charging_plug_theme_summary">Qurilma ulanganida ko'rsatiladigan animatsiyani tanlang. Birini qo'llash yuqoridagi ulash animatsiyasini standartga qaytaradi.</string>
+    <string name="charging_preview_mode_lock">Qulflangan ekran</string>
+    <string name="charging_preview_mode_plug">Ulash</string>
+    <string name="charging_plug_default_hint">Standart ulash animatsiyasi qulflangan ekranda ijro etiladi va bu yerda ko'rsatilmaydi</string>
+    <string name="charging_plug_preview_label">Quvvatlanmoqda</string>
+    <string name="charging_ripple_opacity_title">To'lqin shaffofligi</string>
+    <string name="charging_ripple_opacity_summary">To'lqin to'lqini ko'rinishini sozlang</string>
+    <string name="charging_glow_intensity_title">Yonish intensivligi</string>
+    <string name="charging_glow_intensity_summary">Yonish va zarracha yorqinligini sozlang</string>
+    <string name="charging_arc_count_title">To'lqinlar soni</string>
+    <string name="charging_arc_count_summary">Nechta to'lqin ko'rinishini sozlang</string>
+    <string name="charging_appearance_category_title">Ko'rinish</string>
+    <string name="charging_color_mode_title">Rang rejimi</string>
+    <string name="charging_display_category_title">Ko'rsatish variantlari</string>
+    <string name="charging_show_on_lockscreen_title">Qulflangan ekranda ko'rsatish</string>
+    <string name="charging_show_on_lockscreen_summary">Qulflangan ekran ko'rinib turganda animatsiyani ko'rsatish</string>
+    <string name="charging_show_on_aod_title">Doimiy yoqilgan ekranda ko'rsatish</string>
+    <string name="charging_show_on_aod_summary">Ambient ekran rejimida animatsiyani ko'rsatish</string>
+
+    <!-- Emoji uslubi -->
+    <string name="emoji_style_title">Emoji uslubi</string>
+    <string name="emoji_style_stock">Stock</string>
+    <string name="emoji_custom_label">Maxsus: %1$s</string>
+    <string name="emoji_download_size">Yuklab olish · %1$s</string>
+    <string name="emoji_downloaded_size">Yuklab olindi · %1$s</string>
+    <string name="emoji_delete_download">Yuklamani o'chirish</string>
+    <string name="emoji_catalog_error">Onlayn emoji uslublarini yuklab bo'lmadi. Aloqangizni tekshiring.</string>
+    <string name="emoji_catalog_retry">Qayta urinish</string>
+    <string name="emoji_picker_footer">Emoji uslublari Evolution X mavzu repozitoriysidan yuklab olinadi va qurilmada saqlanadi, shuning uchun ular orasida qayta yuklamasdan almashishingiz mumkin. Shuningdek, masalan emoji Magisk modulidan (.ttf emoji shrifti, 128 MB gacha) o'zingiznikini qo'shishingiz mumkin (system/fonts/NotoColorEmoji.ttf). Shriftda yo'q emoji hali ham tizim emoji sidan keladi.</string>
+    <string name="font_picker_footer">Tizim tomonidan taqdim etilgan shrift uslublari birinchi bo'lib ko'rsatiladi. O'zingiznikini ishlatish uchun Shrift qo'shish ni bosing va %1$d MB gacha bo'lgan .ttf yoki .otf faylni tanlang, yoki Google Fonts dan yuklab oling. Maxsus shrift standart UI shriftlaridan foydalanadigan barcha tizim va ilova matni uchun ishlatiladi va uni hamma joyda qo'llash uchun qayta yuklash kerak.</string>
+    <string name="online_fonts_footer">Shriftlar Google Fonts dan keladi va bepul foydalanish uchun. Yuklab olish va ko'rib chiqish uchun birini bosing, chiplar bilan boshqa uslubni tanlang, so'ngra Qo'llash ni bosing. Faqat tanlangan uslub o'rnatiladi va uni hamma joyda qo'llash uchun qayta yuklash kerak.</string>
+    <string name="emoji_error_download">Emoji shriftini yuklab bo'lmadi. Aloqangizni tekshirib, qayta urinib ko'ring.</string>
+    <string name="emoji_error_checksum">Yuklab olingan emoji shrifti kutilgan faylga mos kelmadi. Keyinroq qayta urinib ko'ring.</string>
+    <string name="emoji_style_ios">iOS</string>
+    <string name="emoji_style_samsung">Samsung</string>
+    <string name="emoji_style_swiftui">SwiftUI</string>
+    <string name="emoji_style_facebook">Facebook</string>
+
+    <!-- Sozlamalar UI -->
+    <string name="settings_icon_title">Sozlamalar uslubi</string>
+    <string name="settings_icon_summary">Sozlamalar ilovasi UI uslubini sozlash</string>
+
+    <!-- Ovoz slayderi -->
+    <string name="qs_show_volume_slider_title">Slayder rejimi</string>
+    <string name="qs_show_volume_slider_hide">Faqat yorqinlik slayderi</string>
+    <string name="qs_show_volume_slider_both">Yorqinlik va ovoz slayderlari</string>
+    <string name="qs_show_volume_slider_below">Yorqinlik slayderi ostida ovoz slayderi</string>
+    <string name="qs_show_volume_slider_only">Faqat ovoz slayderi</string>
+    <string name="qs_show_ringer_mode_title">Qo'ng'iroq rejimi</string>
+    <string name="qs_show_ringer_mode_summary">Ovoz slayderi bilan qo'ng'iroq rejimi ikonkasini ko'rsatish</string>
+
+    <!-- Maxsus quvvat menyusi uslubi -->
+    <string name="global_actions_use_compose_dialog_title">Qayta ishlangan quvvat menyusi</string>
+    <string name="global_actions_use_compose_dialog_summary">Sozlanadigan, sudraladigan plitka joylashuviga ega yangi quvvat menyusidan foydalaning. Klassik quvvat menyusidan foydalanish uchun o'chiring.</string>
+    <string name="global_actions_advanced_reboot_title">Kengaytirilgan qayta yuklashdan foydalanish</string>
+    <string name="global_actions_advanced_reboot_summary">Kengaytirilgan qayta yuklashga imkon beradigan yangi dialogni ochadi</string>
+
+    <!-- Ekran rasmlari -->
+    <string name="screenshot_clipboard_only_title">Faqat vaqtinchalik xotiraga nusxalash</string>
+    <string name="screenshot_clipboard_only_summary">Ekran rasmini xotiraga saqlash o'rniga vaqtinchalik xotiraga nusxalash</string>
+    <string name="hide_status_bar_in_screenshot_title">Ekran rasmlarida holat panelini yashirish</string>
+    <string name="hide_status_bar_in_screenshot_summary">To'liq ekran rasmlaridan holat paneli hududini kesib olish</string>
+
+    <!-- Fon rasmi masshtabi -->
+    <string name="wallpaper_zoom_title">Fon rasmi masshtabi</string>
+    <string name="wallpaper_zoom_summary">Fon rasmini qo'shimcha masshtabsiz ko'rsatish uchun o'chiring</string>
+
+    <!-- Ekran yozuv holatini yashirish -->
+    <string name="hide_screen_capture_status_title">Ekran yozuv holatini yashirish</string>
+    <string name="hide_screen_capture_status_summary">Ekran yozuv/qayd holatini ilovalardan yashirish va himoyalangan kontentni yozib olishga ruxsat berish. Foydali, lekin shaxsiylikka xavf solishi mumkin.</string>
+
+    <!-- Dynamic island -->
+    <string name="status_bar_dynamic_island_title">Dynamic island</string>
+    <string name="status_bar_dynamic_island_summary">Orolni sozlash va qaysi xususiyatlar ko'rinishini tanlash</string>
+    <string name="dynamic_island_footer_title">Dynamic Island haqida</string>
+    <string name="dynamic_island_intro">Dynamic island ni yoqing va markaziy chipda xohlagan xususiyatlarni tanlang.</string>
+    <string name="dynamic_island_features_title">Xususiyatlar</string>
+    <string name="dynamic_island_media_controls_title">Media boshqaruvlari</string>
+    <string name="dynamic_island_media_controls_summary">Orolda ijro boshqaruvlari va rasmini ko'rsatish</string>
+    <string name="dynamic_island_screen_recording_title">Ekran yozuvi</string>
+    <string name="dynamic_island_screen_recording_summary">Orolda yozuv taymeri va boshqaruvlarini ko'rsatish</string>
+    <string name="dynamic_island_alarms_title">Ma'rakalar</string>
+    <string name="dynamic_island_alarms_summary">Orolda keyingi ma'raka yoki faol ma'raka bildirishnomasini ko'rsatish</string>
+    <string name="dynamic_island_charging_title">Quvvatlash</string>
+    <string name="dynamic_island_charging_summary">Zaryadlagich ulangan holda orolda batareya darajasini ko'rsatish, bosilganda quvvatlash tafsilotlari bilan</string>
+    <string name="dynamic_island_bluetooth_title">Bluetooth qurilmalari</string>
+    <string name="dynamic_island_bluetooth_summary">Orolda ulangan Bluetooth qurilmasini ko'rsatish, bosilganda batareya darajalari bilan</string>
+    <string name="dynamic_island_hotspot_title">Hotspot</string>
+    <string name="dynamic_island_hotspot_summary">Orolda hotspot ingizga ulangan qurilmalar sonini ko'rsatish</string>
+    <string name="dynamic_island_vpn_title">VPN</string>
+    <string name="dynamic_island_vpn_summary">VPN ulangan holda orolni ko'rsatish</string>
+    <string name="dynamic_island_calls_title">Qo'ng'iroqlar</string>
+    <string name="dynamic_island_calls_summary">Orolda kiruvchi va davom etayotgan qo'ng'iroqlarni ko'rsatish</string>
+    <string name="dynamic_island_flashlight_title">Fonarik</string>
+    <string name="dynamic_island_flashlight_summary">Fonarik yoqilganda orolda fonarik holatini ko'rsatish</string>
+    <string name="dynamic_island_stopwatch_title">Sekundomer</string>
+    <string name="dynamic_island_stopwatch_summary">Orolda sekundomer progressi va boshqaruvlarini ko'rsatish</string>
+    <string name="dynamic_island_live_updates_title">Jonli yangilanishlar</string>
+    <string name="dynamic_island_live_updates_summary">Orolda ilovalarning jonli yangilanishlarini, masalan taymerlar, navigatsiya va yetkazib berishlarni ko'rsatish</string>
+    <string name="dynamic_island_live_scores_title">Jonli hisoblar</string>
+    <string name="dynamic_island_live_scores_summary">Jonli hisob bildirishnomasi beradigan ilovalar uchun orolda sport jonli hisoblarini ko'rsatish.</string>
+    <string name="dynamic_island_lyrics_title">Qo'shiq matnini ko'rsatish</string>
+    <string name="dynamic_island_lyrics_summary">Qo'llab-quvvatlanadigan ilovalar uchun orolda musiqa kartasi ostida karta sifatida qo'shiq matnini ko'rsatish</string>
+    <string name="dynamic_island_lockscreen_title">Qulflangan ekran</string>
+    <string name="dynamic_island_lockscreen_summary">Orolni qulflangan ekranda ko'rsatish</string>
+    <string name="dynamic_island_unlock_title">Qulf ochish</string>
+    <string name="dynamic_island_unlock_summary">Qurilma yuz yoki barmoq izi bilan qulf ochilganda orolda qisqa animatsiya ko'rsatish</string>
+    <string name="dynamic_island_notifications_title">Bildirishnomalar</string>
+    <string name="dynamic_island_notifications_summary">Orolda yangi bildirishnomalarni ko'rsatish</string>
+    <string name="dynamic_island_ringer_title">Qo'ng'iroq rejimi</string>
+    <string name="dynamic_island_ringer_summary">Ovoz, tebranish va ovozsiz o'rtasida almashganda orolni ko'rsatish</string>
+    <string name="dynamic_island_clipboard_title">Vaqtinchalik xotira</string>
+    <string name="dynamic_island_clipboard_summary">Vaqtinchalik xotiraga biror narsa nusxalanganda orolni ko'rsatish</string>
+    <string name="dynamic_island_timer_title">Taymer</string>
+    <string name="dynamic_island_timer_summary">Orolda taymer hisobini ko'rsatish</string>
+    <string name="dynamic_island_audio_recording_title">Audio yozuv</string>
+    <string name="dynamic_island_audio_recording_summary">Ilova audio yozayotganda orolni ko'rsatish</string>
+    <string name="dynamic_island_now_playing_title">Now playing</string>
+    <string name="dynamic_island_now_playing_summary">Now Playing tomonidan qo'shiq tan olinganda orolni ko'rsatish</string>
+    <string name="dynamic_island_recent_apps_title">So'nggi ilovalar</string>
+    <string name="dynamic_island_recent_apps_summary">So'nggi ilovalar orasida almashganda orolni ko'rsatish</string>
+    <string name="dynamic_island_customization_title">Dynamic island sozlash</string>
+    <string name="dynamic_island_width_scale_title">Kenglik masshtabi</string>
+    <string name="dynamic_island_height_scale_title">Balandlik masshtabi</string>
+    <string name="dynamic_island_offset_x_title">Gorizontal siljish</string>
+    <string name="dynamic_island_offset_y_title">Vertikal siljish</string>
+    <string name="dynamic_island_landscape_top_title">Gorizontal holatda yuqorida saqlash</string>
+    <string name="dynamic_island_landscape_top_summary">Gorizontal holatda orolni yon tomondagi kamera yonida emas, balki ekran yuqorisida ko'rsatish</string>
+    <string name="dynamic_island_status_glow_title">Holat yonishi</string>
+    <string name="dynamic_island_status_glow_summary">Trek yoki voqea o'zgarganda orol atrofida ColorOS uslubidagi yorug'likni aylantirish</string>
+    <string name="dynamic_island_popup_color_mode_title">Popup orqa fon</string>
+    <string name="dynamic_island_popup_color_mode_summary">%s. Xiralashtirish oyna xiralashishini talab qiladi, shuning uchun Batareya tejagich yoqilganda yoki xiralashtirish o'chirilganda ikkala shisha varianti ham bir xil tekis kartani chizadi</string>
+    <string name="dynamic_island_popup_color_mode_entry_default">Standart</string>
+    <string name="dynamic_island_popup_color_mode_entry_blur">Xiralashtirish</string>
+    <string name="dynamic_island_popup_color_mode_entry_solid_black">Tekis qora</string>
+    <string name="dynamic_island_cards_title">Kartalar</string>
+    <string name="dynamic_island_cover_cutout_title">Kamera kesimini qoplash</string>
+    <string name="dynamic_island_cover_cutout_summary">Kartalarni kamera ostida emas, balki kamera ustida ochish</string>
+    <string name="dynamic_island_fluid_motion_title">Suyuq orol harakati</string>
+    <string name="dynamic_island_fluid_motion_summary">Kartalar oroldan cho'ziladi va elastik, xiralashtirilgan morf bilan orqaga qaytadi</string>
+    <string name="dynamic_island_card_top_offset_title">Yuqori siljish</string>
+    <string name="dynamic_island_card_side_margin_title">Chap va o'ng chekka</string>
+    <string name="dynamic_island_card_side_margin_summary">Karta va ekran chetlari orasida saqlanadigan joy. Tor kartalar faqat chetga yetganda harakatlanadi</string>
+    <string name="dynamic_island_card_padding_title">Ichki chekka</string>
+    <string name="dynamic_island_card_padding_summary">Kartalar ichida qo'shimcha joy</string>
+    <string name="dynamic_island_redesigned_media_title">Qayta ishlangan media karta</string>
+    <string name="dynamic_island_redesigned_media_summary">Ijro etayotgan ilova va uning qo'shimcha tugmalarini, masalan sevimli va aralashtirishni ko'rsatish</string>
+
+    <!-- Soya uslubi -->
+    <string name="shade_color_style_title">Soya uslubi</string>
+    <string name="shade_color_style_summary">Bildirishnoma soyasi va qulflangan ekran bouncer ko'rinishini tanlash</string>
+    <string name="shade_color_style_summary_coloros">ColorOS QS panel uslubi tanlanganda har doim Aniq</string>
+    <string name="shade_color_style_summary_liquid_glass">Liquid Glass yoqilganda har doim Aniq</string>
+    <string name="shade_color_style_aosp">Stock Android ranglari</string>
+    <string name="shade_color_style_glass">Aniq, qirovlangan panel, fon rasmingiz ko'rinib turadi</string>
+    <string name="shade_color_style_tinted">Panel urg'u rangingiz bilan ranglangan, xiralashtirish bilan yoki xiralashtirishsiz</string>
+
+    <!-- Qurilma RKP (Duck) keybox yaratish TrickyStore da -->
+    <string name="ts_rkp_title">Qurilma RKP · Duck</string>
+    <string name="ts_rkp_enabled">Qurilma RKP dan foydalanish</string>
+    <string name="ts_rkp_enabled_summary">Keybox ni avtomatik yaratish va muddati tugashidan oldin yangilash. Keybox import qilish buni o'chiradi.</string>
+    <string name="ts_rkp_provision">Keybox yaratish</string>
+    <string name="ts_rkp_provision_summary">Qayta urinish kechikishidan keyin almashtirishni so'rash yoki to'xtatilgan avtomatik ta'minlashni davom ettirish. Server rad etishlari bu yerda qayta urinib bo'lmaydi. Mos Qualcomm firmware talab qilinadi.</string>
+    <string name="ts_rkp_status">Ta'minlash holati</string>
+    <string name="ts_rkp_owner_only">Qurilma RKP ni qurilma egasi profilidan boshqaring</string>
+    <string name="ts_rkp_unavailable">Qurilma RKP mavjud emas</string>
+    <string name="ts_rkp_imported">Import qilingan keybox o'rnatilgan holda o'chirilgan</string>
+    <string name="ts_rkp_disabled">O'chiq. Keybox ni avtomatik yaratish va yangilash uchun qurilma RKP ni yoqing.</string>
+    <string name="ts_rkp_idle">Avtomatik yaratish rejalashtirilgan</string>
+    <string name="ts_rkp_fetching">Ta'minlash chaqirig'i olinmoqda…</string>
+    <string name="ts_rkp_hardware">Qurilmaning ta'minlash xizmati kutilmoqda…</string>
+    <string name="ts_rkp_signing">Google dan sertifikatlar so'ralmoqda…</string>
+    <string name="ts_rkp_validating">Keybox tekshirilmoqda va saqlanmoqda…</string>
+    <string name="ts_rkp_ready">Yaratilgan keybox faol. Muddati %1$s da tugaydi. Avtomatik yangilash %2$s ga rejalashtirilgan.</string>
+    <string name="ts_rkp_active_subtitle">Qurilma RKP keybox faol</string>
+    <string name="ts_rkp_fetch_disabled">Qurilma RKP yoqilgan holda o'chirilgan. Onlayn keybox dan foydalanish uchun uni o'chiring.</string>
+    <string name="ts_rkp_expired">Yaratilgan keybox muddati tugadi. Ulanish mavjud bo'lganda avtomatik almashtirish ishga tushadi.</string>
+    <string name="ts_rkp_hal_rejected">Firmware so'rovni rad etdi (kod %1$d). Hech qanday mos ta'minlash usuli muvaffaqiyatli bo'lmadi.</string>
+    <string name="ts_rkp_http_error">Ta'minlash serveri so'rovni rad etdi (HTTP %1$d)</string>
+    <string name="ts_rkp_unsupported">Qurilma mos ta'minlash interfeysini ko'rsatmaydi</string>
+    <string name="ts_rkp_network_error">Ta'minlash serveriga ulanib bo'lmadi. Aloqangizni tekshiring.</string>
+    <string name="ts_rkp_submission_unknown">Server javobi yo'qoldi. So'rov qayta ishlangan bo'lishi mumkin; avtomatik qayta urinish amalga oshirilmadi.</string>
+    <string name="ts_rkp_invalid_chain">Keybox sertifikatlar tekshiruvdan o'tmadi. Mavjud keybox saqlandi.</string>
+    <string name="ts_rkp_timeout">Ta'minlash vaqti tugadi. Agar qurilma xizmati hali band bo'lsa, qayta urinib ko'rishdan oldin qurilmani qayta ishga tushiring.</string>
+    <string name="ts_rkp_canceled">Keybox konfiguratsiyasi o'zgargani uchun so'rov bekor qilindi</string>
+    <string name="ts_rkp_save_failed">Yaratilgan keybox ni saqlab bo'lmadi</string>
+    <string name="ts_rkp_action_failed">Keybox amalini tugatib bo'lmadi</string>
+    <string name="ts_rkp_waiting_network">Keybox ni yaratish yoki yangilash uchun internet ulanishi kutilmoqda</string>
+    <string name="ts_rkp_auto_paused">%1$s Avtomatik ta'minlash to'xtatildi. Sababni tekshiring, so'ngra qayta urinish kechikishidan keyin Keybox yaratish dan foydalaning.</string>
+    <string name="ts_rkp_auto_retry">%1$s Keyingi avtomatik urinish: %2$s.</string>
+    <string name="ts_rkp_native_unavailable">Mahalliy ta'minlash yordamchisi mavjud emas yoki bu firmware bilan mos emas</string>
+    <string name="ts_rkp_native_transport">Mahalliy ta'minlash xizmati kutilmaganda to'xtadi. Avtomatik ta'minlash to'xtatildi.</string>
+    <string name="ts_rkp_invalid_response">Qurilma yaroqsiz ta'minlash javobini qaytardi. Mavjud keybox saqlandi.</string>
+    <string name="ts_rkp_not_registered">Ta'minlash serveri bu qurilma ro'yxatdan o'tmaganligini xabar qiladi (HTTP %1$d). So'rovlar bloklangan. Qurilma ishlab chiqaruvchisi yoki ta'minlash provayderi bilan bog'laning; takroriy urinishlar bu javobni hal qila olmaydi.</string>
+    <string name="ts_rkp_request_refused">Ta'minlash serveri bu so'rovni rad etdi (HTTP %1$d). So'rovlar bloklangan. Rad etishni hal qilish uchun ta'minlash provayderi bilan bog'laning.</string>
+    <string name="ts_rkp_certificate_expired">Qaytarilgan sertifikatlar muddati tugagan. Qurilma sana va vaqtini tekshiring. Mavjud keybox saqlandi.</string>
+    <string name="ts_rkp_certificate_not_yet_valid">Qaytarilgan sertifikatlar hali yaroqli emas. Qurilma sana va vaqtini tekshiring. Mavjud keybox saqlandi.</string>
+    <string name="ts_rkp_certificates">Sertifikat salomatligi</string>
+    <string name="ts_rkp_integrity">Play Integrity</string>
+    <string name="ts_rkp_integrity_not_checked">Bu yerda tekshirilmagan. Ta'minlash va sertifikat tekshiruvlari Play Integrity hukmini o'rnatmaydi.</string>
+    <string name="ts_rkp_conflicts">Tashqi modul aralashuvi</string>
+    <string name="ts_rkp_conflict_detected">Mumkin bo'lgan aralashuv: %1$s. Bu modullar bir xil keystore yoki yaxlitlik amallarini tutib olishi mumkin. Hech narsa o'chirilmadi.</string>
+    <string name="ts_rkp_conflict_none">Qo'llab-quvvatlanadigan ro'yxatdan yoqilgan modullar topilmadi. Bu boshqa tutib olishni istisno qilmaydi.</string>
+    <string name="ts_rkp_conflict_unavailable">Tashqi modul kataloglarini tekshirib bo'lmadi. Aralashuv istisno qilinmaydi.</string>
+    <string name="ts_rkp_diagnostics">Diagnostikani ulashish</string>
+    <string name="ts_rkp_diagnostics_summary">Kalitlar, sertifikatlar, qurilma identifikatorlari yoki so'rov yuklarisiz so'rov holati va vaqtlarini ulashish</string>
+    <string name="ts_rkp_worker_timed_out">So'rov vaqti tugadi, lekin uning ishchisi hali ishlayapti. Boshqa so'rov hali boshlanmaydi. Agar bu davom etsa, qurilmani qayta ishga tushiring. Imzolash so'rovi allaqachon qayta ishlangan bo'lishi mumkin.</string>
+    <string name="ts_rkp_worker_canceling">Oldingi ishchi chiqishini kutish. Boshqa so'rov hali boshlanmaydi.</string>
+    <string name="ts_rkp_timeout_finished">So'rov vaqti tugadi va uning ishchisi chiqdi. Qo'lda qayta urinib ko'rishdan oldin sababni tekshiring.</string>
+    <string name="ts_rkp_provision_complete">Oxirgi ta'minlash so'rovi tugadi. Alohida tekshiruvlar uchun Sertifikat salomatligi ga qarang.</string>
+    <string name="ts_rkp_stored">Yaratilgan keybox saqlangan va tanlangan. Alohida tekshiruvlar uchun Sertifikat salomatligi ga qarang.</string>
+    <string name="ts_rkp_source_generated">Manba: yaratilgan keybox</string>
+    <string name="ts_rkp_source_imported">Manba: import qilingan keybox</string>
+    <string name="ts_rkp_source_none">Keybox mavjud emas</string>
+    <string name="ts_rkp_chain_valid">Yaratilgan sertifikat yo'li va sanalari mahalliy tekshiruvdan o'tdi.</string>
+    <string name="ts_rkp_chain_expired">Yaratilgan sertifikatlar muddati tugagan.</string>
+    <string name="ts_rkp_chain_not_yet_valid">Yaratilgan sertifikatlar hali yaroqli emas. Qurilma sana va vaqtini tekshiring.</string>
+    <string name="ts_rkp_chain_invalid">Sertifikat tekshiruvi muvaffaqiyatsiz.</string>
+    <string name="ts_rkp_chain_checking">Sertifikat salomatligi tekshirilmoqda…</string>
+    <string name="ts_rkp_chain_imported">Import qilingan keybox. Yaratilgan-keybox ishonch tekshiruvlari qo'llanilmaydi.</string>
+    <string name="ts_rkp_chain_expiry">Eng erta zanjir muddati: %1$s</string>
+    <string name="ts_rkp_revocation_good">Tekshirilgan zanjirlarda hech qanday sertifikat holat ro'yxatida ko'rinmaydi.</string>
+    <string name="ts_rkp_revocation_revoked">Tekshirilgan zanjirdagi sertifikat bekor qilingan deb ro'yxatga olingan.</string>
+    <string name="ts_rkp_revocation_suspended">Tekshirilgan zanjirdagi sertifikat to'xtatilgan deb ro'yxatga olingan.</string>
+    <string name="ts_rkp_revocation_unknown">Bekor qilish holati noma'lum. Joriy holat ro'yxati tekshirib bo'lmadi.</string>
+    <string name="ts_rkp_revocation_stale">Keshlangan holat ro'yxati eskirgan. Joriy bekor qilish holati noma'lum.</string>
+    <string name="ts_rkp_revocation_checked">Holat ro'yxati olindi: %1$s</string>
+    <string name="ts_rkp_revocation_old">Eski keshlangan holat ro'yxati olindi: %1$s. Yangilash kerak.</string>
+
+    <!-- Qulflangan ekran qulf ikonkasi -->
+    <string name="lockscreen_hide_lock_icon_title">Qulf ikonkasini yashirish</string>
+    <string name="lockscreen_hide_lock_icon_summary">Barmoq izi ikonkasini ko'rinib turishini saqlab, qulflangan ekranda qulf va qulf ochish ikonkalarini yashirish</string>
+</resources>
